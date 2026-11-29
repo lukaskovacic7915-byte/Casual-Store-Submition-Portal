@@ -8204,5 +8204,34 @@
             "English (United States)"
         ],
         "copyright": ""
+    },
+        {
+        "name": "Microsoft Bindo for Windows 10",
+        "publisher": "Microsoft",
+        "version": "around 2.6",
+        "description": "The official Microsoft Bingo game is no longer available or playable—Microsoft withdrew the game and posted an expiration notice in the Microsoft Store in April 2021. And it was SOOO HARD to get atleast this verison, DONT ASK ME FOR THE WINDOWS 8.1 VERISON.",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-store-apps/releases/download/appx/_Main_MsBingo_2.6.10262.0_x86_Prod.appx",
+        "iconUrl": "https://images.dwncdn.net/images/t_app-icon-l/p/6310338b-9a68-4498-bb3f-91331462ce94/939534096/2647_4-76471707-icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Casino",
+        "screenshots": [
+            "https://i.ytimg.com/vi/YK5S9yM4vfc/maxresdefault.jpg"
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "x86",
+        "packageFamilyName": "",
+        "size": "few mb",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "2018",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": "Microsoft"
     }
 ]
