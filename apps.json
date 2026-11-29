@@ -115,6 +115,35 @@
         ],
         "copyright": "Headup"
     },
+       {
+        "name": "Bridge Constructor for Windows RT",
+        "publisher": "Headup Games",
+        "version": "",
+        "description": "Become an appraised bridge engineer and architect in Bridge Constructor. Create and design your own constructions and watch the cars and trucks pass over them - or see them fall and crash while your inferior creations collapse due to weight and the laws of physics!",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-store-apps/releases/download/appx/Bridge.20Constructor_3.5.0.69_ARM_Master.appx",
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRqikyv1LbO6zXhrz0Rh2q7HS-bjUraXSSYmUD9iMddvDKLbiWeFSu-mOk&s=10",
+        "featured": true,
+        "type": "App",
+        "category": "Games",
+        "screenshots": [
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgCXSgzqgHQpzwiwOAimXWsqxY-QISIVNzLXlh1taMI_V8Bnr2skse1SM&s=10"
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "x86",
+        "packageFamilyName": "",
+        "size": "75 MB",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "2013",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": "Headup"
+    },
    {
         "name": "Windows 8.1",
         "publisher": "Microsoft",
