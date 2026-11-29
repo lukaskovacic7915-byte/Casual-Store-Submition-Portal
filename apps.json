@@ -8233,5 +8233,244 @@
             "English (United States)"
         ],
         "copyright": "Microsoft"
+    },
+       {
+        "id": "314",
+        "name": "Wordament",
+        "publisher": "Microsoft Corporation",
+        "version": "2.8.4.0",
+        "description": "Check out the latest addition to the Microsoft Casual Games product family!  Microsoft Ultimate Word Games is the ultimate collection of the three best word games for Windows 10: Crosswords, Wordament, and Word Twister.  With multiple ways to play each game mode and Daily Challenges, Microsoft Ultimate Word Games is a great way to exercise your brain and relax while having fun!  Includes Xbox Live. Earn Achievements, share game clips, and challenge your friends online!  Crosswords The best Crosswords game you??ll find anywhere! With multiple board sizes, difficulties, and plenty of options, you can play Crosswords exactly the way you want!  Wordament The evolution of the hit-game on Windows, iOS, and Android. Find as many words as you can on a 4x4 grid of letter tiles. Play single player or multiplayer versus thousands of players at once!  Word Twister Word Twister is a super-addictive game where you are given a rack of letter tiles, and your goal is to create words using them.  Single Player Adventures Each game mode has multiple adventure maps where you can earn 3 possible stars on each puzzle. Earn at least one star to unlock the next puzzle and see if you can reach the treasure at the end of each map!  Daily Challenges Each game has a unique Daily Challenge every day. Complete enough Daily Challenges in a month to earn special badges.  Xbox Live Integration Sign in with your Microsoft account to earn achievements, compete with your friends on the leaderboards, and track your personal gameplay statistics. If you sign in with a Microsoft account, your progress is stored in the cloud so you can play the game anywhere no matter what happens to your device!",
+        "downloadUrl": "https:\/\/appxboxdl.dankassassin368.com\/Windows%208.1%20APPX%20Files\/Games\/Wordament\/Microsoft.Studios.Wordament_2.8.4.0_x86__8wekyb3d8bbwe.appx",
+        "iconUrl": "https:\/\/i.ibb.co\/Z1Hp9sTk\/download.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Puzzle",
+        "screenshots": [
+            "https:\/\/via.placeholder.com\/800x450.png?text=Wordament+Screenshot+1",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Wordament+Screenshot+2",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Wordament+Screenshot+3",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Wordament+Screenshot+4",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Wordament+Screenshot+5"
+        ],
+        "accentColor": "#83BEB3",
+        "wideLogoUrl": "https:\/\/i.ibb.co\/LDTRSyLZ\/Wide310x150-Logo-scale-100.png",
+        "architecture": "x86",
+        "packageFamilyName": "Microsoft.Studios.Wordament",
+        "size": "22.2 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-08-12",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": "\u00a9 2026 Microsoft Corporation"
+    },
+    {
+        "id": "315",
+        "name": "Snap Attack",
+        "publisher": "Microsoft Studios",
+        "version": "1.0.4.0",
+        "description": "A free game for Windows, by Microsoft Studios. A fast time paced word game.",
+        "downloadUrl": "https:\/\/appxboxdl.dankassassin368.com\/Windows%208.1%20APPX%20Files\/Games\/Snap%20Attack\/Microsoft.WordamentTapSnap_1.0.4.0_x86__8wekyb3d8bbwe.Appx",
+        "iconUrl": "https:\/\/i.ibb.co\/1t90HdMW\/Small-Logo-targetsize-256.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Puzzle",
+        "screenshots": [
+            "https:\/\/via.placeholder.com\/800x450.png?text=Snap Attack+Screenshot+1",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Snap Attack+Screenshot+2",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Snap Attack+Screenshot+3",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Snap Attack+Screenshot+4",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Snap Attack+Screenshot+5"
+        ],
+        "accentColor": "#316E66",
+        "wideLogoUrl": "https:\/\/i.ibb.co\/1YzF2qf2\/Wide310x150-Logo-scale-100.png",
+        "architecture": "x86",
+        "packageFamilyName": "Microsoft.WordamentTapSnap",
+        "size": "11.7 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-08-12",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": "\u00a9 2026 Microsoft Studios"
+    },
+    {
+        "id": "316",
+        "name": "Survivalcraft 2",
+        "publisher": "Candy Rufus Games",
+        "version": "2.4.40.8",
+        "description": "Infinite, destructible block world with seasons  Design your own furniture  Pistons  Over 30 types of animals  Ride horses, camels and donkeys  Living world with day\/night cycle, dynamic water and physics  Electric circuits and logic gates, make your own video game  Fire, explosives, dynamic water and magma  Realistic survival simulation  Download furniture, maps, skins created by community  Over 300 items of clothing affecting your looks and survival  Deserts, jungles, plains, snow, ocean, lakes, swamps, islands  Crafting and smelting  Split screen",
+        "downloadUrl": "https:\/\/appxboxdl.dankassassin368.com\/Windows%208.1%20APPX%20Files\/Games\/Survivalcraft\/1.29.47.0\/neutral\/20961CandyRufusGames.Survivalcraft_1.29.47.0_neutral__c7jxg4av36ap6.appx",
+        "iconUrl": "https:\/\/i.ibb.co\/9mMf7MFv\/Logo-scale-100.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Adventure",
+        "screenshots": [
+            "https:\/\/via.placeholder.com\/800x450.png?text=Survivalcraft 2+Screenshot+1",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Survivalcraft 2+Screenshot+2",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Survivalcraft 2+Screenshot+3",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Survivalcraft 2+Screenshot+4",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Survivalcraft 2+Screenshot+5"
+        ],
+        "accentColor": "#3E3E2E",
+        "wideLogoUrl": "https:\/\/i.ibb.co\/nN9ZNz04\/Wide310x150-Logo-scale-100.png",
+        "architecture": "neutral",
+        "packageFamilyName": "20961CandyRufusGames.Survivalcraft",
+        "size": "8.5 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-08-12",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": "\u00a9 2026 Candy Rufus Games"
+    },
+       {
+        "id": "709",
+        "name": "Microsoft Mahjong",
+        "publisher": "Microsoft Studios",
+        "version": "2.0.0.31021",
+        "description": "Find your Zen in Microsoft Mahjong as you match tiles across beautiful backgrounds with relaxing sounds. Choose your difficulty and board for a soothing game experience. Clear tiles to win the game and summon the Mahjong dragon bringing you good fortune and joy to celebrate!  Find more tile-matching fun playing Daily Challenges. Exercise your mind in five (5) new puzzles each day across exciting game modes: Golden Tiles, Lightning Tiles, Match Attack, Score Attack and Classic play. Earn ribbons to complete a perfect set. Undo, reshuffle or zoom in to adjust the game and find your perfect balance.",
+        "downloadUrl": "https:\/\/appxboxdl.dankassassin368.com\/Windows%208.1%20APPX%20Files\/Games\/Microsoft%20Mahjong\/Microsoft.MicrosoftMahjong_2.0.0.31021_x86__8wekyb3d8bbwe.appx",
+        "iconUrl": "https:\/\/i.ibb.co\/9HtWMrjz\/images.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Puzzle",
+        "screenshots": [
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Mahjong+Screenshot+1",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Mahjong+Screenshot+2",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Mahjong+Screenshot+3",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Mahjong+Screenshot+4",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Mahjong+Screenshot+5"
+        ],
+        "accentColor": "#06706e",
+        "wideLogoUrl": "https:\/\/i.ibb.co\/x8Y4ygCS\/LT-1.png",
+        "architecture": "x86",
+        "packageFamilyName": "Microsoft.MicrosoftMahjong",
+        "size": "129.7 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-08-12",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": "\u00a9 2026 Microsoft Studios"
+    },
+    {
+        "id": "710",
+        "name": "Microsoft Bing Dictionary",
+        "publisher": "Microsoft Corporation",
+        "version": "3.0.0.8",
+        "description": "The Microsoft Bing Dictionary is a comprehensive, primarily Chinese-English, bilingual language tool available for Windows and mobile devices, designed to help users look up words, view definitions, and access word-reciting modules for vocabulary building. It supports both local and online searches, featuring smart index matching for in-depth phrase and word analysis.",
+        "category": "Education",
+        "type": "App",
+        "downloadUrl": "https:\/\/appxboxdl.dankassassin368.com\/Windows%208.0%20APPX%20Files\/Apps\/Microsoft%20Bing%20Dictionary\/3.0.0.8\/x86\/Microsoft.BingDictionary_3.0.0.8_x86__8wekyb3d8bbwe.appx",
+        "iconUrl": "https:\/\/i.ibb.co\/0Rw13Sb9\/Store-Logo-scale-180.png",
+        "featured": false,
+        "screenshots": [
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Bing Dictionary+Screenshot+1",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Bing Dictionary+Screenshot+2",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Bing Dictionary+Screenshot+3",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Bing Dictionary+Screenshot+4",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Bing Dictionary+Screenshot+5"
+        ],
+        "accentColor": "#ffb900",
+        "wideLogoUrl": "https:\/\/raw.githubusercontent.com\/msnsports-31000\/stuff\/refs\/heads\/main\/wide%20images\/bingdictionarywide.png",
+        "architecture": "x86",
+        "packageFamilyName": "Microsoft.BingDictionary",
+        "size": "13.0 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-08-12",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": "\u00a9 2026 Microsoft Corporation"
+    },
+       {
+        "id": "1130",
+        "name": "Microsoft Jackpot",
+        "publisher": "Microsoft Studios",
+        "version": "1.9.1110.0",
+        "description": "Microsoft Jackpot captures the full experience of modern video slots with uniquely-themed slot machines, awesome bonus games and features, and huge jackpots! Beautiful Graphics and Sound Adventure through the jungle in search of a secret temple where great riches await, explore the depths of the ocean to hunt down a sunken treasure, track down an international jewel thief in a high stakes card game. These are a few of the slot machine experiences included in Microsoft Jackpot. Exciting Bonus Games Each slot machine features a unique interactive bonus game for you to discover, with additional payouts and multipliers! Find the three special scatter symbols to unlock the bonus game. Play for Free! Play the game each day for increasing coin bonuses! Spins that don't win can still earn special collectible items, and lucky clovers add a serious boost to your chances of winning. Xbox Integration Sign in with your Microsoft account to earn achievements, submit your scores to the leaderboards, and save your game in the cloud so you can play on multiple devices without missing a beat! Microsoft Jackpot is for entertainment purposes only. Coin rewards given in-game cannot be cashed out or exchanged for real currency.",
+        "downloadUrl": "https:\/\/github.com\/MadeByAppLove\/Windows-8.1-Appx-Archive\/releases\/download\/Windows8\/Microsoft.MicrosoftJackpot_1.9.1110.1_x86__8wekyb3d8bbwe.appx",
+        "iconUrl": "https:\/\/i.ibb.co\/67RW9Xb5\/default-sq.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Card + Casino",
+        "Screenshots": [],
+        "screenshots": [
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Jackpot+Screenshot+1",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Jackpot+Screenshot+2",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Jackpot+Screenshot+3",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Jackpot+Screenshot+4",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Microsoft Jackpot+Screenshot+5"
+        ],
+        "accentColor": "#024495",
+        "wideLogoUrl": "https:\/\/i.ibb.co\/8gYXb1Zz\/default-wide.png",
+        "architecture": "x86",
+        "packageFamilyName": "Microsoft.MicrosoftJackpot",
+        "size": "204.1 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-08-12",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": "\u00a9 2026 Microsoft Studios"
+    },
+       {
+        "id": "740",
+        "name": "Monsters Love Candy for Windows RT",
+        "publisher": "Microsoft Studios",
+        "version": "5.2.0.0",
+        "description": "wipe and match colorful candy to feed the cutest monsters on Windows 8 in the sweetest puzzle game of the year! Find, feed, and adopt more than 170 unique monsters and uncover their powers! Professor Brown has discovered adorable monsters that evolve when they eat candy! Travel the world in search of monsters in 70 levels and 5 locations, including forests, deserts, caves, and more. Use innovative new chain combo swipe and match gameplay to form fast and fun Big Chains! With only 60 seconds on the clock, can you master your monster??s special powers? Fun boosts: Sugar Bombs, Super Swipe, Star Blossom, and more!",
+        "downloadUrl": "https:\/\/appxboxdl.dankassassin368.com\/Windows%208.0%20APPX%20Files\/Games\/Monsters%20Love%20Candy\/5.2.0.0\/arm\/Microsoft.MonstersLoveCandy_5.2.0.0_arm__8wekyb3d8bbwe.appx",
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMyYqQ97lTnG_hB47HZfu9DgkgG8CCynh95TailW31UMaCMaXgh_lJPYtg&s=10",
+        "featured": false,
+        "type": "Game",
+        "category": "Puzzle",
+        "screenshots": [
+            "https:\/\/via.placeholder.com\/800x450.png?text=Monsters Love Candy for Windows RT+Screenshot+1",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Monsters Love Candy for Windows RT+Screenshot+2",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Monsters Love Candy for Windows RT+Screenshot+3",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Monsters Love Candy for Windows RT+Screenshot+4",
+            "https:\/\/via.placeholder.com\/800x450.png?text=Monsters Love Candy for Windows RT+Screenshot+5"
+        ],
+        "accentColor": "#5F5470",
+        "wideLogoUrl": "https:\/\/i.ibb.co\/3mmFVSHf\/Wide-Logo.png",
+        "architecture": "ARM",
+        "packageFamilyName": "Microsoft.MonstersLoveCandy",
+        "size": "146.4 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-08-12",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": "\u00a9 2026 Microsoft Studios"
     }
 ]
