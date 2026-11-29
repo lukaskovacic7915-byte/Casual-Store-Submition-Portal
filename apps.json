@@ -130,7 +130,7 @@
         ],
         "accentColor": "#ac193d",
         "wideLogoUrl": "",
-        "architecture": "x86",
+        "architecture": "ARM",
         "packageFamilyName": "",
         "size": "75 MB",
         "permissions": [
@@ -8146,5 +8146,34 @@
             "English (United States)"
         ],
         "copyright": "Microsoft"
+    },
+        {
+        "name": "CI3 HD",
+        "publisher": "Inneraction studios",
+        "version": "",
+        "description": "Chickens. For centuries we have oppressed them, grilling, roasting, stewing, and stuffing them in buns. The time has come for us to pay. Intergalactic chickens are invading Earth, seeking revenge for the oppression of their earthly brethren!",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-store-apps/releases/download/appx/F7E879F5.ChickenInvaders3_1.0.0.11_x86__m9yrg34ad3crj.appx",
+        "iconUrl": "https://play-lh.googleusercontent.com/hWvE3MHVgdCfePSGSibmxtVckqqUE6B_V-FJgjNyk-NmFZ52deln5ganBGxdtOibVUQKbVpjGdAqqzfucIyb",
+        "featured": false,
+        "type": "App",
+        "category": "Shooting",
+        "screenshots": [
+            "https://play-lh.googleusercontent.com/5MvCTsp3VUF-_bx7BtFdtvzhHIw0Od1lcvIEIQ2SYlmTRTBEdotf9516orLQFgRhci3kvjoN5tUMTInxsN1irZ0=w526-h296-rw"
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "x86",
+        "packageFamilyName": "",
+        "size": "few mb",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "2012",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
     }
 ]
