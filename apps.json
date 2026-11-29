@@ -8175,5 +8175,34 @@
             "English (United States)"
         ],
         "copyright": ""
+    },
+        {
+        "name": "gMaps",
+        "publisher": "",
+        "version": "",
+        "description": "Our version of Gmaps 8 is the client of Top-Rated app on other platforms that is google map.Gmaps 8  can be used for finding places and directions.  ** This is an unofficial client of google maps **  Note : Limited functionality for free user.Use In-App purchase for full functionality.",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-store-apps/releases/download/appx/17655DreamTeamMobile.gMaps_2.1.1.30_x86__drr96ftsfk4j0.appx",
+        "iconUrl": "https://archive.org/download/snimka-zaslona-2026-11-24-164404/722560645-d34117aa-1538-454d-ac3c-55674a7aa951.png",
+        "featured": false,
+        "type": "App",
+        "category": "Utilities",
+        "screenshots": [
+            "https://media.wired.com/photos/59269cd37034dc5f91bec0f1/3:2/w_2560%2Cc_limit/GoogleMapTA.jpg"
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "",
+        "packageFamilyName": "",
+        "size": "few mb",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
     }
 ]
