@@ -8472,5 +8472,34 @@
             "English (United States)"
         ],
         "copyright": "\u00a9 2026 Microsoft Studios"
+    },
+        {
+        "name": "Flight Theory",
+        "publisher": "DriftWood software",
+        "version": "",
+        "description": "Flight Theory is a casual 3D flight simulation game developed by Driftwood Software for Windows 8 and newer PCs. It is free to download with optional in-app purchases to unlock extra content, and you can get it from here :)",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/28075DriftwoodSoftware.FlightTheory_1.0.0.15_x86__54ppfwaph6wwp.appx",
+        "iconUrl": "https://store-images.microsoft.com/image/apps.52851.9007199266251790.c1d66336-22c0-4889-bb15-6816461e5852.c3530a5a-a891-4e6b-b92c-820e0f2ed2f8?w=720",
+        "featured": false,
+        "type": "App",
+        "category": "Simulator",
+        "screenshots": [
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAunEnPFcWjbkFksaXXMBWZjTdDY2VR6wLpFGqshBKfQ&s"
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "x86",
+        "packageFamilyName": "",
+        "size": "few mb",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "2013",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
     }
 ]
