@@ -28,6 +28,35 @@
         ],
         "copyright": "AccuWeather"
     },
+            {
+        "name": "HiveFM",
+        "publisher": " BHive Community Centre",
+        "version": "",
+        "description": "97.2 Hive FM is a community radio station broadcasting 24/7 from the BHive Community Centre in Grantham, Lincolnshire, in the UK. It features local news, community events, music across genres like soul, rock, country, dance, indie, and 70s–00s throwbacks, plus evening and weekend speciality shows.",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/HiveFM.appx",
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcoKgLSaNrVQz94KXjw-KuE8MA3TtwFcgAyZzr10zh4w&s",
+        "featured": true,
+        "type": "App",
+        "category": "Entertainment",
+        "screenshots": [
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUsM33WkdBdtp2ynUPUGUSN6WYbgdpXXxiuCIpqjHQNt6UYXK030g1wBY&s=10"
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "neutral",
+        "packageFamilyName": "",
+        "size": "few mb",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "2012",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
+    },
     {
         "name": "Octostore",
         "publisher": "OctoLimited",
@@ -8495,35 +8524,6 @@
             "Access Your Internet Connection"
         ],
         "publishedDate": "2013",
-        "eula": "",
-        "privacyPolicy": "",
-        "supportedLanguages": [
-            "English (United States)"
-        ],
-        "copyright": ""
-    },
-            {
-        "name": "HiveFM",
-        "publisher": " BHive Community Centre",
-        "version": "",
-        "description": "97.2 Hive FM is a community radio station broadcasting 24/7 from the BHive Community Centre in Grantham, Lincolnshire, in the UK. It features local news, community events, music across genres like soul, rock, country, dance, indie, and 70s–00s throwbacks, plus evening and weekend speciality shows.",
-        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/HiveFM.appx",
-        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcoKgLSaNrVQz94KXjw-KuE8MA3TtwFcgAyZzr10zh4w&s",
-        "featured": true,
-        "type": "App",
-        "category": "Entertainment",
-        "screenshots": [
-            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUsM33WkdBdtp2ynUPUGUSN6WYbgdpXXxiuCIpqjHQNt6UYXK030g1wBY&s=10"
-        ],
-        "accentColor": "#ac193d",
-        "wideLogoUrl": "",
-        "architecture": "neutral",
-        "packageFamilyName": "",
-        "size": "few mb",
-        "permissions": [
-            "Access Your Internet Connection"
-        ],
-        "publishedDate": "2012",
         "eula": "",
         "privacyPolicy": "",
         "supportedLanguages": [
