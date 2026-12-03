@@ -8530,5 +8530,34 @@
             "English (United States)"
         ],
         "copyright": ""
+    },
+        {
+        "name": "Geometry Dash",
+        "publisher": "Robtop",
+        "version": "",
+        "description": "A game where a cube jumps over spikes.",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/HienoB.GeometryDash_1.93.0.0_x86__v6xckwcq69k8t.appx",
+        "iconUrl": "https://assets-prd.ignimgs.com/2021/12/14/geometrydash-1639510868467.jpg",
+        "featured": false,
+        "type": "App",
+        "category": "Games",
+        "screenshots": [
+            ""
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "x86",
+        "packageFamilyName": "",
+        "size": "few mb",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "2015",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
     }
 ]
