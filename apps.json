@@ -8559,5 +8559,92 @@
             "English (United States)"
         ],
         "copyright": ""
+    },
+        {
+        "name": "CI2 HD",
+        "publisher": "",
+        "version": "",
+        "description": "Shoot the chickens!",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/ci2.appx",
+        "iconUrl": "https://store-images.s-microsoft.com/image/apps.48923.9007199266546020.a25394db-3191-4ac6-b168-798b7ef23a5f.226bce60-46be-40e4-b13b-003abab56673",
+        "featured": false,
+        "type": "App",
+        "category": "",
+        "screenshots": [
+            ""
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "",
+        "packageFamilyName": "",
+        "size": "few mb",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "2000",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
+    },
+        {
+        "name": "CI4 HD",
+        "publisher": "",
+        "version": "",
+        "description": "Shoot the chickens!",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/ci4.appx",
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5nVexOJvd1TntABmVyDmBS_ehNLsyYM0xgKnQIROX0dLzjgn6kkF3Ts8&s=10",
+        "featured": false,
+        "type": "App",
+        "category": "",
+        "screenshots": [
+            ""
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "",
+        "packageFamilyName": "",
+        "size": "few mb",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "2010",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
+    },
+        {
+        "name": "CI5 HD",
+        "publisher": "",
+        "version": "",
+        "description": "Shoot the chickens!",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/ci5.appx",
+        "iconUrl": "https://play-lh.googleusercontent.com/PzIF-LFKBGQ_JV6ve77jvZNxvh4dzrCRJ3KSdVobIKT7aKJ82by93t7U1trVTJ7HkQ3cr-wmTEL3YkbQVvAJjw=s0-br30",
+        "featured": false,
+        "type": "App",
+        "category": "",
+        "screenshots": [
+            ""
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "",
+        "packageFamilyName": "",
+        "size": "few mb",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "2015",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
     }
 ]
