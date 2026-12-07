@@ -8646,5 +8646,64 @@
             "English (United States)"
         ],
         "copyright": ""
+    },
+        {
+        "name": "Cortana (Revived)",
+        "publisher": "",
+        "version": "",
+        "description": "Cortana was Microsoft’s virtual personal assistant, introduced in 2014 to compete with Siri, Google Assistant, and Amazon Alexa before being officially discontinued and replaced by Microsoft Copilot. But, its now revived!",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/cortana-fc8f6e.appxbundle",
+        "iconUrl": "https://i.pinimg.com/736x/4e/63/9c/4e639ca4c75fbdd58a394cc636786e40.jpg",
+        "featured": false,
+        "type": "App",
+        "category": "",
+        "screenshots": [
+            ""
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "neutral",
+        "packageFamilyName": "",
+        "size": "few mb",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "2025",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
+    },
+
+        {
+        "name": "Talking Santa",
+        "publisher": "Oufit7",
+        "version": "",
+        "description": "Talking Santa is a mobile interaction game developed by Outfit7 and part of the Talking Tom and Friends franchise.",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/talking-santa.appxbundle",
+        "iconUrl": "https://static.wikia.nocookie.net/outfit7talkingfriends/images/7/77/Talking_Santa_Icon.png/revision/latest?cb=20260503181311",
+        "featured": false,
+        "type": "App",
+        "category": "",
+        "screenshots": [
+            "https://store-images.s-microsoft.com/image/apps.65000.13510798882275295.c7a9548d-0fcf-4064-84c8-c243c79b9981.cd6b9dec-ef32-4a56-ae6a-67204a695ab4"
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "x86",
+        "packageFamilyName": "",
+        "size": "few mb",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "2015",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
     }
 ]
