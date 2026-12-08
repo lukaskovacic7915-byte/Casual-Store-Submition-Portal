@@ -8683,7 +8683,7 @@
         "version": "",
         "description": "Talking Santa is a mobile interaction game developed by Outfit7 and part of the Talking Tom and Friends franchise.",
         "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/talking-santa.appxbundle",
-        "iconUrl": "https://static.wikia.nocookie.net/outfit7talkingfriends/images/7/77/Talking_Santa_Icon.png/revision/latest?cb=20260503181311",
+        "iconUrl": "https://downloadr2.apkmirror.com/wp-content/uploads/2024/10/30/67153c83e4f60_com.outfit7.talkingsantafree-384x384.png",
         "featured": false,
         "type": "App",
         "category": "",
@@ -8699,6 +8699,35 @@
             "Access Your Internet Connection"
         ],
         "publishedDate": "2015",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
+    },
+        {
+        "name": "Microsoft Network Speed Test",
+        "publisher": "Microsoft Labs",
+        "version": "1.0.0.2",
+        "description": "Network Speed Test is an app released by Microsoft Research to test the cellular and Wi-Fi speed on Windows PC. Providing detailed information about the download and upload speed of your internet connections, this app also maintains the record of your previous internet connection sessions. Even though its old for around 10 years, it still works.",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/Microsoft.NetworkSpeedTest_1.0.0.23_x86__8wekyb3d8bbwe.appx",
+        "iconUrl": "https://archive.org/download/snimka-zaslona-2026-11-24-164404/Snimka%20zaslona%202026-12-08%20171152.png",
+        "featured": false,
+        "type": "App",
+        "category": "Utilities",
+        "screenshots": [
+            "https://www.thewindowsclub.com/wp-content/uploads/2013/06/Network-Speed-Test-App-for-Windows-10.png"
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "x86",
+        "packageFamilyName": "",
+        "size": "few mb",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "2016",
         "eula": "",
         "privacyPolicy": "",
         "supportedLanguages": [
