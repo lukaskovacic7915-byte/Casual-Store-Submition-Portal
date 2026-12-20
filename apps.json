@@ -8734,5 +8734,1785 @@
             "English (United States)"
         ],
         "copyright": ""
+    },
+        {
+        "id": "13",
+        "name": "Que dia é hoje",
+        "publisher": "Integral Informatica Ltda.",
+        "version": "2.1.0.17",
+        "description": "Saiba quais são as datas comemorativas de hoje e de todos os dias e meses do ano. Encontre feriados nacionais, datas importantes, dia dos santos, dia de comemoração dos profissionais e profissões, fatos e datas históricas. Com descrições detalhadas você sempre terá algo a comemorar.",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-que-dia-hoje-2.1.0.17-8139d772/QDH_2.1.0.17_AnyCPU.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/que-dia-hoje-8139d772/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Other",
+        "screenshots": [
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/que-dia-hoje-8139d772/screenshot-1.jpg",
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/que-dia-hoje-8139d772/screenshot-2.jpg",
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/que-dia-hoje-8139d772/screenshot-3.jpg",
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/que-dia-hoje-8139d772/screenshot-4.jpg",
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/que-dia-hoje-8139d772/screenshot-5.jpg",
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/que-dia-hoje-8139d772/screenshot-6.jpg"
+        ],
+        "accentColor": "#58CAFE",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/que-dia-hoje-8139d772/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "7CC1D97A.Quediahoje",
+        "size": "25.83 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "PT-BR"
+        ],
+        "submittedAt": "2026-08-12T00:02:20+00:00",
+        "storage": "github",
+        "github": {
+            "releaseId": 368918041,
+            "releaseTag": "app-que-dia-hoje-2.1.0.17-8139d772",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-que-dia-hoje-2.1.0.17-8139d772",
+            "mediaPaths": [
+                "icons/que-dia-hoje-8139d772/icon.png",
+                "icons/que-dia-hoje-8139d772/wide-logo.png",
+                "screenshots/que-dia-hoje-8139d772/screenshot-1.jpg",
+                "screenshots/que-dia-hoje-8139d772/screenshot-2.jpg",
+                "screenshots/que-dia-hoje-8139d772/screenshot-3.jpg",
+                "screenshots/que-dia-hoje-8139d772/screenshot-4.jpg",
+                "screenshots/que-dia-hoje-8139d772/screenshot-5.jpg",
+                "screenshots/que-dia-hoje-8139d772/screenshot-6.jpg"
+            ]
+        },
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        }
+    },
+    {
+        "id": "14",
+        "name": "Oi FM",
+        "publisher": "Pontomobi",
+        "version": "2.0.0.3",
+        "description": "O app da Oi FM foi criado para você que é fã de música. Além de customizar a rádio de acordo com o seu gosto, ele permite que você interaja cada vez mais com a programação, acompanhe o blog, curta os podcasts e compartilhe tudo nas redes sociais. Libere seus ouvidos. Baixe agora o app da Oi FM.",
+        "privacyPolicy": "http://www.oi.com.br/oi/sobre-a-oi/empresa/informacoes/politica-de-privacidade/",
+        "eula": "",
+        "copyright": "Todos os direitos reservados a Oi FM.",
+        "downloadUrl": "https://apps.hienob.ir/packages/oi-fm/Mobi.OiFM_2.0.0.3_neutral__fggywx4mhqwkt.appx",
+        "iconUrl": "https://apps.hienob.ir/icons/oi-fm/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Music & Audio",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.14837.9007199266385739.3ecaeea0-c8dd-45f0-8c70-4513b61a265c.027283d0-e3fc-4b3c-b3b3-fdef653949c9",
+                "caption": "Splash",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.27813.9007199266385739.afa51bdf-8a5e-41ee-93b8-17bfe74f35ff.f22a4b32-7fde-4966-833a-62a4336a9a57",
+                "caption": "Home",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.45103.9007199266385739.64d83f49-3a14-4cbb-bb66-ddf3acdf6a99.17f52a4c-f45f-498b-83d1-764dea69bcee",
+                "caption": "Notícias",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.31122.9007199266385739.48ed1b10-7411-44f8-8b9a-9512e64be6b3.efbb9583-1eec-48cb-81b9-de81bb0d648d",
+                "caption": "Podcast",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.64393.9007199266385739.e42bb88f-554c-423d-83d5-e8153f27a39b.909e4d7e-d4d5-4246-943d-651724078b2c",
+                "caption": "Cadastro",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#199DA9",
+        "wideLogoUrl": "https://apps.hienob.ir/icons/oi-fm/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": ".Mobi.OiFM",
+        "size": "4.82 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "PT-BR"
+        ],
+        "submittedAt": "2026-08-12T00:23:40+00:00",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Mig The Snep",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/a03420ec166b3481189088a29614e26d.png?size=128"
+        },
+        "features": [
+            "Musicas",
+            "Rádio",
+            "Streaming",
+            "Personalização da rádio",
+            "Notícias",
+            "Podcasts"
+        ],
+        "content_rating": "T"
+    },
+    {
+        "id": "17",
+        "name": "Chromium Embedded Framework NEW",
+        "publisher": "HienoB",
+        "version": "109.1.18.4",
+        "description": "Chromium Embedded Framework 109 for WIndows 8.1, can be used to develop webmetro apps",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "https://apps.hienob.ir/dl.php?id=1xz47Ldaer1OmJTWjB0zNXuQZDSXNNP1t&name=chromium-embedded-framework-new.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/chromium-embedded-framework-b7aef443/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Dependency",
+        "screenshots": [
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/chromium-embedded-framework-b7aef443/screenshot-1.png",
+                "caption": "",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/chromium-embedded-framework-b7aef443/wide-logo.png",
+        "architecture": "x86",
+        "packageFamilyName": "Chromium.Embedded.Framework",
+        "size": "103.05 MB",
+        "permissions": [
+            "Internet"
+        ],
+        "supportedLanguages": [
+            "en-US"
+        ],
+        "submittedAt": "2026-08-12T04:51:51+00:00",
+        "uploader": {
+            "id": "764419723055202304",
+            "username": "Memories",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/764419723055202304/35a13b082dfa687709be594d0a74cd56.png?size=128"
+        },
+        "storage": "server",
+        "github": {
+            "releaseId": 369000203,
+            "releaseTag": "app-chromium-embedded-framework-109.1.18.0-b7aef443",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-chromium-embedded-framework-109.1.18.0-b7aef443",
+            "mediaPaths": [
+                "icons/chromium-embedded-framework-b7aef443/icon.png",
+                "icons/chromium-embedded-framework-b7aef443/wide-logo.png",
+                "screenshots/chromium-embedded-framework-b7aef443/screenshot-1.png"
+            ]
+        },
+        "features": [],
+        "content_rating": "",
+        "armDownloadUrl": "",
+        "armSize": "",
+        "ageRating": 0,
+        "required_hardware": [],
+        "system_requirements": [],
+        "release_notes": "",
+        "website": "",
+        "support_forum": "",
+        "legal_codes": [],
+        "subcategory": "",
+        "storeProductId": "",
+        "accessible": true
+    },
+    {
+        "id": "18",
+        "name": "Aparat",
+        "publisher": "HienoB",
+        "version": "1.0.0.0",
+        "description": "Aparat, the most popular Iranian website. Number one in Iran and among top 200 websites across the world. Average daily successful video streams. 2010 - 2017",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-aparat-1.0.0.0-3f293886/HienoB.Aparat_1.0.0.0_AnyCPU.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/aparat-3f293886/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Video & Entertainment",
+        "screenshots": [
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/aparat-3f293886/screenshot-1.png",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/aparat-3f293886/screenshot-1.png",
+                "caption": "guguuu",
+                "altText": "guguuuuu"
+            }
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://www.aparat.com/redesign/static/img/branding/img3.png",
+        "architecture": "neutral",
+        "packageFamilyName": "HienoB.Aparat",
+        "size": "0.15 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "FA-IR"
+        ],
+        "submittedAt": "2026-08-12T12:03:13+00:00",
+        "uploader": {
+            "id": "764419723055202304",
+            "username": "Memories",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/764419723055202304/35a13b082dfa687709be594d0a74cd56.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 369209932,
+            "releaseTag": "app-aparat-1.0.0.0-3f293886",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-aparat-1.0.0.0-3f293886",
+            "mediaPaths": [
+                "icons/aparat-3f293886/icon.png",
+                "icons/aparat-3f293886/wide-logo.png",
+                "screenshots/aparat-3f293886/screenshot-1.png"
+            ]
+        },
+        "features": [],
+        "content_rating": ""
+    },
+    {
+        "id": "19",
+        "name": "AllTube Player Pro",
+        "publisher": "Kay61",
+        "version": "3.3.2.0",
+        "description": "(Only Flickr is working)  Enjoy watching YouTube videos? In case you're not aware, there are other video websites. Flickr does video too. What if you're looking for a video but just couldn't find it in YouTube. There's a chance you might find them elsewhere. And SoundCloud for music lovers is also available.This includes category, channel, video information, related videos, add comment, like, dislike, subscription, contacts, groups, favourites, playlist, upload, download and share. These features vary by channel. If you like our app, don't forget to rate it and give us your review comments.",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-alltube-player-pro-3.3.2.0-cea090b6/28621Kay61.AllTubePlayerPro_3.3.2.0_x64__y3a9xgp4arfhc.Appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/alltube-player-pro-cea090b6/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Photo & Video",
+        "screenshots": [
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/alltube-player-pro-cea090b6/screenshot-1.jpg",
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/alltube-player-pro-cea090b6/screenshot-2.jpg",
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/alltube-player-pro-cea090b6/screenshot-3.jpg",
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/alltube-player-pro-cea090b6/screenshot-4.jpg",
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/alltube-player-pro-cea090b6/screenshot-5.jpg",
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/alltube-player-pro-cea090b6/screenshot-6.jpg",
+            "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/alltube-player-pro-cea090b6/screenshot-7.jpg"
+        ],
+        "accentColor": "#E0E0E0",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/alltube-player-pro-cea090b6/wide-logo.png",
+        "architecture": "x64",
+        "packageFamilyName": "28621Kay61.AllTubePlayerPro",
+        "size": "1.41 MB",
+        "permissions": [
+            "videosLibrary",
+            "picturesLibrary",
+            "Private networks (Client & Server)",
+            "Internet (Client)",
+            "musicLibrary"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-12T11:46:18+00:00",
+        "uploader": {
+            "id": "1279100087255044126",
+            "username": "Vitorzinho",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/1279100087255044126/54329ad07d988a6237002c8f16711465.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 369210127,
+            "releaseTag": "app-alltube-player-pro-3.3.2.0-cea090b6",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-alltube-player-pro-3.3.2.0-cea090b6",
+            "mediaPaths": [
+                "icons/alltube-player-pro-cea090b6/icon.png",
+                "icons/alltube-player-pro-cea090b6/wide-logo.png",
+                "screenshots/alltube-player-pro-cea090b6/screenshot-1.jpg",
+                "screenshots/alltube-player-pro-cea090b6/screenshot-2.jpg",
+                "screenshots/alltube-player-pro-cea090b6/screenshot-3.jpg",
+                "screenshots/alltube-player-pro-cea090b6/screenshot-4.jpg",
+                "screenshots/alltube-player-pro-cea090b6/screenshot-5.jpg",
+                "screenshots/alltube-player-pro-cea090b6/screenshot-6.jpg",
+                "screenshots/alltube-player-pro-cea090b6/screenshot-7.jpg"
+            ]
+        }
+    },
+    {
+        "id": "21",
+        "name": "Readiy Pro",
+        "publisher": "Nishro Tech LLC.",
+        "version": "33.0.0.0",
+        "description": "(YOU NEED TO LOGIN WITH THE PROXY GUIDE IN THE WINDOWS 8 GROUP,YOU CAN LOGIN WITHOUT A PROXY IF YOU USE A FEEDLY TIED GOOGLE ACCOUNT [with no 2fa as far as i know] )\r\n*** Feedly/RSS news reader *** \r\n***Mark read as you scroll, Dynamic tile sizing*** \r\nReadiy is a Feedly client/RSS reader. Simple, no frill, fast (no really, it's fast), intuitive and beautiful. Give it a shot and you'll know why tens of thousands of users love Readiy. \r\n-------------------------------------------- \r\nWell reviewed by users and in the press: \r\nWinbeta.org - \"If you are on Windows 8.1, there is a free app called Readiy that makes your Feedly experience ten times better, and beautiful.\" WinRTSource.com - \"If You Don’t Download This, You’re Crazy\" \r\nWin8apps.com - \"Best Windows 8 Feedly app for your tablet\" \r\nNextofwindows.com - \"Readiy finally put my endless waiting to the end. It’s by far the best RSS Feed Reader for Feedly.\" \r\nilovefreesoftware.com - \"The features and the amount of control that you get with this app are truly recommendable\" \r\n-------------------------------------------- \r\nNote: Feedly supports multiple authentication options e.g. Google, Facebook, Twitter & Microsoft account. Create a free Feedly account at feedly.com to be able to use Readiy.\r\n -------------------------------------- \r\nHere’s how to reach us. Feature requests: readiyapp.uservoice.com Support: readiy@nishrotech.com Facebook: www.facebook.com/readiyapp",
+        "privacyPolicy": "http://readiyapp.azurewebsites.net/privacypolicy.html",
+        "eula": "",
+        "copyright": "Copyright © Nishro Tech LLC. 2013. All rights reserved.",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-readiy-pro-33.0.0.0-69393141/31098nishrotech.Readly_33.0.0.0_neutral__ap1yy96n767qr.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/readiy-pro-69393141/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "News & Weather",
+        "screenshots": [
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/readiy-pro-69393141/screenshot-1.png",
+                "caption": "Check out your articles",
+                "altText": ""
+            },
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/readiy-pro-69393141/screenshot-2.png",
+                "caption": "Uhhhh edit stuff i guess... .w.",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#002050",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/readiy-pro-69393141/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "31098nishrotech.Readly_ap1yy96n767qr",
+        "size": "0.7 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN"
+        ],
+        "submittedAt": "2026-08-12T18:18:07+00:00",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Mig The Snep",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/a03420ec166b3481189088a29614e26d.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 369563236,
+            "releaseTag": "app-readiy-pro-33.0.0.0-69393141",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-readiy-pro-33.0.0.0-69393141",
+            "mediaPaths": [
+                "icons/readiy-pro-69393141/icon.png",
+                "icons/readiy-pro-69393141/wide-logo.png",
+                "screenshots/readiy-pro-69393141/screenshot-1.png",
+                "screenshots/readiy-pro-69393141/screenshot-2.png"
+            ]
+        },
+        "features": [
+            "Feedly sync - very fast :)",
+            "Designed for Windows 8.1. Beautiful image rich layout",
+            "Multiple reading modes (Instapaper, readability, inline browser)",
+            "Sharing (Save to Pocket/Instapaper), Share full articles to OneNote, EverNote using charm.",
+            "Multiple themes (light, dark, gray, sepia)",
+            "Dynamic tile sizing or manual override",
+            "Multiple live tiles, including large tile.",
+            "Sorting, Filtering",
+            "Lots of settings",
+            "Quick access to Sync/Mark all read/Next, previous section",
+            "Mark previous as read, mark read as you scroll",
+            "Portrait mode with vertical scrolling, New 8.1 snapped mode (50/50 mode)",
+            "Keyboard fully supported (press the “?” for shortcut keys)",
+            "Mark articles read (all/week old/day old)",
+            "Safe oAuth2.0 authentication, app does not have access to your user id/password",
+            "Background worker to keep your subscriptions and feed items in sync",
+            "Expand/Collapse categories",
+            "Lots more"
+        ],
+        "content_rating": ""
+    },
+    {
+        "id": "22",
+        "name": "Readiy",
+        "publisher": "Nishro Tech LLC.",
+        "version": "33.1.0.0",
+        "description": "(YOU NEED TO LOGIN WITH THE PROXY GUIDE IN THE WINDOWS 8 GROUP,YOU CAN LOGIN WITHOUT A PROXY IF YOU USE A FEEDLY TIED GOOGLE ACCOUNT [with no 2fa as far as i know] )\r\n*** Feedly/RSS news reader *** \r\n***Mark read as you scroll, Dynamic tile sizing*** \r\nReadiy is a Feedly client/RSS reader. Simple, no frill, fast (no really, it's fast), intuitive and beautiful. Give it a shot and you'll know why tens of thousands of users love Readiy. \r\n-------------------------------------------- \r\nWell reviewed by users and in the press: \r\nWinbeta.org - \"If you are on Windows 8.1, there is a free app called Readiy that makes your Feedly experience ten times better, and beautiful.\" WinRTSource.com - \"If You Don’t Download This, You’re Crazy\" \r\nWin8apps.com - \"Best Windows 8 Feedly app for your tablet\" \r\nNextofwindows.com - \"Readiy finally put my endless waiting to the end. It’s by far the best RSS Feed Reader for Feedly.\" \r\nilovefreesoftware.com - \"The features and the amount of control that you get with this app are truly recommendable\" \r\n-------------------------------------------- \r\nNote: Feedly supports multiple authentication options e.g. Google, Facebook, Twitter & Microsoft account. Create a free Feedly account at feedly.com to be able to use Readiy.\r\n -------------------------------------- \r\nHere’s how to reach us. Feature requests: readiyapp.uservoice.com Support: readiy@nishrotech.com Facebook: www.facebook.com/readiyapp",
+        "privacyPolicy": "http://readiyapp.azurewebsites.net/privacypolicy.html",
+        "eula": "",
+        "copyright": "Copyright © Nishro Tech LLC. 2013. All rights reserved.",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-readiy-33.1.0.0-05b70f9a/31098nishrotech.readiy_33.1.0.0_neutral__ap1yy96n767qr.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/readiy-05b70f9a/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "News & Weather",
+        "screenshots": [
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/readiy-05b70f9a/screenshot-1.png",
+                "caption": "Home page!",
+                "altText": ""
+            },
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/readiy-05b70f9a/screenshot-2.png",
+                "caption": "Settings tab",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#002050",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/readiy-05b70f9a/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "31098nishrotech.readiy",
+        "size": "0.7 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN"
+        ],
+        "submittedAt": "2026-08-12T18:13:28+00:00",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Mig The Snep",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/a03420ec166b3481189088a29614e26d.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 369563331,
+            "releaseTag": "app-readiy-33.1.0.0-05b70f9a",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-readiy-33.1.0.0-05b70f9a",
+            "mediaPaths": [
+                "icons/readiy-05b70f9a/icon.png",
+                "icons/readiy-05b70f9a/wide-logo.png",
+                "screenshots/readiy-05b70f9a/screenshot-1.png",
+                "screenshots/readiy-05b70f9a/screenshot-2.png"
+            ]
+        },
+        "features": [
+            "Feedly sync - very fast :)",
+            "Designed for Windows 8.1. Beautiful image rich layout",
+            "Multiple reading modes (Instapaper, readability, inline browser)",
+            "Sharing (Save to Pocket/Instapaper), Share full articles to OneNote, EverNote using charm.",
+            "Multiple themes (light, dark, gray, sepia)",
+            "Dynamic tile sizing or manual override",
+            "Multiple live tiles, including large tile.",
+            "Sorting, Filtering",
+            "Lots of settings",
+            "Quick access to Sync/Mark all read/Next, previous section",
+            "Mark previous as read, mark read as you scroll",
+            "Portrait mode with vertical scrolling, New 8.1 snapped mode (50/50 mode)",
+            "Keyboard fully supported (press the “?” for shortcut keys)",
+            "Mark articles read (all/week old/day old)",
+            "Safe oAuth2.0 authentication, app does not have access to your user id/password",
+            "Background worker to keep your subscriptions and feed items in sync",
+            "Expand/Collapse categories",
+            "Lots more"
+        ],
+        "content_rating": ""
+    },
+    {
+        "id": "23",
+        "name": "Show your vote: YES or NO",
+        "publisher": "Masicroft",
+        "version": "1.0.0.0",
+        "description": "Are you voting in a public event? Do you want to see if your audience agree with you or not? Install this simple app and you or your audience can vote. Yes or No, no any others choises. Make your choice!",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "https://github.com/kitty93341-commits/Windows8Appx/raw/refs/heads/main/APPs/18261Masicroft.PublicVoteYesorNo_1.0.0.0_neutral__gs23gqwsve9ze.appx",
+        "iconUrl": "https://i.ibb.co/JjmPdmwh/logo-square-Logo-scale-180.png",
+        "featured": false,
+        "type": "App",
+        "category": "Other",
+        "screenshots": [
+            {
+                "url": "https://i.ibb.co/65TpmK2/IMG-3028.png",
+                "caption": "Masicroft Production",
+                "altText": ""
+            },
+            {
+                "url": "https://i.ibb.co/XfqZyFNs/IMG-3029.png",
+                "caption": "Vote: Yes or No?",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://i.ibb.co/Jw5cs2kf/IMG-3030.png",
+        "architecture": "neutral",
+        "packageFamilyName": "18261Masicroft.PublicVoteYesorNo",
+        "size": "0.46 MB",
+        "permissions": [
+            "None"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-12T19:07:53+00:00",
+        "uploader": {
+            "id": "1352463463326289992",
+            "username": "quickviper10069",
+            "avatarUrl": "https://cdn.discordapp.com/embed/avatars/0.png"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 0,
+            "releaseTag": "",
+            "releaseUrl": "",
+            "mediaPaths": []
+        },
+        "features": [],
+        "content_rating": "E"
+    },
+    {
+        "id": "24",
+        "name": "Canopy (Trellis)",
+        "publisher": "Brad Stevenson",
+        "version": "0.9.2.0",
+        "description": "(This app has been patched with Trellis)\r\nCanopy is the best app to browse Vine on Windows 8.1\r\n\r\nUsing Canopy you can browse through your feeds, view and find users, plus comment, like and revine posts. All within a beautifully designed interface optimized for Windows 8.1.\r\n\r\n\r\nFeel free to email CanopyApp@outlook.com with feedback, feature requests and issues.",
+        "privacyPolicy": "http://www.BradStevenson.co/Canopy/Privacy.html",
+        "eula": "mailto:CanopyApp@outlook.com",
+        "copyright": "Brad Stevenson",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-canopy-trellis-0.9.2.0-82416997/Canopy_0.9.2.0_AnyCPU.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/canopy-trellis-82416997/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Social",
+        "screenshots": [
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/canopy-trellis-82416997/screenshot-1.png",
+                "caption": "Home",
+                "altText": ""
+            },
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/canopy-trellis-82416997/screenshot-2.png",
+                "caption": "Food channel",
+                "altText": ""
+            },
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/canopy-trellis-82416997/screenshot-3.png",
+                "caption": "Searched up user",
+                "altText": ""
+            },
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/canopy-trellis-82416997/screenshot-4.png",
+                "caption": "Dark Mode",
+                "altText": ""
+            },
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/canopy-trellis-82416997/screenshot-5.png",
+                "caption": "Explore the channels!",
+                "altText": ""
+            },
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/canopy-trellis-82416997/screenshot-6.png",
+                "caption": "Channel #1",
+                "altText": ""
+            },
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/canopy-trellis-82416997/screenshot-7.png",
+                "caption": "Check this user out (For example)",
+                "altText": ""
+            },
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/canopy-trellis-82416997/screenshot-8.png",
+                "caption": "Wooahhh no way someone liked your post!!",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#00BF8F",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/canopy-trellis-82416997/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "45435BradStevenson.Canopy",
+        "size": "0.93 MB",
+        "permissions": [
+            "Internet (Client)",
+            "videosLibrary",
+            "webcam",
+            "microphone"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-12T17:44:02+00:00",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Mig The Snep",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/a03420ec166b3481189088a29614e26d.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 369565540,
+            "releaseTag": "app-canopy-trellis-0.9.2.0-82416997",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-canopy-trellis-0.9.2.0-82416997",
+            "mediaPaths": [
+                "icons/canopy-trellis-82416997/icon.png",
+                "icons/canopy-trellis-82416997/wide-logo.png",
+                "screenshots/canopy-trellis-82416997/screenshot-1.png",
+                "screenshots/canopy-trellis-82416997/screenshot-2.png",
+                "screenshots/canopy-trellis-82416997/screenshot-3.png",
+                "screenshots/canopy-trellis-82416997/screenshot-4.png",
+                "screenshots/canopy-trellis-82416997/screenshot-5.png",
+                "screenshots/canopy-trellis-82416997/screenshot-6.png",
+                "screenshots/canopy-trellis-82416997/screenshot-7.png",
+                "screenshots/canopy-trellis-82416997/screenshot-8.png"
+            ]
+        },
+        "features": [
+            "Login with Twitter or email",
+            "Use in light or dark themes",
+            "View Users, Channels and feeds",
+            "Easily Repost, comment and like Vines",
+            "Search for users and tags",
+            "View your activity and edit your profile",
+            "Share to Facebook + Twitter"
+        ],
+        "content_rating": "T"
+    },
+    {
+        "id": "25",
+        "name": "Nextgen Reader",
+        "publisher": "Next Matters",
+        "version": "2.5.0.210",
+        "description": "(LOGIN USING THE FEEDLY SIGN IN PROXY GUIDE ON THE WINDOWS 8 GROUP)\r\nA fast, clean and powerful RSS news reader for Windows 8.1. Requires feedly account for login. We're continuously working on new updates and improvements. Please share your feedback through app or visit us at: http://nextmatters.com/",
+        "privacyPolicy": "http://nextmatters.com/privacy/",
+        "eula": "",
+        "copyright": "Copyright © 2015, NextMatters.",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-nextgen-reader-2.5.0.210-52f97e5e/6205NextMatters.Next_2.5.0.210_neutral.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/nextgen-reader-52f97e5e/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "News & Weather",
+        "screenshots": [
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.19655.9007199266242697.4fec6ef7-dc7d-462d-8413-f425d3044875.4c0eca32-4573-4d65-8f56-43f787c8a27a",
+                "caption": "Home screen (Light mode)",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.63076.9007199266242697.1f1406fd-5344-485d-95e0-f263d6c21e26.99daf2bf-d885-498f-b1b8-3ded1b8b249c",
+                "caption": "Home screen (Light mode)",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.50699.9007199266242697.d17e5f9c-ece0-427f-b408-e317325d8c9a.9b0178f7-af29-4e6f-a917-d7111ad1b62c",
+                "caption": "PIN!!!!!!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.45302.9007199266242697.ef01358b-31a3-4474-8b29-5f901a1765cf.befbc405-b801-48ae-b0cf-a4f91ffabe75",
+                "caption": "Read",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.18905.9007199266242697.c0babc2f-b141-4caf-95c1-44aeac0acbcf.56c34167-8c38-495d-86f1-43fb565ed929",
+                "caption": "Read while in portrait",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.26692.9007199266242697.6cc53a66-f1ff-4dfe-a935-77bcd60123bb.26b21533-f53a-4285-80b2-505a5928a3b7",
+                "caption": "I dont fucking know what this does",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#008299",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/nextgen-reader-52f97e5e/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "6205NextMatters.NextgenReader",
+        "size": "1.77 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Private networks (Client & Server)",
+            "Internet (Client & Server)"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-12T23:34:01+00:00",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Mig The Snep",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/a03420ec166b3481189088a29614e26d.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 369584512,
+            "releaseTag": "app-nextgen-reader-2.5.0.210-52f97e5e",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-nextgen-reader-2.5.0.210-52f97e5e",
+            "mediaPaths": [
+                "icons/nextgen-reader-52f97e5e/icon.png",
+                "icons/nextgen-reader-52f97e5e/wide-logo.png"
+            ]
+        },
+        "features": [],
+        "content_rating": ""
+    },
+    {
+        "id": "26",
+        "name": "Reddit on ReddHub",
+        "publisher": "Reddit Anonymous",
+        "version": "5.13.0.0",
+        "description": "(USE YOUR REDDIT_SESSION COOKIE ON THE PASSWORD TEXTBOX,USERNAME SHOULD BE JUST YOUR REDDIT USERNAME)\r\nLove funny pictures? What about cute animals? Or interesting Topics? Want to kill some time on things you enjoy? ReddHub is your go to source!\r\nReddHub is the next evolution of client apps for Reddit.com and the premier reddit app for Windows 8. While maintaining a rich modern experience, ReddHub is feature rich and designed from the ground-up to make it easy to browse your favorite reddit content whether you're using touch or keyboard! Do you love Reddit? Then you will love ReddHub.\r\nReddHub is stable. It's fast. It's elegant. It makes browsing reddit fun, exciting, and simple. Talk to the developers at /r/reddhub or http://www.reddhubwin8.com!\r\nWhat makes ReddHub the premier Reddit client for Windows 8?\r\nJust take a look at the features list or read what others have to say to see just some of what ReddHub offers!\r\n\"the best Reddit app for Windows 8 so far is ReddHub\" - TechRadar\r\n\"One of the nine killer social media apps in Windows 8\" - SproutSocial\r\nFeatured in \"The Best Windows 8 Apps To Install On Your PC / RT Tablet Right Now!\" - RedmondPie\r\nFeatured in \"10 best Windows 8 social apps\" listing - TechRadar",
+        "privacyPolicy": "http://reddhubwin8.com/privacy-policy/",
+        "eula": "",
+        "copyright": "Copyright © Feras Moussa",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-reddit-on-reddhub-5.13.0.0-cf8f7ed7/36114Feras.ReddHub_5.13.0.0_neutral__f4gsjrqj9hqv6.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/reddit-on-reddhub-cf8f7ed7/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Social",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.12087.9007199266252136.4c6da4d9-1fcf-4486-a969-dc0be4fad2c1.766ff532-a89f-40a6-bf85-ed029c66d6bb",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.58010.9007199266252136.56ff6e8c-cea7-41a4-86cc-b41d9f705866.868c16d6-58b8-488b-a15f-6198c805100b",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.50604.9007199266252136.9685792c-c375-4c46-b314-07b94c87cdda.7998b416-30c2-4287-b5b1-dc4981c8d4fd",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.30302.9007199266252136.13fc2bec-e4ae-4cae-a9fc-44e0b874dbea.8631f458-b2e8-4366-ac42-caeb681d1056",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.40389.9007199266252136.ade68eeb-842e-467b-8c22-5b085131a0be.063be11c-7420-47b6-b508-0d24723078f3",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.48336.9007199266252136.217866d3-6f8e-42fc-893a-12b1637519ae.77547a1a-ed5b-434b-8cee-7d2e15179d89",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.27922.9007199266252136.15e6a0db-543a-4be2-b32b-2a7adc2f8c6f.8b7f407d-dff9-4fd5-82f2-865cdf4f9daf",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.25392.9007199266252136.f50eea23-4014-42aa-924c-854d80d19d04.45a62027-aa7d-428b-8a8f-ea8fe2d3c984",
+                "caption": "",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#E7E7E7",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/reddit-on-reddhub-cf8f7ed7/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "36114Feras.ReddHub",
+        "size": "1.38 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-12T23:23:12+00:00",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Mig The Snep",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/a03420ec166b3481189088a29614e26d.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 369584604,
+            "releaseTag": "app-reddit-on-reddhub-5.13.0.0-cf8f7ed7",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-reddit-on-reddhub-5.13.0.0-cf8f7ed7",
+            "mediaPaths": [
+                "icons/reddit-on-reddhub-cf8f7ed7/icon.png",
+                "icons/reddit-on-reddhub-cf8f7ed7/wide-logo.png"
+            ]
+        },
+        "features": [],
+        "content_rating": "T"
+    },
+    {
+        "id": "27",
+        "name": "Climatempo",
+        "publisher": "CLIMATEMPO",
+        "version": "1.1.0.17",
+        "description": "O maior e mais completo canal sobre o tempo em suas mãos! Quer saber a previsão do tempo para o final de semana na praia? Tem dúvida sobre o clima e previsão do tempo em todas as cidades do Brasil e do Mundo nos próximos dias? Com o aplicativo da Climatempo você poderá saber se espera por chuva ou por sol, além de poder assistir aos vídeos, ver imagens de satélite para o Brasil e Regiões e condições dos Aeroportos. Você poderá compartilhar as notícias sobre o tempo no Brasil e no Mundo pela previsão Internacional.",
+        "privacyPolicy": "http://www.climatempo.com.br/politica-de-privacidade/",
+        "eula": "",
+        "copyright": "Copyright © 2014, Climatempo",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-climatempo-1.1.0.17-31ef8498/W81.ClimaTempo_1.1.0.17_AnyCPU.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/climatempo-31ef8498/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "News & Weather",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.45847.9007199266369510.502ab229-0fb6-4008-9481-b197125cb721.f5ae5b52-4379-425b-b3e3-1bf56854bda6",
+                "caption": "Previsão do Praias",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.18011.9007199266369510.2f765874-19c4-412f-8218-2f83af65c7e6.706ea792-a436-48fa-971b-2e59157fc6fe",
+                "caption": "Previsão do Cidade",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.2371.9007199266369510.09d8334b-c99c-4dac-9e82-90d756108927.6616b7ac-3aa7-4341-91db-53207a2d532f",
+                "caption": "Pesquisas recentes",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.1017.9007199266369510.613bfc51-93b4-41af-9723-bc88b093bd36.b7e11d5c-c350-4f5a-b27d-4d8c0e4d8b15",
+                "caption": "Semantic Zoom",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.22779.9007199266369510.bc30b3a5-4fc4-4abf-9b37-e8f9c3e97d08.b588bdf8-ced8-4d89-90a0-cf96ec4595cd",
+                "caption": "Videos do previsão",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.32692.9007199266369510.22d5ea89-f850-4d2f-abe8-ca2cead375fe.5992859a-22db-4d48-8179-93ab30a1c09c",
+                "caption": "#fotografeotempo",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.3234.9007199266369510.29535c9b-ffb4-4fa5-a881-c11f60c8888c.c9f0653c-d4b4-40b4-b324-0f7fe2cd5dc7",
+                "caption": "Envie sua foto",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.6552.9007199266369510.5d66deee-4bc7-4b58-96aa-6425f73d1821.3259feac-1e76-4f56-b9ce-4bf76161e465",
+                "caption": "Imagens de Satélite",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#1F5D7F",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/climatempo-31ef8498/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "CLIMATEMPO.Climatempo",
+        "size": "35.16 MB",
+        "permissions": [
+            "Internet (Client)",
+            "picturesLibrary",
+            "webcam"
+        ],
+        "supportedLanguages": [
+            "PT-BR"
+        ],
+        "submittedAt": "2026-08-12T23:27:37+00:00",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Mig The Snep",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/a03420ec166b3481189088a29614e26d.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 369584641,
+            "releaseTag": "app-climatempo-1.1.0.17-31ef8498",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-climatempo-1.1.0.17-31ef8498",
+            "mediaPaths": [
+                "icons/climatempo-31ef8498/icon.png",
+                "icons/climatempo-31ef8498/wide-logo.png"
+            ]
+        },
+        "features": [
+            "Previsão do tempo, Brasil, Praias, Mundo, Aeroportos tempo real",
+            "Videos do Previsão do tempo diariamente",
+            "Imagens de Satélite diariamente",
+            "Fotos dos usuários. Envie sua foto",
+            "Pesquisas recentes\""
+        ],
+        "content_rating": "E10+"
+    },
+    {
+        "id": "28",
+        "name": "Dailyaha",
+        "publisher": "Yisoubi Co. Ltd.",
+        "version": "3.1.3.399",
+        "description": "(Use the Feedly proxy sign in method to log in your feedly account into this app for the \"Accounts\" section)\r\nDailyaha is a smart and friendly news reader that allows you to follow your favorite news, videos, magazines, and blogs in multiple languages and global regions. Browse through extensive content catalog to create a fully personalized news reading experience. Read beautifully presented articles arranged in a magazine layout, and view interesting YouTube videos in full-screen. Also, with the 3D page flipping effect, the smooth transition gives you the feel of actually flipping a book.",
+        "privacyPolicy": "http://www.esobi.com/privacy.jsp",
+        "eula": "",
+        "copyright": "Copyright © 2015 esobi Inc.",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-dailyaha-3.1.3.399-03caa4dc/esobiIncorporated.Dailyaha_3.1.3.399_x86__sngswjb5h6fyg.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/dailyaha-03caa4dc/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "News & Weather",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.30265.9007199266613740.f2de768c-a93c-4b34-bf4b-64276d031725.5934a3f1-4f0c-45c2-b774-108a7ea95166",
+                "caption": "See the rest of the app yourself :)",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#452915",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/dailyaha-03caa4dc/wide-logo.png",
+        "architecture": "x86",
+        "packageFamilyName": "esobiIncorporated.Dailyaha",
+        "size": "4.93 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "DE",
+            "EN",
+            "ES",
+            "FR",
+            "IT"
+        ],
+        "submittedAt": "2026-08-12T23:43:56+00:00",
+        "features": [],
+        "content_rating": "",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Mig The Snep",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/a03420ec166b3481189088a29614e26d.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 369708586,
+            "releaseTag": "app-dailyaha-3.1.3.399-03caa4dc",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-dailyaha-3.1.3.399-03caa4dc",
+            "mediaPaths": [
+                "icons/dailyaha-03caa4dc/icon.png",
+                "icons/dailyaha-03caa4dc/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "29",
+        "name": "smth game",
+        "publisher": "cafestock.ir",
+        "version": "1.0.0.0",
+        "description": "you type words and you win...",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "yes",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-smth-game-1.0.0.0-de8e5071/smth-game_1.0.0.0_AnyCPU.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/smth-game-de8e5071/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Action",
+        "screenshots": [
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/smth-game-de8e5071/screenshot-1.webp",
+                "caption": "",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#111111",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/smth-game-de8e5071/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "fe294f9c-7f09-4acb-870b-ad7547c7fdaa",
+        "size": "0.01 MB",
+        "permissions": [
+            "momo"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-13T13:01:47+00:00",
+        "features": [
+            "it can stuff",
+            "ye"
+        ],
+        "content_rating": "AO",
+        "uploader": {
+            "id": "764419723055202304",
+            "username": "Memories",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/764419723055202304/35a13b082dfa687709be594d0a74cd56.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 369918553,
+            "releaseTag": "app-smth-game-1.0.0.0-de8e5071",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-smth-game-1.0.0.0-de8e5071",
+            "mediaPaths": [
+                "icons/smth-game-de8e5071/icon.png",
+                "icons/smth-game-de8e5071/wide-logo.png",
+                "screenshots/smth-game-de8e5071/screenshot-1.webp"
+            ]
+        }
+    },
+    {
+        "id": "30",
+        "name": "Roger SoundBoard",
+        "publisher": "Reef Details",
+        "version": "1.1.0.1",
+        "description": "Soundboard for everyone's favorite alien, Roger from American Dad. There is also a stop button included with the soundboard so you can stop the sounds from playing.",
+        "privacyPolicy": "http://reefdetails.com/windows-8-privacy-policy/",
+        "eula": "",
+        "copyright": "Copyright © 2012, Reef Details, Inc.",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-roger-soundboard-1.1.0.1-64447977/59027ReefDetails.RogerSoundBoard_2014.216.2336.4081_neutral_-_13pga76mbs80c.appxbundle",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/roger-soundboard-64447977/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Entertainment",
+        "screenshots": [
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.25410.9007199266524825.368ae158-88f0-4799-b99e-6c9c868ad9c2.ddcf0a23-ee7b-4142-883e-26a2b0fac6e9",
+                "caption": "SoundBoard screen",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.39434.9007199266524825.a8ae50f9-6739-4c1e-a7db-e05d649c9093.1d6c7cf0-8e4b-41ff-9ced-e7d9ba410f38",
+                "caption": "The about screen",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.22812.9007199266524825.b20961c5-ee49-4e9c-a366-4e01261deffa.c76797f7-33dd-42c1-9950-42a541cc7eb4",
+                "caption": "The privacy policy",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#0A1C3F",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/roger-soundboard-64447977/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "59027ReefDetails.RogerSoundBoard",
+        "size": "10.31 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-13T23:43:31+00:00",
+        "features": [
+            "Some of the best sound from Roger",
+            "Sound bites, personas, and songs"
+        ],
+        "content_rating": "E",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Mig The Snep",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/62d40e36b33acd0788795b56079542ff.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 370284081,
+            "releaseTag": "app-roger-soundboard-1.1.0.1-64447977",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-roger-soundboard-1.1.0.1-64447977",
+            "mediaPaths": [
+                "icons/roger-soundboard-64447977/icon.png",
+                "icons/roger-soundboard-64447977/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "31",
+        "name": "TuneIn for Dell",
+        "publisher": "TuneIn",
+        "version": "255.0.0.0",
+        "description": "TuneIn Radio is a new way to listen to music, sports, and news from every corner of the earth, with over 60,000 radio stations and 2 million on-demand programs. \r\n************************************************************************************** \r\n\"TuneIn has become a powerhouse in streaming music.\" – Gigaom \r\n\"TuneIn Radio rises to the top among streaming music apps.” – The Guardian **************************************************************************************",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-tunein-for-dell-255.0.0.0-286a6eda/Tuneinv255.0.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/tunein-for-dell-286a6eda/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Music & Audio",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.16006.9007199266246397.c2e75d0b-e8a0-4bbc-b13a-9e247f2792bf.f927f2f3-a672-47e8-8824-d94e2fcc8e67",
+                "caption": "When you open TuneIn, the world is at your fingertips – start exploring!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.32498.9007199266246397.844b26d6-50c3-4e91-9c0e-55aa600d56a3.3cd52b36-c3b7-4bd3-b604-40b081bf279d",
+                "caption": "Browse through every genre of music to find your new favorite station",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.2730.9007199266246397.197c1848-918e-420a-ad9f-651d506c0cb4.12e9ef41-9b84-40f2-b9dc-5a762032e32a",
+                "caption": "TuneIn has thousands of stations for every genre of music – find your new favorites!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.14843.9007199266246397.e33c6b78-92fe-4653-b22d-bc1c47cf0c9e.cbed3542-14c9-4406-963a-9e2994267f50",
+                "caption": "See what’s playing now, and related stuff you’ll love",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.33943.9007199266246397.451a0fe5-8aa8-4915-bf1a-d1515f2d0905.df91ff84-cb9b-4a38-ab2f-ce3586029808",
+                "caption": "Snap view lets you use other apps while listening to TuneIn",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.45482.9007199266246397.11f66097-8e86-45a9-bc00-ae32fa1144a4.fb0db482-c9be-4120-9426-354776795b76",
+                "caption": "The TuneIn app tile on your Start Hub is your audio gateway to the world",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.50486.9007199266246397.a41a932e-86e6-4503-81c5-705f4caa5081.ae4575cd-3450-4e8b-868a-11a6d2c59451",
+                "caption": "Easily see what’s playing on the live tile",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#101010",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/tunein-for-dell-286a6eda/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "TuneIn.TuneInforDell",
+        "size": "5.96 MB",
+        "permissions": [
+            "Internet (Client)",
+            "location"
+        ],
+        "supportedLanguages": [
+            "EN-US",
+            "ES-ES",
+            "DE-DE",
+            "FR-FR",
+            "IT-IT"
+        ],
+        "submittedAt": "2026-08-14T00:45:41+00:00",
+        "features": [
+            "Find and listen to your favorite artists, teams, comedians or talk hosts",
+            "Explore the world by listening to live radio from thousands of cities",
+            "Tune in to ESPN, BBC, CBS, TEDTalks and more!",
+            "Pin to Start your favorite stations",
+            "Add stations and shows to your presets",
+            "Play your programs in the background while you use other apps"
+        ],
+        "content_rating": "T",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Mig The Snep",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/62d40e36b33acd0788795b56079542ff.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 370287323,
+            "releaseTag": "app-tunein-for-dell-255.0.0.0-286a6eda",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-tunein-for-dell-255.0.0.0-286a6eda",
+            "mediaPaths": [
+                "icons/tunein-for-dell-286a6eda/icon.png",
+                "icons/tunein-for-dell-286a6eda/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "32",
+        "name": "Tileophile",
+        "publisher": "Liquid Daffodil",
+        "version": "1.2.1.3",
+        "description": "Do you love Tiles? Live tiles, random tiles, fun tiles, or just love to take advantage of the coolest, newest features of Windows tiles on your Start Screen? If you’re a “tile-aholic” you’ll love Tileophile!\r\n\r\nPin just about every type of thing imaginable to your Start Screen, including shortcuts, spacers, local weather, cool symbols, your own words, create group headings, the list goes on and on with Tileophile!",
+        "privacyPolicy": "http://www.liquiddaffodil.com/Tileophile/privacy.htm",
+        "eula": "",
+        "copyright": "All rights reserved. Copyright ©2014 Liquid Daffodil.",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-tileophile-1.2.1.3-58063073/LiquidDaffodil.Tileophile_2014.724.1841.825_neutral_-_3sywn08pm3zd6.appxbundle",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/tileophile-58063073/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Utilities",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.22054.9007199266258329.db6c38f6-655e-4017-a8d0-1d80436fdbe2.e4386080-a77a-4809-8230-35120421cc47",
+                "caption": "Create tiles for handy tools, like a clock or coffee finder!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.38308.9007199266258329.ffedb224-33a3-445e-a9ab-ec43770f9fd3.753b3d28-69d9-41bf-8c03-578de20aad26",
+                "caption": "Pin Tiles that get updated all day long, like Gold and Stock Quotes, and even random Xbox Music, Movies, and more!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.27143.9007199266258329.0f2efebb-5beb-492f-bff7-9e27e7dac8cb.1db34681-1077-457f-8892-a2469453a29c",
+                "caption": "Add some organization to your Start Screen with all kinds of elements!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.29434.9007199266258329.fdf9ff06-7e06-4540-bd54-2e0d3ed812cd.58e54970-6d85-48d8-bfe0-cccaafc521cf",
+                "caption": "Fun and fascinating information to be spoken to you!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.39922.9007199266258329.dc37bc26-9c7d-4009-91d3-7f0f34a2354f.0973917e-dffa-4bf8-9068-906e24fc5555",
+                "caption": "See all your Tile activity in one easy location!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.7218.9007199266258329.5224129b-57c7-426a-bbdb-c5c9e0978d1d.1cff86d3-2073-45c0-a3de-40df5357f601",
+                "caption": "Create Group Headings or Phrases!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.12632.9007199266258329.c919450a-1a11-46d2-a0a7-a6f094a23546.b82a13e0-fea2-4eb9-b8d5-f598744d5131",
+                "caption": "Add cool symbols like a Peace Sign or Yin & Yang!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.31535.9007199266258329.b272af5b-0a65-4896-9aab-56d62d85b56c.7e81e0f9-f1a0-4f5d-b450-b1e3b5734151",
+                "caption": "Customize the background colors of your Tiles!",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#0072C6",
+        "wideLogoUrl": "https://apps.hienob.ir/icons/tileophile-32/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "LiquidDaffodil.Tileophile",
+        "size": "12.29 MB",
+        "permissions": [
+            "Internet (Client)",
+            "picturesLibrary",
+            "musicLibrary",
+            "videosLibrary",
+            "location",
+            "microphone"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-14T01:08:13+00:00",
+        "features": [
+            "Current Time & Date!",
+            "Updated Gold & Silver Prices!",
+            "Local Weather!",
+            "Random Apps from the Windows Store!",
+            "Random Movies from tMDB!",
+            "Random Songs from Xbox Music!",
+            "Create Start Group Headings!",
+            "Shortcuts to Wi-fi, Lockscreen, etc.",
+            "Coffee Finder!",
+            "Battery Status!",
+            "Current Elevation!",
+            "Fake “Fictional” Contacts!",
+            "Cool Symbols, Words, and Arrows!"
+        ],
+        "content_rating": "T",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Mig The Snep",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/62d40e36b33acd0788795b56079542ff.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 370300453,
+            "releaseTag": "app-tileophile-1.2.1.3-58063073",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-tileophile-1.2.1.3-58063073",
+            "mediaPaths": [
+                "icons/tileophile-58063073/icon.png",
+                "icons/tileophile-58063073/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "33",
+        "name": "Tetris NR",
+        "publisher": "Dev2You",
+        "version": "1.0.0.1",
+        "description": "Tetris NR is a puzzle game where you slide blocks into place and try to get a highscore",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "https://github.com/kitty93341-commits/Windows8Appx/releases/download/BigLoad/Dev2You.Tetris2011NR.1.0.0.1.appx",
+        "iconUrl": "https://raw.githubusercontent.com/kitty93341-commits/Windows8Appx/refs/heads/main/Icons/TetrisNR.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Puzzle",
+        "screenshots": [
+            {
+                "url": "https://apps.hienob.ir/screenshots/tetris-nr-33/screenshot-1.jpg",
+                "caption": "Start Page",
+                "altText": ""
+            },
+            {
+                "url": "https://apps.hienob.ir/screenshots/tetris-nr-33/screenshot-2.jpg",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://apps.hienob.ir/screenshots/tetris-nr-33/screenshot-3.jpg",
+                "caption": "",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://raw.githubusercontent.com/kitty93341-commits/Windows8Appx/refs/heads/main/WideIcon/TetrisNRWide.png",
+        "architecture": "neutral",
+        "packageFamilyName": "43308Dev2You.Tetris11NR",
+        "size": "6.74 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-14T01:27:50+00:00",
+        "features": [
+            "Leaderboard"
+        ],
+        "content_rating": "E",
+        "uploader": {
+            "id": "1352463463326289992",
+            "username": "quickviper10069",
+            "avatarUrl": "https://cdn.discordapp.com/embed/avatars/0.png"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 0,
+            "releaseTag": "",
+            "releaseUrl": "",
+            "mediaPaths": [
+                "screenshots/tetris-nr-b77b0180/screenshot-2.jpg"
+            ]
+        }
+    },
+    {
+        "id": "34",
+        "name": "Walmart Live Better",
+        "publisher": "Rogers Publishing Limited",
+        "version": "1.0.14.715",
+        "description": "Filled with quick and easy recipes and family advice, along with real-life home décor, beauty and fashion ideas, Walmart Live Better magazine is dedicated to Moms who shop at Canada's favourite retailer.",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "https://github.com/kitty93341-commits/Windows8Appx/releases/download/BigLoad/RogersPublishingLimited.WalmartLiveBetter_1.0.14.715_x86__5thrdry4wbpyj.appx",
+        "iconUrl": "https://raw.githubusercontent.com/kitty93341-commits/Windows8Appx/refs/heads/main/Icons/WalmartLiveBetterApp.png",
+        "featured": false,
+        "type": "App",
+        "category": "Education",
+        "screenshots": [
+            {
+                "url": "https://i.ibb.co/xTtV8Wt/IMG-3053.jpg",
+                "caption": "Walmart Live Better",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#007DC3",
+        "wideLogoUrl": "https://i.ibb.co/FqDg9Hpq/2026-08-14-0s1-Kleki.png",
+        "architecture": "x86",
+        "packageFamilyName": "RogersPublishingLimited.WalmartLiveBetter",
+        "size": "6.58 MB",
+        "permissions": [
+            "Private networks (Client & Server)",
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN"
+        ],
+        "submittedAt": "2026-08-14T01:35:40+00:00",
+        "features": [],
+        "content_rating": "E",
+        "uploader": {
+            "id": "1352463463326289992",
+            "username": "quickviper10069",
+            "avatarUrl": "https://cdn.discordapp.com/embed/avatars/0.png"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 0,
+            "releaseTag": "",
+            "releaseUrl": "",
+            "mediaPaths": []
+        }
+    },
+    {
+        "id": "35",
+        "name": "Sudoku Win8",
+        "publisher": "WeTechGroup",
+        "version": "1.1.0.24",
+        "description": "The objective of Sudoku is to fill a 9x9 grid with digits so each column, each row and each of the nine 3x3 sub-grids contain all of the digits from 1 to 9.   You are sure to have fun with this polished version of the game.",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "https://apps.hienob.ir/packages/sudoku-win8-35/55125WeTechGroup.SudokuWin8_1.1.0.24_neutral__cnk2qg374q5sp-1-.appx",
+        "iconUrl": "https://apps.hienob.ir/icons/sudoku-win8-35/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Puzzle & Trivia",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.30196.9007199266242744.7a8eb032-828d-4ed1-83ad-81b53b2ee7e5.55ad4fde-7b49-4b3e-b03e-73d860af00a3",
+                "caption": "Blue Jazz Theme (7 Themes To Choose From)",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.53789.9007199266242744.02ab6f4c-b526-4a35-b6a6-fdf1f4366883.ca7e4c88-3f9c-4e75-9664-be7a5ec1d065",
+                "caption": "Green Fields (7 Themes To Choose From)",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.23482.9007199266242744.b2ace5b6-fba1-43f1-bb69-d00e4475ea91.3f77fdd1-1415-4d1d-8fae-b967df831236",
+                "caption": "Pretty in Pink (7 Themes To Choose From)",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.17404.9007199266242744.9e185a7b-f5cb-481b-ba51-be361766e17a.b836d379-796c-4c17-a1de-3147ec0d7abc",
+                "caption": "We offer four difficulty levels (easy, medium, hard, and very difficult).",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.59152.9007199266242744.1d08964b-3930-4884-b408-3f4bc42f64f5.c74b9703-bfd0-4b7b-876c-3195ef2e87ae",
+                "caption": "The game also includes hints, validation and best time by difficulty level.",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#404040",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/sudoku-win8-a511e379/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "55125WeTechGroup.SudokuWin8",
+        "size": "4.08 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN-US",
+            "zh-Hans",
+            "zh-Hant",
+            "de",
+            "pt"
+        ],
+        "submittedAt": "2026-08-14T06:11:39+00:00",
+        "features": [
+            "4 Difficulty Levels",
+            "Timer, Hints and Cell Validation",
+            "Best Times By Difficulty Level",
+            "Several Custom Themes to Choose From"
+        ],
+        "content_rating": "E",
+        "uploader": {
+            "id": "764419723055202304",
+            "username": "Memories",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/764419723055202304/35a13b082dfa687709be594d0a74cd56.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 370383992,
+            "releaseTag": "app-sudoku-win8-1.1.0.24-a511e379",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-sudoku-win8-1.1.0.24-a511e379",
+            "mediaPaths": [
+                "icons/sudoku-win8-a511e379/icon.png",
+                "icons/sudoku-win8-a511e379/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "36",
+        "name": "Arkkanoid 8",
+        "publisher": "Gamer Bear",
+        "version": "1.4.0.37",
+        "description": "Arkanoid 8 is a classic ball & brick breakout game, where playability is King. \r\n\r\nUse the paddle to break all the bricks in the level and rush through the 200 levels!",
+        "privacyPolicy": "http://www.gamerbear.com/web/privacy.html",
+        "eula": "",
+        "copyright": "Copyright 2012, 2015 Gamer Bear",
+        "downloadUrl": "https://apps.hienob.ir/packages/arkkanoid-8-36/53388MutantBearGames.Arkkanoid8_1.4.0.37_neutral__5pfgqq4dahhzr.appx",
+        "iconUrl": "https://apps.hienob.ir/icons/arkkanoid-8-36/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Action & Adventure",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.11905.9007199266534922.60dbb3bd-1360-4a20-95e1-aa35778d16c8.cfa46424-2da4-42c9-82a7-07854752c3c4",
+                "caption": "Classic brick and ball game!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.17576.9007199266534922.a027e428-d730-4250-9a59-4af632579699.9bc65c56-3283-4803-a678-b354ea5bf8b1",
+                "caption": "Tons of levels!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.6380.9007199266534922.b9001700-bae3-4c65-a3c7-1408cfe58acb.5d816b44-6038-497c-95dd-be59b98546e4",
+                "caption": "Nice powerups!",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#BF0000",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/arkkanoid-8-53230159/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "53388MutantBearGames.Arkkanoid8",
+        "size": "5.6 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-14T06:26:16+00:00",
+        "features": [
+            "Classic gameplay!",
+            "200 levels.",
+            "Medal system."
+        ],
+        "content_rating": "E",
+        "uploader": {
+            "id": "764419723055202304",
+            "username": "Memories",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/764419723055202304/35a13b082dfa687709be594d0a74cd56.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 370389307,
+            "releaseTag": "app-arkkanoid-8-1.4.0.37-53230159",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-arkkanoid-8-1.4.0.37-53230159",
+            "mediaPaths": [
+                "icons/arkkanoid-8-53230159/icon.png",
+                "icons/arkkanoid-8-53230159/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "37",
+        "name": "Windows8FirewallPanel",
+        "publisher": "ABITEL-DATA",
+        "version": "6.0.0.4",
+        "description": "Windows8FirewallPanel is a client application to control and communicates with your Windows8FirewallControl application running on your PC. \r\nThe application protects other running programs from undesirable incoming and outgoing network activity. You can set individual network permissions to any running program, so control network connectivity and information leakage made by the other programs. \r\n\r\nNOTE – Windows8FirewallPanel requires Windows8FirewllControl installed on the PC which is available from http://sphinx-soft.com/Vista/order.html",
+        "privacyPolicy": "http://sphinx-soft.com/company/privacy.html",
+        "eula": "",
+        "copyright": "Copyright (c) Sphinxsoftware",
+        "downloadUrl": "https://apps.hienob.ir/packages/windows8firewallpanel-37/27259ABITEL-DATA.Windows8FirewallPanel_6.0.0.4_x86__924ep721pygrc.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/windows8firewallpanel-b48b8522/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Security",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.38100.9007199266822135.8c8f818f-8387-4303-aff8-aebf180c2fe5.6d1a0424-9652-455f-b43a-c2a81bc9fac4",
+                "caption": "Applications network access control",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/windows8firewallpanel-b48b8522/wide-logo.png",
+        "architecture": "x86",
+        "packageFamilyName": "27259ABITEL-DATA.Windows8FirewallPanel",
+        "size": "0.95 MB",
+        "permissions": [
+            "Private networks (Client & Server)",
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-14T06:36:22+00:00",
+        "features": [
+            "Unbeatable stability/complete compatibility with any other personal security products",
+            "Light setup",
+            "Instant notifications of blocked activity",
+            "Per-application and Flexible security settings",
+            "Control expenses of mobile/satellite connections",
+            "Zone based network permissions management",
+            "Simplicity of the operations"
+        ],
+        "content_rating": "",
+        "uploader": {
+            "id": "764419723055202304",
+            "username": "Memories",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/764419723055202304/35a13b082dfa687709be594d0a74cd56.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 370393237,
+            "releaseTag": "app-windows8firewallpanel-6.0.0.4-b48b8522",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-windows8firewallpanel-6.0.0.4-b48b8522",
+            "mediaPaths": [
+                "icons/windows8firewallpanel-b48b8522/icon.png",
+                "icons/windows8firewallpanel-b48b8522/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "38",
+        "name": "Bluey News",
+        "publisher": "Meshri Alranakh",
+        "version": "1.0.0.2",
+        "description": "See news about bluey",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "https://github.com/kitty93341-commits/Windows8Appx/releases/download/BigLoad/Dev2You.BlueyNews_1.0.0.2.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/bluey-news-9da66526/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "News & Weather",
+        "screenshots": [
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/bluey-news-9da66526/screenshot-1.png",
+                "caption": "",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#678CE1",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/bluey-news-9da66526/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "12467Dev2You.BlueyNews",
+        "size": "0.92 MB",
+        "permissions": [
+            "Internet (Client)",
+            "location"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-15T00:34:24+00:00",
+        "features": [],
+        "content_rating": "E",
+        "uploader": {
+            "id": "1352463463326289992",
+            "username": "quickviper10069",
+            "avatarUrl": "https://cdn.discordapp.com/embed/avatars/0.png"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 0,
+            "releaseTag": "",
+            "releaseUrl": "",
+            "mediaPaths": [
+                "icons/bluey-news-9da66526/icon.png",
+                "icons/bluey-news-9da66526/wide-logo.png",
+                "screenshots/bluey-news-9da66526/screenshot-1.png"
+            ]
+        }
+    },
+    {
+        "id": "39",
+        "name": "maternity twins games",
+        "publisher": "AppsForMobile",
+        "version": "1.1.0.0",
+        "description": "maternity twins is a game for kids and adults.\r\nbe a doctor and do the treatment in the hospital.\r\nmany levels: reception. surgery room. maternity ward and more.\r\nbe nurse and take care of pregnancy mommy.\r\nbe a surgeon and do cesarean surgery. \r\nbe an expert doctor.\r\nfun and free game!\r\ntake care of mommy like a princess!\r\ntake care of newborn twins babies!\r\nchange a diaper. feed the twins. play with the twins. change clothes. drinking from bottle and more.",
+        "privacyPolicy": "http://mybestspace.com/win8store/privacy.html?lng=en",
+        "eula": "",
+        "copyright": "Copyright © adcoms.net",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-maternity-twins-games-1.1.0.0-446b0dc0/25051AppsForMobile.maternitytwinsgames_1.1.0.0_neutral__zxcy53w62z2va.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/maternity-twins-games-446b0dc0/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Simulation",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.29313.13510798886216334.cb0e4164-9bef-4933-9463-ee58a93feb84.3a0eecde-aadf-4728-bd6e-cce8b9abe4cb",
+                "caption": "Screenshot 1",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.13942.13510798886216334.8fded8fb-3dff-442a-ab88-9d2865836271.0da7b162-19c1-456e-ad18-36a4437aa197",
+                "caption": "Screenshot 2",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.28012.13510798886216334.b022c085-2876-4966-ab97-4591fc67b416.2f5cdda1-467a-434e-85d7-e1894ca2e32c",
+                "caption": "Screenshot 3",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/maternity-twins-games-446b0dc0/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "25051AppsForMobile.maternitytwinsgames",
+        "size": "7.9 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN-US",
+            "af-ZA",
+            "ar",
+            "be-BY",
+            "bg-BG"
+        ],
+        "submittedAt": "2026-08-16T05:56:25+00:00",
+        "features": [
+            "Many activities.",
+            "Many levels.",
+            "collect points to unlock new levels.",
+            "many babies.",
+            "easy!",
+            "full game for free!",
+            "be great doctor!",
+            "wonderful game for boys and girls.",
+            "break the record!",
+            "surgery on operation room.",
+            "blood test and blood pressure.",
+            "tools: mask anesthesia and blood pressure and more."
+        ],
+        "content_rating": "E10+",
+        "uploader": {
+            "id": "764419723055202304",
+            "username": "Memories",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/764419723055202304/81252c9b63a901ef2ce71bb07e53cbb2.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 371244675,
+            "releaseTag": "app-maternity-twins-games-1.1.0.0-446b0dc0",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-maternity-twins-games-1.1.0.0-446b0dc0",
+            "mediaPaths": [
+                "icons/maternity-twins-games-446b0dc0/icon.png",
+                "icons/maternity-twins-games-446b0dc0/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "40",
+        "name": "Chérie FM",
+        "publisher": "NRJ",
+        "version": "1.1.0.8",
+        "description": "Téléchargez gratuitement l’application Chérie FM et vous pourrez :\r\n\r\n- Écouter en direct la radio Chérie FM et toutes ses Web Radios thématiques\\\r\n- Ajouter en favoris votre radio et vos webradios préférées\\r\\n- Epingler sur le bureau la radio ou la webradio de votre choix\r\n- Voter pour le titre en cours de diffusion\r\n- Partager sur Facebook ou Twitter vos hits préférés\r\n\r\nPrécaution d’emploi :\r\n\r\nNous recommandons l'utilisation d’une connexion filaire ou WIFI, car l’application Chérie FM consomme de grandes quantités de données. \\r\\nL’utilisation d’un réseau, notamment 3G, d’un opérateur ou fournisseur d’accès peut engendrer des frais supplémentaires, dont NRJ se décharge de toute responsabilité. \r\n\r\nIl est important que vous ayez un abonnement forfaitaire adapté à ce genre d’utilisation. Si vous avez un doute, merci de consulter votre opérateur ou fournisseur d’accès.",
+        "privacyPolicy": "http://www.cheriefm.fr/jeux-109/politique-de-confidentialite-application-windows-8-4352/reglement/windows/",
+        "eula": "",
+        "copyright": "Copyright © 2014, NRJ",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-ch-rie-fm-1.1.0.8-cf3dc249/NRJ.ChrieFM_1.1.0.8_neutral__js6xree90qvwe.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/ch-rie-fm-cf3dc249/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Music & Audio",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.54195.9007199266540778.cd560ab2-26ea-47ee-89b1-2f17cd6f6ca3.a895dc0a-f827-4a70-9fc0-f1a66e2c7ec0",
+                "caption": "Chérie FM Pop Love Music",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.36620.9007199266540778.ba7acebf-b4c4-42c5-87fe-9be771cb6556.a0e2af81-fd41-418b-8afd-b46b8068ef6d",
+                "caption": "Ecoutez toutes les Web Radios Chérie FM",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.40973.9007199266540778.6c7eec4e-5fe4-4962-a697-d24abbc5f845.a81a5654-e1da-444a-8803-ce1f4e581da2",
+                "caption": "Obtenez toutes les infos sur les titres en cours de diffusion.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.35269.9007199266540778.2485e3db-26e6-43b0-84fb-5d712deb2e77.4676ed6c-7a93-4f02-9ec7-05d2c2e14f5a",
+                "caption": "Retrouvez la programmation de chacune des Web Radios.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.18506.9007199266540778.e364a456-b2e6-4210-82e0-99844255f7eb.44e94248-b619-4f08-9d8f-f08e1b228a4b",
+                "caption": "Suivez la programmation de vos Web Radios favorites à tout moment",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.117.9007199266540778.02eb5703-ac26-44a2-bc60-90dab319e2db.eed3202b-14e3-440c-9544-b6ae2f09fde9",
+                "caption": "Partagez vos goûts avec vos amis en publiant sur les réseaux sociaux Facebook et Twitter.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.61240.9007199266540778.a4310786-53f7-47ae-95a1-6a0a7d648d28.8a67d17f-ab85-4b46-b41d-4e92e869f430",
+                "caption": "Partagez vos goûts avec vos amis en publiant sur les réseaux sociaux Facebook et Twitter.",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#E41C33",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/ch-rie-fm-cf3dc249/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "NRJ.ChrieFM",
+        "size": "0.81 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "FR-FR"
+        ],
+        "submittedAt": "2026-08-17T02:15:16+00:00",
+        "features": [
+            "Ecoute des Web Radios Chérie FM",
+            "Favoris, partage"
+        ],
+        "content_rating": "T",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 371527949,
+            "releaseTag": "app-ch-rie-fm-1.1.0.8-cf3dc249",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-ch-rie-fm-1.1.0.8-cf3dc249",
+            "mediaPaths": [
+                "icons/ch-rie-fm-cf3dc249/icon.png",
+                "icons/ch-rie-fm-cf3dc249/wide-logo.png"
+            ]
+        }
     }
 ]
