@@ -10436,6 +10436,1285 @@
                 "icons/ch-rie-fm-cf3dc249/icon.png",
                 "icons/ch-rie-fm-cf3dc249/wide-logo.png"
             ]
+    },
+           {
+        "id": "41",
+        "name": "Rire & Chansons",
+        "publisher": "NRJ",
+        "version": "1.1.0.2",
+        "description": "Téléchargez gratuitement l’application RIRE & CHANSONS et vous pourrez :\r\n- Écouter en direct la radio RIRE & CHANSONS et toutes ses Web Radios thématiques\r\n- Ajouter en favoris votre radio et vos webradios préférées\r\n- Epingler sur le bureau la radio ou la webradio de votre choix\r\n- Voter pour le titre en cours de diffusion\r\n- Partager sur Facebook ou Twitter vos hits préférés\r\n\r\nPrécaution d’emploi :\r\n\r\nNous recommandons l'utilisation d’une connexion filaire ou WIFI, car l’application RIRE & CHANSONS consomme de grandes quantités de données.\r\n\r\nL’utilisation d’un réseau, notamment 3G, d’un opérateur ou fournisseur d’accès peut engendrer des frais supplémentaires, dont NRJ se décharge de toute responsabilité.\r\n\r\nIl est important que vous ayez un abonnement forfaitaire adapté à ce genre d’utilisation. Si vous avez un doute, merci de consulter votre opérateur ou fournisseur d’accès.",
+        "privacyPolicy": "http://www.rireetchansons.fr/jeux-concours-289/politique-de-confidentialite-application-windows-8-4351/reglement/windows/",
+        "eula": "",
+        "copyright": "Copyright © 2014, NRJ",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-rire-chansons-1.1.0.2-fb6037c5/NRJ.RireChansons_1.1.0.2_neutral__js6xree90qvwe.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/rire-chansons-fb6037c5/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Music & Audio",
+        "screenshots": [
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.58716.9007199266540775.87e182df-73d6-4e90-b80a-bd51571cd66b.8aef95a7-1626-4a59-8cb1-382a5cd8a2db",
+                "caption": "Obtenez toutes les infos sur les sketches en cours de diffusion.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.32201.9007199266540775.13b96c3e-2861-480e-9314-2fe27fb8c707.675a370f-dc40-46c8-a4c7-40fe67c37205",
+                "caption": "Partagez vos goûts avec vos amis en publiant sur les réseaux sociaux Facebook et Twitter.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.10936.9007199266540775.e632a794-fdf0-4243-bede-04fdb10976cf.5aa03a9f-fd9b-4eed-915c-36d9008478a7",
+                "caption": "Partagez vos goûts avec vos amis en publiant sur les réseaux sociaux Facebook et Twitter.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.55105.9007199266540775.4d47d023-6ba9-4a32-a38f-79d7a2a8bfdf.9b4ec0ee-3ae1-4244-b6b7-7783482053c8",
+                "caption": "La radio officielle du rire",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.5396.9007199266540775.97de56c4-8935-4148-9b59-febf307be7c2.bb2aee9c-ab91-46d3-8edc-b7d66614155f",
+                "caption": "Ecoutez toutes les Web Radios Rire & Chansons",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#CD0505",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/rire-chansons-fb6037c5/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "NRJ.RireChansons",
+        "size": "0.98 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "FR-FR"
+        ],
+        "submittedAt": "2026-08-17T02:24:43+00:00",
+        "features": [
+            "Ecoute des Web Radios RIRE & CHANSONS",
+            "Favoris, partage"
+        ],
+        "content_rating": "T",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 371528146,
+            "releaseTag": "app-rire-chansons-1.1.0.2-fb6037c5",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-rire-chansons-1.1.0.2-fb6037c5",
+            "mediaPaths": [
+                "icons/rire-chansons-fb6037c5/icon.png",
+                "icons/rire-chansons-fb6037c5/wide-logo.png"
+            ]
         }
+    },
+    {
+        "id": "42",
+        "name": "Nostalgie",
+        "publisher": "NRJ",
+        "version": "1.1.0.3",
+        "description": "Téléchargez gratuitement l’application Nostalgie et vous pourrez : \r\n- Écouter en direct la radio Nostalgie et toutes ses Web Radios thématiques \r\n- Ajouter en favoris votre radio et vos webradios préférées \r\n- Epingler sur le bureau la radio ou la webradio de votre choix \r\n- Voter pour le titre en cours de diffusion \r\n- Partager sur Facebook ou Twitter vos hits préférés \r\n\r\nPrécaution d’emploi: \r\nNous recommandons l'utilisation d’une connexion filaire ou WIFI, car l’application Nostalgie consomme de grandes quantités de données. \r\n\r\nL’utilisation d’un réseau, notamment 3G, d’un opérateur ou fournisseur d’accès peut engendrer des frais supplémentaires, dont NRJ se décharge de toute responsabilité. \r\n\r\nIl est important que vous ayez un abonnement forfaitaire adapté à ce genre d’utilisation. Si vous avez un doute, merci de consulter votre opérateur ou fournisseur d’accès.",
+        "privacyPolicy": "http://www.nostalgie.fr/jeux-426/politique-de-confidentialite-application-windows-8-4352/reglement/windows/",
+        "eula": "",
+        "copyright": "Copyright © 2014, NRJ",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-nostalgie-1.1.0.3-593930bc/Nostalgie_1.1.0.3_AnyCPU.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/nostalgie-593930bc/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Music & Audio",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.63189.9007199266251858.cc544797-0729-46cb-bbf2-1190aeed648d.752b4584-093f-43e3-a23c-c59d9e440b7c",
+                "caption": "Ecoutez toutes les Web Radios Nostalgie",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.27559.9007199266251858.2ad55bef-afb9-41be-903b-ed210f47e6bc.61f56a14-4763-4a92-8613-933d60df4ba6",
+                "caption": "Obtenez toutes les infos sur les titres en cours de diffusion.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.814.9007199266251858.ce87e064-f73c-4f3e-b278-5abcba86cfea.f648e92e-2b66-4f3a-8124-112c649fa4c6",
+                "caption": "Retrouvez la programmation de chacune des Web Radios.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.21373.9007199266251858.705c3e1f-eca6-4313-9530-da330b286b4e.836d247f-9873-4f35-9764-4a8204fb3ab2",
+                "caption": "Partagez vos goûts avec vos amis en publiant sur les réseaux sociaux Facebook et Twitter.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.2578.9007199266251858.3c3fbe23-030e-4d8d-a628-84a8a2ca89e5.8a714f58-3329-4bf0-8e9e-84077b49cac1",
+                "caption": "Partagez vos goûts avec vos amis en publiant sur les réseaux sociaux Facebook et Twitter.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.13227.9007199266251858.b4d4856c-16a4-498e-8443-5a83022fb109.ad2c8ee3-f365-4dbd-9dbf-2f31ddbdf2c8",
+                "caption": "Les chansons de vos Légendes !",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#27262D",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/nostalgie-593930bc/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "NRJ.Nostalgie",
+        "size": "0.85 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "FR-FR"
+        ],
+        "submittedAt": "2026-08-17T02:33:54+00:00",
+        "features": [
+            "Ecoute des Web Radios Nostalgie",
+            "Favoris, partage"
+        ],
+        "content_rating": "",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 371528993,
+            "releaseTag": "app-nostalgie-1.1.0.3-593930bc",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-nostalgie-1.1.0.3-593930bc",
+            "mediaPaths": [
+                "icons/nostalgie-593930bc/icon.png",
+                "icons/nostalgie-593930bc/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "43",
+        "name": "Flow Free: Bridges",
+        "publisher": "Big Duck Games LLC",
+        "version": "1.1.0.3",
+        "description": "From the makers of the #1 hit app Flow Free®, comes a fun and challenging new twist: Bridges!\r\nIf you like Flow Free, you'll love Flow Free: Bridges®!\r\nConnect matching colors with pipe to create a Flow®. Pair all colors and cover the entire board. Use the new Bridges to cross two pipes and solve each puzzle!\r\n\r\nFree play through hundreds of levels, or race against the clock in Time Trial mode. Gameplay ranges from simple and relaxed, to challenging and \r\nfrenetic, and everywhere in between. How you play is up to you. So, give Flow Free: Bridges a try, and experience \"mind like water\"!\r\n\r\n*** Flow Free: Bridges features ***\r\n\r\n* Content\r\n- Over 1,500 levels available in Free Play mode\r\n- 10 different board sizes\r\n- Starter, Challenge, Bonus, Classic, Mania, and Jumbo level packs\r\n- Bridges!\r\n\r\n* Challenge\r\n- Track your completion of each level in Free Play mode\r\n- Strive for accuracy in Free Play using the fewest, most efficient moves\r\n- Strive for speed in Time Trial for the most and fastest solves\r\n- 20 scored Time Trial variants to choose from by board size and duration\r\n\r\n* Look & Feel\r\n- Smooth, polished touch interaction\r\n- Colorful UI\r\n- Fun sound effects\r\n- Clean vector graphics and animations\r\n- Labels available for color impaired players\r\n\r\nEnjoy.",
+        "privacyPolicy": "http://privacy.bigduckgames.com",
+        "eula": "",
+        "copyright": "© Big Duck Games LLC",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-flow-free-bridges-1.1.0.3-24fc1964/20260624134603_Bridges.WinRT_1.1.0.3_.appxbundle",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/flow-free-bridges-24fc1964/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Puzzle & Trivia",
+        "screenshots": [
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.6890.9007199266251876.2c4c52e1-ac35-49a2-babb-8eea12ba52ab.51f125a5-31f9-4ff8-a45a-a78dc709fa89",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.3166.9007199266251876.4f88ca08-f6ed-4e8e-aa59-1507f5b613fa.ce0f9f29-2ed0-43c4-a011-ea08860d1e62",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.41963.9007199266251876.5e224d78-5ce3-4ed3-92c7-8a2abc75e7cf.50f39980-4469-46ed-a04e-60e13ba19157",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.64572.9007199266251876.64ab0277-510e-42a9-8b04-6e254a7ce9d2.833283fb-0cb0-40a5-9ebe-fcba6d012f5e",
+                "caption": "",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.38263.9007199266251876.73ad3831-b596-46db-b7e2-d12848fcc09e.25913dca-8bcd-4f17-bc71-c3eaa0b66524",
+                "caption": "",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/flow-free-bridges-24fc1964/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "BigDuckGamesLLC.FlowBridges_1eenntbmr0etw",
+        "size": "7.84 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "submittedAt": "2026-08-17T19:49:05+00:00",
+        "features": [
+            "Addictive puzzle game with over 1,500 free levels",
+            "Great for players young and old",
+            "Simple to start, progressing to challenging boards",
+            "Free Play and Time Trial modes",
+            "Beautiful vector graphics and animations, fun sound effects",
+            "Works great with touch or mouse",
+            "Now with Bridges!"
+        ],
+        "content_rating": "E",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 372058783,
+            "releaseTag": "app-flow-free-bridges-1.1.0.3-24fc1964",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-flow-free-bridges-1.1.0.3-24fc1964",
+            "mediaPaths": [
+                "icons/flow-free-bridges-24fc1964/icon.png",
+                "icons/flow-free-bridges-24fc1964/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "44",
+        "name": "Rayman Fiesta Run",
+        "publisher": "Ubisoft",
+        "version": "1.1.0.5",
+        "description": "***Pocket Gamer - 9/10 - “A spunky, joyous, addictive gem [...] Another giddy and breathless mix of memory and reflexes” \r\n\r\nJoin legendary platforming hero Rayman for a new adventure on your favorite mobile device! \r\n\r\nIf you enjoyed Rayman Jungle Run, winner of the App Store’s BEST of 2012, you will love Rayman Fiesta Run and its new wacky Fiesta world! Lunge for cocktail umbrellas, leap on limes and punch those piñatas…the sky’s the limit! \r\n\r\nPARTY ALL NIGHT LONG \r\n* More than 75 levels welcome you for the Fiesta!\r\n* Bounce on sausages and make your way through 4 new festive worlds \r\n* Beat all 3 new epic bosses to reach the dreaded Land of the Livid Dead Island! \r\n* Collect Lums to get awesome rewards and power-ups\r\n\r\nDISCOVER RAYMAN'S AMAZING NEW POWERS \r\n* Rayman could jump, fly, punch and run up the walls… \r\n* …he can now slide, swim or shrink on the fly into a tiny hero \r\n* Unleash the power of the Super Punch! \r\n\r\nBEWARE OF THE INVASION! \r\n* Play all the levels you thought you knew in a totally different way \r\n* Avoid new traps and defeat even fiercer enemies \r\n* Get ready for more great challenges! \r\n\r\n\r\nENJOY GORGEOUS GRAPHICS \r\n* Rayman Jungle Run was pretty… Rayman Fiesta Run looks absolutely delicious! \r\n* Immerse yourself into the Fiesta thanks to the increased depth of field \r\n* And if you like great lightings, Rayman has put a brand new disco ball up for you! \r\n\r\nCHALLENGE YOUR FRIENDS \r\nShare your activities, post your achievements on Facebook, and follow your friends on the world map. \r\n\r\nThis game can be downloaded over the air, no Wi-Fi needed to play! \r\n\r\nGame available in: English, French, Italian, German, Dutch, Spanish, Brazilian Portuguese, Chinese, Japanese, Korean and Russian.",
+        "privacyPolicy": "http://ubimobile.com/termsofuse/index.html",
+        "eula": "",
+        "copyright": "© 2013 Ubisoft Entertainment. All Rights Reserved. Rayman, Rayman Fiesta Run, the character of Rayman, Ubisoft, Ubi.com, and the Ubisoft logo are trademarks of Ubisoft Entertainment in the U.S. and/or",
+        "downloadUrl": "https://appxboxdl.dankassassin368.com/Windows%208.1%20APPX%20Files/Games/Rayman%20Fiesta%20Run/RaymanFiestaRunRemastered.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/rayman-fiesta-run-c0e31d48/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Adventure",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.33606.9007199266403788.1f92d3d1-402d-4148-a27e-f57ed2c36e85.15ee8960-e9af-4524-9a96-17b6cf47ebe5",
+                "caption": "Rayman Fiesta Run",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.42085.9007199266403788.01af75e3-2189-4e84-a4fd-2fb8dc0e22bb.ea8f05a3-997d-489c-a288-943b09567800",
+                "caption": "Rayman Fiesta Run",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.32212.9007199266403788.18db4384-6d6f-4aa0-a264-8491299f4014.ea2caabb-9aad-422c-af0f-b22645792e6e",
+                "caption": "Rayman Fiesta Run",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.57691.9007199266403788.57b94e46-55b1-46b1-815b-712c0764ee8e.22d54607-d9f2-48f1-b6be-396806d97ed1",
+                "caption": "Rayman Fiesta Run",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.21593.9007199266403788.137c626d-85af-43c7-b3b3-9b7fb8e894ec.ddbda968-ee5c-4948-9dc8-15c40d441233",
+                "caption": "Rayman Fiesta Run",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.31975.9007199266403788.5f65d30f-28f2-4220-9e19-51115cb91b2c.e2a88cac-6fa4-4e65-8532-8ff12aae00ff",
+                "caption": "Rayman Fiesta Run",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/rayman-fiesta-run-c0e31d48/wide-logo.png",
+        "architecture": "x86",
+        "packageFamilyName": "Ubisoft.RaymanFiestaRun_ngz4m417e0mpw",
+        "size": "324.77 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN"
+        ],
+        "submittedAt": "2026-08-17T13:53:39+00:00",
+        "features": [
+            "Indulge in 75+ levels and 4 festive worlds",
+            "Discover the amazing new Rayman powers",
+            "Take on new challenges with the Invasion mode",
+            "Enjoy gorgeous graphics",
+            "Challenge your friends and share your achievements"
+        ],
+        "content_rating": "E",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 0,
+            "releaseTag": "",
+            "releaseUrl": "",
+            "mediaPaths": [
+                "icons/rayman-fiesta-run-c0e31d48/icon.png",
+                "icons/rayman-fiesta-run-c0e31d48/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "45",
+        "name": "E-Radio",
+        "publisher": "Nextweb",
+        "version": "1.1.0.9",
+        "description": "Listen free greek music everywhere! Tunein to real news & talk radios, sports and the best greek internet radios.\r\n\r\nEnjoy listening to all radio stations (both FM and web!) broadcasting live online from Greece and Cyprus, presented in the best possible way, based on our 10 years of experience, by location and by music category.\r\n\r\nE-Radio features unparalleled levels of stability and reliability. We know how important this is. That’s why we push relentlessly to further improve the quality of the listening through the app on each release.",
+        "privacyPolicy": "http://www.e-radio.gr/privacy.asp",
+        "eula": "",
+        "copyright": "Copyright © 2015 Nextweb",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-e-radio-1.1.0.9-a3360a2f/Nextweb.E-Radio_1.1.0.9_x86__xedw8cryz0d9j.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/e-radio-a3360a2f/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Music & Audio",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.7013.9007199266290018.9fb04cef-641c-48f5-92dd-4576c3a7302f.ae2ccc11-6e17-464e-ac37-1580d50b7d9d",
+                "caption": "Welcome to E-Radio! Favorites, Recents, Local stations and populars at your fingertips\\paws\\fins!",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.27081.9007199266290018.038cc9a5-bdcd-4c14-ad85-f83280d4ecfb.bc56e8b0-62c3-4e71-b37f-90fd3137b635",
+                "caption": "See what is playing now and interesting stuff you will love.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.28661.9007199266290018.bff5f6b8-06ee-47fa-8a4b-65e1607a381b.0b86609b-c1f3-4e3d-b83c-728f71a51f90",
+                "caption": "Change skin, layout and language",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.49905.9007199266290018.b7b1ccfb-4f69-4cd1-a5c5-6b74b8f09d76.69dbb246-c3d3-4723-8c98-2081d99935d8",
+                "caption": "What other user select most",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.30880.9007199266290018.8b6fa7e4-b4f4-40d0-a6b2-bcac635277a3.91e5f2ba-cce6-4b4c-8d8c-af3c88a49f80",
+                "caption": "Discover new stations of your favorite music genres.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.46867.9007199266290018.7de7749e-3503-48b3-8a22-8aaacb316100.4902d4cf-af13-4974-8249-cfdf78655037",
+                "caption": "All stations of Cyprus are here too.",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.49517.9007199266290018.d91a9bd4-8cce-4182-a916-5446bb027794.bee93040-53b8-4d0f-96b4-e3a4a21149a5",
+                "caption": "Keep listening to E-Radio, while using other apps.",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#275DFF",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/e-radio-a3360a2f/wide-logo.png",
+        "architecture": "x86",
+        "packageFamilyName": "Nextweb.E-Radio_xedw8cryz0d9j",
+        "size": "4.46 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Internet (Client & Server)",
+            "Private networks (Client & Server)",
+            "picturesLibrary",
+            "location"
+        ],
+        "supportedLanguages": [
+            "EN-US",
+            "EL-GR"
+        ],
+        "submittedAt": "2026-08-17T13:34:04+00:00",
+        "features": [
+            "Find quickly & easily your local radio stations",
+            "See what song is playing or what show is on at the moment on your selected radio station, as long as it's supported",
+            "Share on Facebook & Twitter what you choose to listen to",
+            "Add your own favourite radios, even if we do not have them already listed",
+            "Sleep function & alarm clock function available",
+            "See what other users choose to listen to!",
+            "Pin your favourite stations"
+        ],
+        "content_rating": "",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 372059047,
+            "releaseTag": "app-e-radio-1.1.0.9-a3360a2f",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-e-radio-1.1.0.9-a3360a2f",
+            "mediaPaths": [
+                "icons/e-radio-a3360a2f/icon.png",
+                "icons/e-radio-a3360a2f/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "46",
+        "name": "VCLibs 110.00 for Windows RT",
+        "publisher": "Microsoft Platform Extensions",
+        "version": "11.0.51106.1",
+        "description": "Microsoft Visual C++ Runtime support for native applications",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-microsoft-visual-c-runtime-package-11.0.51106.1-3a1e86f3/Microsoft.VCLibs.110.00_11.0.51106.1_arm__8wekyb3d8bbwe.Appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/microsoft-visual-c-runtime-package-3a1e86f3/icon.png",
+        "featured": false,
+        "type": "App",
+        "category": "Dependency",
+        "screenshots": [
+            {
+                "url": "https://raw.githubusercontent.com/hienobapps/apps/main/screenshots/microsoft-visual-c-runtime-package-3a1e86f3/screenshot-1.png",
+                "caption": "bazil",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/microsoft-visual-c-runtime-package-3a1e86f3/wide-logo.png",
+        "architecture": "arm",
+        "packageFamilyName": "Microsoft.VCLibs.110.00_8wekyb3d8bbwe",
+        "size": "0.78 MB",
+        "permissions": [
+            "work"
+        ],
+        "supportedLanguages": [
+            "en-US"
+        ],
+        "submittedAt": "2026-08-18T11:10:02+00:00",
+        "features": [],
+        "content_rating": "",
+        "uploader": {
+            "id": "764419723055202304",
+            "username": "Memories",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/764419723055202304/81252c9b63a901ef2ce71bb07e53cbb2.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 372285060,
+            "releaseTag": "app-microsoft-visual-c-runtime-package-11.0.51106.1-3a1e86f3",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-microsoft-visual-c-runtime-package-11.0.51106.1-3a1e86f3",
+            "mediaPaths": [
+                "icons/microsoft-visual-c-runtime-package-3a1e86f3/icon.png",
+                "icons/microsoft-visual-c-runtime-package-3a1e86f3/wide-logo.png",
+                "screenshots/microsoft-visual-c-runtime-package-3a1e86f3/screenshot-1.png"
+            ]
+        }
+    },
+    {
+        "id": "47",
+        "name": "Adera",
+        "publisher": "Microsoft Studios",
+        "version": "1.5.1.27141",
+        "description": "Adera is the best story-driven adventure game you've ever played!\r\n#2 Top Free Game on Windows!\r\nJane Sinclaire has been on many dangerous adventures, but she’s never experienced anything like the mysterious city of Adera. Throughout her expedition, she’ll have to solve puzzles, collect artifacts, and explore the environments to reveal the mysteries of this new-found civilization.\r\n\r\nThis episodic story begins when Jane receives a desperate message from her long-missing grandfather. Using nothing but her wits and a strange stone orb to guide her, Jane sets out to find her grandfather before it’s too late.",
+        "privacyPolicy": "http://go.microsoft.com/fwlink/?LinkID=256618",
+        "eula": "",
+        "copyright": "© 2012 Microsoft Corporation",
+        "downloadUrl": "https://appxboxdl.dankassassin368.com/Windows%208.1%20APPX%20Files/Games/Adera/Microsoft.Adera_2013.1206.10.2936_neutral_~_8wekyb3d8bbwe.appxbundle",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/adera-95d0a030/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Puzzle",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.26983.9007199266251906.5505febe-a3fe-44d9-b19a-36e7dc9392e2.1b4a2bb3-8bc2-49c6-90cd-1264a2a1f667",
+                "caption": "Reveal the secrets within a cave full of cryptic symbols",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.64182.9007199266251906.f71e8277-851c-4efe-b24e-3a6102dc546f.dea2bda1-abc2-4ac3-9d76-efa76f83a96a",
+                "caption": "Explore a canyon with clues to be discovered and puzzles to be solved",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.57842.9007199266251906.05ef5b78-670f-4fb4-84a3-ad50cf813921.f5af7b7b-60e6-48a6-876e-91be0037e34a",
+                "caption": "Investigate the bizarre circumstances of a rusted ship in the middle of a desert",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.6556.9007199266251906.75c5d21e-bdfb-4e1e-8eda-b919f6db8bf4.885262d4-58fd-4fa2-9bc6-12c46a7e6980",
+                "caption": "Revive your traveling companion after a harrowing helicopter crash",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.1790.9007199266251906.a1d760bb-5767-49f1-af38-e15972e4e198.577e4231-cae8-4931-9f74-7f5cc6333c58",
+                "caption": "Collect artifacts from a previously undiscovered civilization",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.26913.9007199266251906.11813232-9f00-40bd-bcf2-912415b4fa77.2a6e3653-b0fe-4499-b704-578a012bde58",
+                "caption": "Decipher secret messages to help you find your missing grandfather",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.53095.9007199266251906.196a3e20-0e63-424c-a74f-f330a0ec6c49.4322ca92-9f80-4602-a639-e7b65ff1eac1",
+                "caption": "Discover the powers of a mystical family heirloom",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.34281.9007199266251906.301c50cb-efdb-490d-9d13-2c74d794db2c.1480ef64-a7a5-46e2-a632-47e7f51f7cfe",
+                "caption": "Discover the powers of a mystical family heirloom",
+                "altText": ""
+            },
+            {
+                "url": "https://store-images.microsoft.com/image/apps.34281.9007199266251906.301c50cb-efdb-490d-9d13-2c74d794db2c.1480ef64-a7a5-46e2-a632-47e7f51f7cfe",
+                "caption": "Interact with strange mechanisms to unlock your way forward",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#0B152F",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/adera-95d0a030/wide-logo.png",
+        "architecture": "x86",
+        "packageFamilyName": "Microsoft.Adera_8wekyb3d8bbwe",
+        "size": "602.91 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN-US",
+            "EN-GB",
+            "AR-SA",
+            "BG-BG",
+            "CA-ES"
+        ],
+        "submittedAt": "2026-08-18T17:13:56+00:00",
+        "features": [
+            "Explore fantastic environments, unlock unique and extraordinary puzzles, and discover the amazing world of Adera.",
+            "Experience a rich, encompassing story as it unfolds across a season of 5 episodes.",
+            "Download the Collector’s Edition for access to all Season One episodes, strategy guides, and a bundle of bonuses, all for an incredible value!",
+            "Strategy Guides now available for all episodes! Get hints and help, complete your collections, and navigate the Adera with ease!",
+            "Play, Pause, Resume – start a game on any device, pause the game, and then pick up where you left off on any other compatible device."
+        ],
+        "content_rating": "E10+",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 0,
+            "releaseTag": "",
+            "releaseUrl": "",
+            "mediaPaths": [
+                "icons/adera-95d0a030/icon.png",
+                "icons/adera-95d0a030/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "49",
+        "name": "Reckless Racing Ultimate",
+        "publisher": "Microsoft Studios",
+        "version": "1.3.7.1",
+        "description": "The ultimate edition of the acclaimed Reckless Racing top-down racer series is here and exclusive to Windows 8. Now bigger and dirtier than ever! Download the free trial today! \r\nRace on a huge selection of road and dirt tracks, single and multi-player events, modded cars and trucks, and challenging game modes. Whether it's a muscle car in the dirt, a monster truck in gravel, or a dune buggy in the snow, if you can build it - you can race it. Tweak, upgrade and customize your car collection as you level up in your racing career. \r\n\r\nEarn your place on the Xbox Leaderboards in both Career and Arcade modes. Challenge your friends in a variety of multiplayer modes including 1 on 1 rally racing and fastest lap. Track your multi-player invites, and results on the go right on your Live Tile. \r\n\r\nBuckle your seatbelts and prepare to get Reckless!",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "http://appxboxdl.dankassassin368.com/Windows%208.1%20APPX%20Files/Games/Reckless%20Racing%20Ultimate/RRU_1.4.0.1.appxbundle",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/reckless-racing-ultimate-12ef3c7e/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Racing & Flying",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.45264.9007199266248172.80b50abc-bb62-42ae-925f-d8d06b49d7da.00458eef-c701-4eb1-b5cc-1259899ca389",
+                "caption": "It's Reckless Racing, now with even more awesome powersliding action!",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#186A29",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/reckless-racing-ultimate-12ef3c7e/wide-logo.png",
+        "architecture": "x86",
+        "packageFamilyName": "Microsoft.Studios.RecklessRacingUltimate_8wekyb3d8bbwe",
+        "size": "618.01 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN-US",
+            "DE",
+            "ES",
+            "FR",
+            "IT"
+        ],
+        "submittedAt": "2026-08-18T17:24:22+00:00",
+        "features": [
+            "Featuring 24 vehicles, 20 Career mode cups, 50 arcade challenges and over 150 customizable events!",
+            "Physics driven handling - Drift like a champ!",
+            "Play the free trial featuring 3 cup races, an arcade challenge and access to car upgrades!",
+            "Beautifully rendered hand-drawn environments.",
+            "Challenge your friends via Xbox Multiplayer",
+            "See how you stack up against the competition with Xbox Leaderboards",
+            "Earn gamerscore with Xbox Achievements",
+            "Touch, mouse/keyboard and USB Xbox controller support"
+        ],
+        "content_rating": "E",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 0,
+            "releaseTag": "",
+            "releaseUrl": "",
+            "mediaPaths": [
+                "icons/reckless-racing-ultimate-12ef3c7e/icon.png",
+                "icons/reckless-racing-ultimate-12ef3c7e/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "50",
+        "name": "TY the Tasmanian Tiger™ (Full Version)",
+        "publisher": "Microsoft Studios",
+        "version": "1.1.0.59",
+        "description": "The hero loved by millions worldwide, TY the Tasmanian Tiger™, is back! Join TY on an exciting new adventure in the great Aussie Outback. Use your wits and boomerangs to find hidden treasures, help the colorful locals, and uncover the mysteries of the land Down Under. Earn Xbox achievements and challenge your Xbox friends to races, battle arenas, and more with the newest addition to the TY universe.",
+        "privacyPolicy": "http://go.microsoft.com/fwlink/?LinkID=256618",
+        "eula": "",
+        "copyright": "©2013 Krome Studios Inc. KROME STUDIOS, the Krome Studios logo and TY the Tasmanian Tiger are trademarks of Krome Studios Pty Ltd. All Rights Reserved., © 2013 Microsoft Corporation",
+        "downloadUrl": "https://appxboxdl.dankassassin368.com/Windows%208.0%20APPX%20Files/Games/TY%20the%20Tasmanian%20Tiger%E2%84%A2%20(Full%20Version)/x86/Microsoft.TYtheTasmanianTiger_1.1.0.59_x86__8wekyb3d8bbwe.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/ty-the-tasmanian-tiger-full-version-e9b592f8/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Action & Adventure",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.60871.9007199266252666.23ef520a-cae1-44d9-9578-081326d54149.1cf7e94b-891e-4b4c-8e93-ea0649e633ac",
+                "caption": "Best-Selling hero TY the Tasmanian Tiger is back in a new adventure in the Australian Outback! (collage)",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#F8A038",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/ty-the-tasmanian-tiger-full-version-e9b592f8/wide-logo.png",
+        "architecture": "x86",
+        "packageFamilyName": "Microsoft.TYtheTasmanianTiger_xk7e8y48tyrw4",
+        "size": "279.97 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN",
+            "FR",
+            "IT",
+            "DE",
+            "ES"
+        ],
+        "submittedAt": "2026-08-18T17:29:15+00:00",
+        "features": [
+            "• 40 levels of adventures in the Australian Outback.",
+            "• Defeat enemies by freezing, zapping, and more with many boomerangs to choose from.",
+            "• Play as TY or his friends from Bush Rescue HQ.",
+            "• Asyncronous multiplayer gameplay - send challenges to your Xbox friends.",
+            "• Play, Pause, Resume – start a game on any device, pause the game, and test your platforming skills and save your friends.",
+            "• Multiple game modes: Adventure, Time Attack, Turkey Chase, and Danger Arena.",
+            "• Xbox achievements.",
+            "• Use touch, mouse/keyboard controls, or USB Xbox Controller.",
+            "• Play across multiple Windows 8 devices with Cloud saves"
+        ],
+        "content_rating": "E",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 0,
+            "releaseTag": "",
+            "releaseUrl": "",
+            "mediaPaths": [
+                "icons/ty-the-tasmanian-tiger-full-version-e9b592f8/icon.png",
+                "icons/ty-the-tasmanian-tiger-full-version-e9b592f8/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "51",
+        "name": "Adera - Lite",
+        "publisher": "Microsoft Studios",
+        "version": "1.2.0.25927",
+        "description": "Explore the world of Adera in this interactive guide to the popular Windows 8 game.",
+        "privacyPolicy": "http://go.microsoft.com/fwlink/?LinkID=256618",
+        "eula": "",
+        "copyright": "© 2013 Microsoft Corporation",
+        "downloadUrl": "https://appxboxdl.dankassassin368.com/Windows%208.0%20APPX%20Files/Games/Adera%20-%20Lite/x86/Microsoft.Adera-Lite_1.2.0.25927_x86__8wekyb3d8bbwe.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/adera-lite-f2915a7a/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Action & Adventure",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.42009.9007199266248361.fe1aae3d-0dfe-48b6-ba66-7c1ff0904c13.e00a5bd8-19b8-40df-a708-59f1addd0d7e",
+                "caption": "Explore the hidden world of Adera",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#0B152F",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/adera-lite-f2915a7a/wide-logo.png",
+        "architecture": "x86",
+        "packageFamilyName": "Microsoft.Adera-Lite_8wekyb3d8bbwe",
+        "size": "375.60 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN-US",
+            "EN-GB",
+            "AR-SA",
+            "BG-BG",
+            "CA-ES"
+        ],
+        "submittedAt": "2026-08-18T17:33:17+00:00",
+        "features": [
+            "• Explore fantastic environments for helpful items, unlock unique and extraordinary puzzles, and discover the amazing world of Adera."
+        ],
+        "content_rating": "E10+",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 0,
+            "releaseTag": "",
+            "releaseUrl": "",
+            "mediaPaths": [
+                "icons/adera-lite-f2915a7a/icon.png",
+                "icons/adera-lite-f2915a7a/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "52",
+        "name": "Rayman Fiesta Run Preload Edition",
+        "publisher": "Ubisoft Entertainment",
+        "version": "1.0.0.19",
+        "description": "[TRIAL VERSION] This is an earlier version of Rayman FIesta Run,submitted 5 months after official release,with old tile assets and unused content\r\n***Pocket Gamer - 9/10 - “A spunky, joyous, addictive gem [...] Another giddy and breathless mix of memory and reflexes” \r\nJoin legendary platforming hero Rayman for a new adventure on your favorite mobile device! If you enjoyed Rayman Jungle Run, winner of the App Store’s BEST of 2012, you will love Rayman Fiesta Run and its new wacky Fiesta world! Lunge for cocktail umbrellas, leap on limes and punch those piñatas…the sky’s the limit! \r\nPARTY ALL NIGHT LONG \r\n* More than 75 levels welcome you for the Fiesta! \r\n* Bounce on sausages and make your way through 4 new festive worlds \r\n* Beat all 3 new epic bosses to reach the dreaded Land of the Livid Dead Island! \r\n* Collect Lums to get awesome rewards and power-ups \r\nDISCOVER RAYMAN'S AMAZING NEW POWERS \r\n* Rayman could jump, fly, punch and run up the walls… \r\n* …he can now slide, swim or shrink on the fly into a tiny hero \r\n* Unleash the power of the Super Punch! BEWARE OF THE INVASION! \r\n* Play all the levels you thought you knew in a totally different way \r\n* Avoid new traps and defeat even fiercer enemies \r\n* Get ready for more great challenges! \r\nENJOY GORGEOUS GRAPHICS \r\n* Rayman Jungle Run was pretty… Rayman Fiesta Run looks absolutely delicious! \r\n* Immerse yourself into the Fiesta thanks to the increased depth of field \r\n* And if you like great lightings, Rayman has put a brand new disco ball up for you! \r\nCHALLENGE YOUR FRIENDS \r\nShare your activities, post your achievements on Facebook, and follow your friends on the world map. This game can be downloaded over the air, no Wi-Fi needed to play! \r\n\r\nGame available in: English, French, Italian, German, Dutch, Spanish, Brazilian Portuguese, Chinese, Japanese, Korean and Russian.",
+        "privacyPolicy": "http://ubimobile.com/termsofuse/index.html",
+        "eula": "",
+        "copyright": "© 2013 Ubisoft Entertainment. All Rights Reserved. Rayman, the character of Rayman, Ubisoft and the Ubisoft logo are trademarks of Ubisoft Entertainment in the U.S. and/or other countries.",
+        "downloadUrl": "https://appxboxdl.dankassassin368.com/Windows%208.1%20APPX%20Files/Games/Rayman%20Fiesta%20Run%20(Preload%20Edition)/UbisoftEntertainment.RaymanFiestaRunPreloadEdition_2014.408.1427.21_neutral_~_dbgk1hhpxymar.appxbundle",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/rayman-fiesta-run-preload-edition-9ca0e88d/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Action & Adventure",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.33606.9007199266379691.71b8153f-c8c8-4549-86a7-d3b4c08be868.695ce552-aec2-4b95-bfdd-70b24054ac07",
+                "caption": "Rayman Fiesta Run",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/rayman-fiesta-run-preload-edition-9ca0e88d/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "UbisoftEntertainment.RaymanFiestaRunPreloadEdition_dbgk1hhpxymar",
+        "size": "195.80 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN",
+            "PT",
+            "ES",
+            "IT",
+            "DE"
+        ],
+        "submittedAt": "2026-08-18T18:26:49+00:00",
+        "features": [
+            "Indulge in 75+ levels and 4 festive worlds",
+            "Discover the amazing new Rayman powers",
+            "Take on new challenges with the Invasion mode",
+            "Enjoy gorgeous graphics",
+            "Challenge your friends and share your achievements"
+        ],
+        "content_rating": "E10+",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 0,
+            "releaseTag": "",
+            "releaseUrl": "",
+            "mediaPaths": [
+                "icons/rayman-fiesta-run-preload-edition-9ca0e88d/icon.png",
+                "icons/rayman-fiesta-run-preload-edition-9ca0e88d/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "53",
+        "name": "Rayman Jungle Run – Recommended by VAIO",
+        "publisher": "Ubisoft Entertainment",
+        "version": "1.2.1.78",
+        "description": "[TRIAL VERSION]\r\nThe legendary platforming hero is back in a brand new adventure.",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-rayman-jungle-run-recommended-by-vaio-1.2.1.78-fe6f8589/UbisoftEntertainment.RaymanJungleRunRecommendedbyV_1.2.1.78_x86__dbgk1hhpxymar.appx",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/rayman-jungle-run-recommended-by-vaio-fe6f8589/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Action & Adventure",
+        "screenshots": [
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.14119.9007199266379687.f1d9c375-4bda-4728-b9d6-277dc90c207b.a154b3fd-b7a0-4179-95cc-26f1b69830e7",
+                "caption": "Rayman Jungle Run",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/rayman-jungle-run-recommended-by-vaio-fe6f8589/wide-logo.png",
+        "architecture": "x86",
+        "packageFamilyName": "UbisoftEntertainment.RaymanJungleRunRecommendedbyV_dbgk1hhpxymar",
+        "size": "48.36 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "supportedLanguages": [
+            "EN-US",
+            "FR-FR",
+            "PT-BR",
+            "JA-JP",
+            "DE-DE"
+        ],
+        "submittedAt": "2026-08-18T18:40:51+00:00",
+        "features": [
+            "Join Rayman in 50 gorgeous levels and try to bring as many lums as you can",
+            "New powers to unlock as you progress: jump, punch, fly, run on wall…",
+            "5 worlds to discover each with their own atmosphere and gameplay",
+            "Unlock the challenging land of the livid deads levels if you have the skills",
+            "Play the game as Rayman or Globox"
+        ],
+        "content_rating": "E",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 372803636,
+            "releaseTag": "app-rayman-jungle-run-recommended-by-vaio-1.2.1.78-fe6f8589",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-rayman-jungle-run-recommended-by-vaio-1.2.1.78-fe6f8589",
+            "mediaPaths": [
+                "icons/rayman-jungle-run-recommended-by-vaio-fe6f8589/icon.png",
+                "icons/rayman-jungle-run-recommended-by-vaio-fe6f8589/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "54",
+        "name": "El Chavo Juego",
+        "publisher": "Grupo Televisa",
+        "version": "1.1.0.1",
+        "description": "UNA FERIA EN LA VECINDAD\r\n\r\nDiviértete y juega en la vecindad más divertida del mundo. Hay una feria en la vecindad y tú podrás acompañar al Chavo y sus amigos a jugar espectaculares mini juegos.\r\n\r\nCamina por la vecindad, enséñale a Don Ramón tú buen tino, juega al tiro al blanco con el Señor Barriga, sube al ring y derrota al Furioso Desesperado y descubre qué sorpresa te tiene cada habitante de la vecindad.\r\n\r\nParticipa y gana la mayor cantidad de tickets en los diferentes mini juegos para poder comprar artículos que te harán mejorar e incrementar puntos en los diferentes mini juegos.\r\n\r\nLa feria en la Vecindad es una aplicación basada en la exitosa serie animada el Chavo, con gráficos innovadores y coloridos que te harán disfrutar de la vecindad más famosa del mundo donde podrás conocer a sus habitantes y cada uno de sus rincones.",
+        "privacyPolicy": "",
+        "eula": "",
+        "copyright": "Roberto Gómez Bolaños 2004-2014",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-el-chavo-juego-1.1.0.1-c66eef40/TelevisaInteractive.ElChavoJuego_2014.603.2039.2034_neutral_-_f8bxs1j31vqvr.appxbundle",
+        "iconUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/el-chavo-juego-c66eef40/icon.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Adventure",
+        "screenshots": [
+            {
+                "url": "https://store-images.microsoft.com/image/apps.38960.9007199266255243.c82d198f-3c2e-4b12-a4c0-341eb5382b53.319c3c33-788e-4d6a-9db0-58ba69a0efc9",
+                "caption": "Pantalla de inicio",
+                "altText": ""
+            }
+        ],
+        "accentColor": "#143403",
+        "wideLogoUrl": "https://raw.githubusercontent.com/hienobapps/apps/main/icons/el-chavo-juego-c66eef40/wide-logo.png",
+        "architecture": "neutral",
+        "packageFamilyName": "TelevisaInteractive.ElChavoJuego_f8bxs1j31vqvr",
+        "size": "75.64 MB",
+        "permissions": [
+            "Internet Connection (Client)"
+        ],
+        "supportedLanguages": [
+            "ES-MX"
+        ],
+        "submittedAt": "2026-08-18T19:00:03+00:00",
+        "features": [
+            "Juego del Chavo",
+            "El chavo"
+        ],
+        "content_rating": "E",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 372833111,
+            "releaseTag": "app-el-chavo-juego-1.1.0.1-c66eef40",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-el-chavo-juego-1.1.0.1-c66eef40",
+            "mediaPaths": [
+                "icons/el-chavo-juego-c66eef40/icon.png",
+                "icons/el-chavo-juego-c66eef40/wide-logo.png"
+            ]
+        }
+    },
+    {
+        "id": "55",
+        "name": "Snake Slither",
+        "publisher": "ZJC",
+        "version": "2016.601.1535.1593",
+        "description": "( DOESNT SEEM TO WORK ) Popular slither.io game come to windows store!\r\n\r\nPlay against other people online! Can you become the biggest snake?\r\n\r\nWatch out - if your head touches another snake, you will explode and then it's game over. But if you get other snakes to run into YOU, then THEY will explode and you can eat their remains!\r\n\r\nUnlike other games, you have a fighting chance even if you're tiny! If you're a nimble navigator, you can swerve in front of a much larger snake to defeat them - no matter what size you are!\r\n\r\nNote:\r\nTouch input is not supported yet! Game need mouse and keyboard to play!",
+        "privacyPolicy": "http://52.14.139.87/PrivacyPolicy.html",
+        "eula": "http://52.14.139.87/PrivacyPolicy.html",
+        "copyright": "",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-snake-slither-2016.601.1535.1593-7aacb2bb/TanChiShe_1.0.0.0_AnyCPU.appx",
+        "iconUrl": "https://store-images.s-microsoft.com/image/apps.23032.13510798887531001.fc8c41f6-7873-45e1-bc06-fd48b02fe273.44a1d06c-fa67-48fa-b418-efac5411b4ac",
+        "featured": false,
+        "type": "Game",
+        "category": "Card & Casino",
+        "screenshots": [
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.46343.13510798887531001.4b17184b-72ed-4338-b6ec-3713c01f8c82.3c2a0bb0-3e3f-4a8b-b5aa-89cd1d2c1726",
+                "caption": "Screenshot 1",
+                "altText": "Screenshot 1"
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.49388.13510798887531001.f2fd6e1c-1024-4500-8792-cb0ba1c4b864.8ce2f215-d082-4fdd-8abb-09dbb7506d37",
+                "caption": "Screenshot 2",
+                "altText": "Screenshot 2"
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.32909.13510798887531001.e141ba91-fad0-4920-870d-db5829074594.dfeba013-ec75-4d6e-8fbb-8d427cdc398c",
+                "caption": "Screenshot 3",
+                "altText": "Screenshot 3"
+            }
+        ],
+        "accentColor": "#0078D7",
+        "wideLogoUrl": "https://store-images.s-microsoft.com/image/apps.35580.13510798887531001.840e64ee-d2f1-4b66-922b-c5b96e6f66bd.7d036a86-191a-4e5f-9c18-573729d4efe9",
+        "architecture": "neutral",
+        "packageFamilyName": "30299ZJC.SlitherIO_rcfkh73117q02",
+        "size": "0.55 MB",
+        "permissions": [
+            "internetClient",
+            "Microsoft.storeFilter.core.notSupported_8wekyb3d8bbwe"
+        ],
+        "supportedLanguages": [
+            "en-us",
+            "en-gb",
+            "zh-cn"
+        ],
+        "submittedAt": "2026-08-19T10:26:32+00:00",
+        "features": [],
+        "content_rating": "E",
+        "uploader": {
+            "id": "764419723055202304",
+            "username": "Memories",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/764419723055202304/81252c9b63a901ef2ce71bb07e53cbb2.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 372962092,
+            "releaseTag": "app-snake-slither-2016.601.1535.1593-7aacb2bb",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-snake-slither-2016.601.1535.1593-7aacb2bb",
+            "mediaPaths": []
+        }
+    },
+    {
+        "id": "56",
+        "name": "Talking Tom Cat 2",
+        "publisher": "Outfit7 Limited",
+        "version": "5.0.1.0",
+        "description": "BIGGER, BETTER, FUN-NER\r\nThe original Talking Tom Cat is back and better than ever.\r\n\r\nThanks to all of our existing fans. To see what Tom is up to, follow Talking Tom on Facebook: http://www.facebook.com/TalkingTom\r\n\r\nThis app is PRIVO certified. The PRIVO safe harbor seal indicates Outfit7 has established COPPA compliant privacy practices to protect your child’s personal information. Our apps do not allow younger children to share their information.\r\n\r\nThis app contains:\r\n- Promotion of Outfit7's products and advertising\r\n- Links that direct customers to our websites and other Outfit7 apps\r\n- Personalization of content to entice users to play the app again\r\n- The option to make in-app purchases",
+        "privacyPolicy": "http://outfit7.com/privacy-policy/",
+        "eula": "http://outfit7.com/privacy-policy/",
+        "copyright": "© 2011-2018  Outfit7 Limited & others. All rights reserved.",
+        "downloadUrl": "https://apps.hienob.ir/packages/talking-tom-cat-2-e13e3a/cbb6d823d6925bbf-signed-4009a5bd3aa43468-store.appxbundle",
+        "iconUrl": "https://store-images.s-microsoft.com/image/apps.64081.13510798883443287.c1cae615-d355-4bdb-a3ca-e4ba0cf134e2.e59fa764-9285-49b6-93cd-6966b35ec821",
+        "featured": false,
+        "type": "Game",
+        "category": "Family & Kids",
+        "screenshots": [
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.47560.13510798883443287.f79e9076-4d16-48b7-bdf3-8400f487344c.c1785601-f0a4-41c0-b179-55a58d6640ac",
+                "caption": "Screenshot 1",
+                "altText": "Screenshot 1"
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.5976.13510798883443287.67a0a9d2-4a42-4c26-b0cf-174d7e4deaca.d2a8f170-eccf-4624-a87f-448076236920",
+                "caption": "Screenshot 2",
+                "altText": "Screenshot 2"
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.19535.13510798883443287.e5490763-81b6-4cf1-9403-66261e16f306.33cfc377-9a4e-4d4e-b8c4-1e876509fa6b",
+                "caption": "Screenshot 3",
+                "altText": "Screenshot 3"
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.23665.13510798883443287.ec09b571-d69b-4e2b-878f-fd3c3a6d35a5.057d05d6-3d67-4587-94c1-b322ac8aeaf5",
+                "caption": "Screenshot 4",
+                "altText": "Screenshot 4"
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.43039.13510798883443287.a854142e-b76a-400b-b399-f396b2f45de7.385afe2d-1fc3-4955-ac00-f5ed367c07a9",
+                "caption": "Screenshot 5",
+                "altText": "Screenshot 5"
+            }
+        ],
+        "accentColor": "#0078D7",
+        "wideLogoUrl": "https://store-images.s-microsoft.com/image/apps.16434.13510798883443287.d8fa6ac2-6a70-4069-ad1a-c720d3b409a7.98a4d503-b507-485d-ba84-63214d7921a3",
+        "architecture": "neutral",
+        "packageFamilyName": "OutFit7Limited.TalkingTom2_rmf98d2bjqpyp",
+        "size": "66.33 MB",
+        "permissions": [
+            "internetClient",
+            "picturesLibrary",
+            "videosLibrary"
+        ],
+        "supportedLanguages": [
+            "en",
+            "ar",
+            "de",
+            "es",
+            "fr",
+            "it",
+            "ja",
+            "ko",
+            "pt-br",
+            "ru",
+            "tr",
+            "zh-hans"
+        ],
+        "features": [
+            "Talk to Tom: Speak and he repeats what you say in his own hilarious voice.",
+            "Play with Tom: Stroke him, poke him, challenge him and earn gold coins in a mini-game.",
+            "Customize Tom: New accessories, new clothes, new outfits. How about Cowboy Tom or Pirate Tom?",
+            "Cool new location: Tom's moved out of his old alley into a cool new apartment.",
+            "Fun new actions: Involving exploding bags, pillow smashes and lots of farts!",
+            "Engaging mini-games: Enjoy some fast-paced fun and collect extra gold coins.",
+            "Earn achievements: Get special achievements for playing with Tom.",
+            "Record Tom: Record videos of what Tom is doing and send it to your friends or upload it on Facebook and YouTube."
+        ],
+        "content_rating": "E",
+        "submittedAt": "2026-08-19T16:48:16+00:00",
+        "uploader": {
+            "id": "764419723055202304",
+            "username": "Memories",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/764419723055202304/81252c9b63a901ef2ce71bb07e53cbb2.png?size=128"
+        },
+        "storage": "server"
+    },
+    {
+        "id": "57",
+        "name": "ABC Radio Australia",
+        "publisher": "AppSpark",
+        "version": "1.1.0.0",
+        "description": "With a focus on Asia and the Pacific, Radio Australia offers an Australian perspective. Our content on radio, web, mobile and through social media encourages conversation and the sharing of ideas between Australians and the diverse people and cultures of the Asia Pacific.",
+        "privacyPolicy": "http://users.telenet.be/svenvervynckt/privacypolicy",
+        "eula": "http://users.telenet.be/svenvervynckt/privacypolicy",
+        "copyright": "All rights reserved for ABC Radio Australia.",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-abc-radio-australia-1.1.0.0-8163eab6/8d0a85b9b95b2726-signed-8279f2df54cbdfb6-44074SvenVervynckt.ABCRadioAustralia_1.1.0.0_neutral__8xbk9yp597gey.appx",
+        "iconUrl": "https://store-images.s-microsoft.com/image/apps.41727.13510798883741865.de134c62-4f44-4ee0-a949-38bda92bddc3.a24b2fb4-8c14-40f0-b99d-a12659632860",
+        "featured": false,
+        "type": "App",
+        "category": "Music & Audio",
+        "screenshots": [
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.63848.13510798883741865.86402316-704b-4903-be77-cbcc17032005.a8e6c229-398d-41f3-8595-555c628a2521",
+                "caption": "Use the hardware buttons to adjust the volume.",
+                "altText": "Use the hardware buttons to adjust the volume."
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.8740.13510798883741865.384c9d31-1168-4bed-a5af-232ea5eb3c74.c6d47f33-f270-4ab3-b109-9793ad4ed597",
+                "caption": "Use this app in snapped mode.",
+                "altText": "Use this app in snapped mode."
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.57359.13510798883741865.4ca13f74-9f16-4c8c-9c7c-7952b981ebaa.fc40cf64-2595-4926-9a02-ddc3c09edd65",
+                "caption": "Home page",
+                "altText": "Home page"
+            }
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://store-images.s-microsoft.com/image/apps.326.13510798883741865.20338cf6-5b15-4283-a120-a82210cd0b06.61f67b1f-b17b-4222-864d-74be19ecf2b3",
+        "architecture": "neutral",
+        "packageFamilyName": "44074SvenVervynckt.ABCRadioAustralia_8xbk9yp597gey",
+        "size": "0.3 MB",
+        "permissions": [
+            "internetClient"
+        ],
+        "supportedLanguages": [
+            "en-us"
+        ],
+        "submittedAt": "2026-08-19T18:23:42+00:00",
+        "features": [
+            "Listen to the ABC Radio Australia livestream",
+            "Use this app in the background",
+            "Use this app in snapped mode"
+        ],
+        "content_rating": "",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 373265525,
+            "releaseTag": "app-abc-radio-australia-1.1.0.0-8163eab6",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-abc-radio-australia-1.1.0.0-8163eab6",
+            "mediaPaths": []
+        }
+    },
+    {
+        "id": "58",
+        "name": "NJR Dance - Hit Music Only",
+        "publisher": "AppSpark",
+        "version": "1.0.0.0",
+        "description": "NJR Dance plays only the hottest dance tracks. This french radio aimed at young people is one of the most famous in France and far beyound. With this brand new app you can listen to this station anywhere anytime, even when using other applications at the same time. All rights reserved for the NRJ group.",
+        "privacyPolicy": "https://users.telenet.be/svenvervynckt/privacypolicy/",
+        "eula": "users.telenet.be/svenvervynckt/privacypolicy/",
+        "copyright": "All rights reserved for the NRJ group.",
+        "downloadUrl": "https://github.com/hienobapps/apps/releases/download/app-njr-dance-hit-music-only-1.0.0.0-2f31e4f6/d59fc77d6b18b784-signed-96b144040364d522-44074SvenVervynckt.NRJDance_1.1.0.1_neutral__8xbk9yp597gey.appx",
+        "iconUrl": "https://store-images.s-microsoft.com/image/apps.23734.9007199266441607.c16903dc-78ec-4c21-a036-cad7d756be02.e4a3196d-0097-4ea5-baba-d788e832eb80",
+        "featured": false,
+        "type": "App",
+        "category": "Music & Audio",
+        "screenshots": [
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.16358.9007199266441607.7f8aa6fd-6e44-4350-a836-a6a77154186f.f0c64502-04c5-409c-994d-0c772c56a438",
+                "caption": "Use this app in the background or while using other apps in snapped mode.",
+                "altText": "Use this app in the background or while using other apps in snapped mode."
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.58146.9007199266441607.3618455c-0581-438f-932d-a65dea9ec535.367b1f50-6f0d-4faf-a971-e702f9cea529",
+                "caption": "Use the app bar to start and stop the music.",
+                "altText": "Use the app bar to start and stop the music."
+            }
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://store-images.s-microsoft.com/image/apps.27307.9007199266441607.f7e362a5-651a-49c4-8fff-f87b84774186.c0455c0f-6bd5-4076-917a-8e84e3ac672d",
+        "architecture": "neutral",
+        "packageFamilyName": "44074SvenVervynckt.NRJDance_8xbk9yp597gey",
+        "size": "0.4 MB",
+        "permissions": [
+            "internetClient"
+        ],
+        "supportedLanguages": [
+            "en-us"
+        ],
+        "submittedAt": "2026-08-19T18:24:49+00:00",
+        "features": [],
+        "content_rating": "",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "github",
+        "github": {
+            "releaseId": 373265744,
+            "releaseTag": "app-njr-dance-hit-music-only-1.0.0.0-2f31e4f6",
+            "releaseUrl": "https://github.com/hienobapps/apps/releases/tag/app-njr-dance-hit-music-only-1.0.0.0-2f31e4f6",
+            "mediaPaths": []
+        }
+    },
+    {
+        "id": "59",
+        "name": "NJR Disney - Disney Channel Web Radio",
+        "publisher": "AppSpark",
+        "version": "1.0.0.0",
+        "description": "NJR Disney plays only the best teenager music of the moment. This french radio aimed at young people is one of the most famous in France and far beyound. With this brand new app you can listen to this station anywhere anytime, even when using other applications at the same time. All rights reserved for NJR Disney.",
+        "privacyPolicy": "https://users.telenet.be/svenvervynckt/privacypolicy/",
+        "eula": "users.telenet.be/svenvervynckt/privacypolicy/",
+        "copyright": "All rights reserved for NJR Disney.",
+        "downloadUrl": "https://apps.hienob.ir/packages/njr-disney-disney-channel-web-radio/f05bb97b3dab6eb5-signed-94d77cdbb3cf6ceb-44074SvenVervynckt.NJRDisney_1.0.0.0_neutral__8xbk9yp597gey.appx",
+        "iconUrl": "https://store-images.s-microsoft.com/image/apps.49250.9007199266441794.0857bcac-7579-4da2-bc3a-b76c1110f8d2.e2ecf39f-0302-408b-bb73-1fce645736e6",
+        "featured": false,
+        "type": "App",
+        "category": "Music & Audio",
+        "screenshots": [
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.10346.9007199266441794.93e4151f-4884-4745-95ce-6d490ef129bb.1deaee49-a8e5-49ff-a4a8-db309bc0f631",
+                "caption": "Use the app bar to start the music.",
+                "altText": "Use the app bar to start the music."
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.16424.9007199266441794.c6062d4b-2dd8-4da7-b5d5-9af1ffec9ba6.8475338d-fa31-42f0-8b9b-55ed0cafc812",
+                "caption": "Use this app in the background or when using other apps in snapped mode.",
+                "altText": "Use this app in the background or when using other apps in snapped mode."
+            }
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://store-images.s-microsoft.com/image/apps.21141.9007199266441794.7d6a7336-482b-4b8d-8d1a-1b17b4a18e8b.bf0b3436-cb70-42d2-afe9-ce5e55c85fdb",
+        "architecture": "neutral",
+        "packageFamilyName": "44074SvenVervynckt.NJRDisney_8xbk9yp597gey",
+        "size": "0.35 MB",
+        "permissions": [
+            "internetClient"
+        ],
+        "supportedLanguages": [
+            "en-us"
+        ],
+        "features": [
+            "Listen to NJR Disney",
+            "Use this app while using other applications"
+        ],
+        "content_rating": "",
+        "submittedAt": "2026-08-19T18:25:32+00:00",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "server"
+    },
+    {
+        "id": "60",
+        "name": "Fun Radio - Ecoutez le son dancefloor",
+        "publisher": "AppSpark",
+        "version": "1.1.0.2",
+        "description": "Fun radio plays only the best commercial and pop music. This french radio aimed at young people is one of the most famous in France and far beyound. With this brand new app you can listen to this station anywhere anytime, even when using other applications at the same time. All rights reserved for Fun radio.",
+        "privacyPolicy": "https://users.telenet.be/svenvervynckt/privacypolicy/",
+        "eula": "users.telenet.be/svenvervynckt/privacypolicy/",
+        "copyright": "All rights reserved for Fun radio.",
+        "downloadUrl": "https://apps.hienob.ir/packages/fun-radio-ecoutez-le-son-dancefloor/fcbbdb8468157782-signed-5e2ddea5bc41cc60-44074SvenVervynckt.FunRadio-Ecoutezlesondancefloor_1.1.0.2_neutral__8xbk9yp597gey.appx",
+        "iconUrl": "https://store-images.s-microsoft.com/image/apps.60054.9007199266441670.d6cc25ac-b539-4586-b8f8-a53d2095b5c8.ec4bca65-a742-45e3-b09b-f87a168fd547",
+        "featured": false,
+        "type": "App",
+        "category": "Music & Audio",
+        "screenshots": [
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.64184.9007199266441670.d4e2c92a-b540-47f1-8062-55c614cd70ad.a39fcc90-1cfe-44ce-b60c-7086481c36e7",
+                "caption": "Use this app in the background or when using other apps at the same time.",
+                "altText": "Use this app in the background or when using other apps at the same time."
+            },
+            {
+                "url": "https://store-images.s-microsoft.com/image/apps.25358.9007199266441670.e1735fa7-8fc6-4ccc-8fb6-5a4e969276bf.a9514fd6-d69a-4f4d-b5d4-8b52377765da",
+                "caption": "Use the app bar to start and stop the music.",
+                "altText": "Use the app bar to start and stop the music."
+            }
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://store-images.s-microsoft.com/image/apps.11738.9007199266441670.f6251ea6-c949-41c6-ae5f-7897bda7192d.ad8c2134-a47e-4e88-9c0f-b3e58c04a01b",
+        "architecture": "neutral",
+        "packageFamilyName": "44074SvenVervynckt.FunRadio-Ecoutezlesondancefloor_8xbk9yp597gey",
+        "size": "0.3 MB",
+        "permissions": [
+            "internetClient"
+        ],
+        "supportedLanguages": [
+            "en-us"
+        ],
+        "features": [],
+        "content_rating": "E",
+        "submittedAt": "2026-08-19T18:26:20+00:00",
+        "uploader": {
+            "id": "637009384374927391",
+            "username": "Miguel",
+            "avatarUrl": "https://cdn.discordapp.com/avatars/637009384374927391/f8c87f0391b3396196d4cec1703f41d1.png?size=128"
+        },
+        "storage": "server"
     }
 ]
