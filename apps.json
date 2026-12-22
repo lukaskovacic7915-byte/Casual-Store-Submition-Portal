@@ -8966,5 +8966,3020 @@
             "English (United States)"
         ],
         "copyright": ""
+    },
+     {
+        "id": "1331",
+        "name": "Labyrinth tilt",
+        "publisher": "gabooo",
+        "version": "1.0.0.2",
+        "description": "This old-style game is a retro labyrinth maze! You have got a ball, we have a map. Can you go through the map avoiding any mines and traps? Now with more than 10 maps, and later new maps will come by updates!\n\nIf you have tablet, you can control by tablet sensors, by tilting the device, or you can control by touch/mouse by taping on the map.\n\nGood luck! Hope you will like the game, and share with us your feelings and ideas on facebook:\n\nwww.facebook.com/GapetMobile",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/6dcfab2a01483cb7.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/c8e347b6d51bcdad.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Puzzle",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/16270ce01f974ff0.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/5389fc4537273de0.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/d2ee6e069442eaa0.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/f27d1061744e71d3.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/043b74e28ed69bd0.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/2037684471c0f669.jpg"
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/f80cb0f627d457e8.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "44953gabooo.Labyrinthtilt_a83fsqkndp0h6",
+        "size": "13.3 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2012-11-21",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "gabooo"
+    },
+    {
+        "id": "1332",
+        "name": "Analog Live Tile Clock",
+        "publisher": "gishtaki",
+        "version": "1.1.0.1",
+        "description": "Analog Clock on your Start screen.\n\nThis app enables you to add an analog clock on Start screen. You can select some options of clock design. This is \"Analog\" version of \"Digital Live Tile Clock\". \n\nHow to use:\nStep 1. Plese pin this app to start manu.\nStep 2. Customize tile design. Preview image will be changed.\nStep 3. Press [Set Tile] to generate tile images and schedule live tiles.\nStep 4. (optional) Right-click or click right-bottom button to pin additional tiles (up to 3).\n\n- Due to limitation of live tile, 'seconds' cannot be displayed.\n- Due to limitation of file size, complex background image cannot be used.\n- Approx. 10 to 50 MB will be required to store image files on your local storage.\n- On some environment, live tile may not work well. Sorry...",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/9d4550a8751bf0be.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/cb5a812cd9c53c55.png",
+        "featured": false,
+        "type": "App",
+        "category": "Utilities",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/f1bb418b5de58312.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/8722a9c3e915cb79.png"
+        ],
+        "accentColor": "#243232",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/bff2b6c74c047931.png",
+        "architecture": "x86",
+        "packageFamilyName": "7566gishtaki.AnalogLiveTileClock_hcz95sfhvvan4",
+        "size": "974.67 KB",
+        "permissions": [],
+        "publishedDate": "2013-10-17",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US",
+            "JA-JP"
+        ],
+        "copyright": "gishtaki"
+    },
+    {
+        "id": "1333",
+        "name": "Wikipedia for Windows 8",
+        "publisher": "Wikimedia Foundation",
+        "version": "1.1.0.37",
+        "description": "Official Wikipedia App for Windows 8.1. Wikipedia is the free encyclopedia containing more than 20 million articles in 280 languages, and is the most comprehensive and widely used reference work humans have ever compiled.\r\n\r\nSend us your feedback on Twitter @WikimediaMobile.\r\n\r\nThe code is 100% open source and community built. If you are a developer and good at JS/HTML5, then come fork us! https://github.com/wikimedia/apps-win8-wikipedia\r\n\r\nWikimedia privacy policy: https://wikimediafoundation.org/wiki/Privacy_policy",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1441544481454297152/appx/925a69303990f0a9.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1441544481454297152/logo/6e74c35d2f65ef19.png",
+        "featured": false,
+        "type": "App",
+        "category": "Books + Reference",
+        "screenshots": [
+            "https://store-images.s-microsoft.com/image/apps.942.9007199266246789.2ff5cb99-ea80-4c48-9448-07a66baef665.88deae51-0fc8-46bf-93b7-81054c23a681",
+            "https://store-images.s-microsoft.com/image/apps.61926.9007199266246789.46a5927f-383d-4c91-ab83-e14e364acfc1.a1cfc665-e728-4183-b33e-327f692dffb2",
+            "https://store-images.s-microsoft.com/image/apps.33600.9007199266246789.2649ae8f-95ea-4331-82dc-944d8ea2af64.7e9474da-cc2b-4d10-a32a-8810a9647818",
+            "https://store-images.s-microsoft.com/image/apps.54474.9007199266246789.6c21c68d-3b29-449b-8f06-53080ac30357.b824b4a7-faa3-49c6-a6b2-6e7394dfd5f3"
+        ],
+        "accentColor": "#ffffff",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1441544481454297152/wideLogo/f0223bbc238ec455.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "WikimediaFoundation.Wikipedia_54ggd3ev8bvz6",
+        "size": "761.67 KB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2015-05-27",
+        "eula": "Contains code licensed under terms of GNU General Public License (GPL) version 2.0 or later: https://github.com/wikimedia/WikipediaMobile/blob/master/COPYING",
+        "privacyPolicy": "https://wikimediafoundation.org/wiki/Privacy_policy",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": "Copyright 2012 Wikimedia Foundation, Inc."
+    },
+    {
+        "id": "1334",
+        "name": "ivi.ru",
+        "publisher": "ivi.ru",
+        "version": "2015.828.959.824",
+        "description": "(RU)\n\u041b\u044e\u0431\u0438\u043c\u044b\u0435 \u0444\u0438\u043b\u044c\u043c\u044b, \u0441\u0435\u0440\u0438\u0430\u043b\u044b, \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u044b, \u043c\u0443\u043b\u044c\u0442\u0444\u0438\u043b\u044c\u043c\u044b \u043d\u0430 \u044d\u043a\u0440\u0430\u043d\u0435 \u0432\u0430\u0448\u0435\u0433\u043e \u0443\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432\u0430. \u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442-\u043a\u0438\u043d\u043e\u0442\u0435\u0430\u0442\u0440\u0430 ivi.ru \u0434\u043b\u044f Windows 8.1 \u043f\u0440\u0435\u0434\u043e\u0441\u0442\u0430\u0432\u043b\u044f\u0435\u0442 \u0434\u043e\u0441\u0442\u0443\u043f \u043a \u0441\u0430\u043c\u043e\u0439 \u0431\u043e\u043b\u044c\u0448\u043e\u0439 \u043a\u043e\u043b\u043b\u0435\u043a\u0446\u0438\u0438 \u043b\u0438\u0446\u0435\u043d\u0437\u0438\u043e\u043d\u043d\u043e\u0433\u043e \u0432\u0438\u0434\u0435\u043e \u0432 \u0440\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u043e\u043c \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442\u0435. \u0412\u044b \u043c\u043e\u0436\u0435\u0442\u0435 \u0441\u043c\u043e\u0442\u0440\u0435\u0442\u044c \u0444\u0438\u043b\u044c\u043c\u044b, \u0441\u0435\u0440\u0438\u0430\u043b\u044b, \u0422\u0412-\u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u044b, \u043c\u0443\u043b\u044c\u0442\u0444\u0438\u043b\u044c\u043c\u044b \u0432 \u043e\u0442\u043b\u0438\u0447\u043d\u043e\u043c \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u0435 \u0431\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u043e \u0438 \u043b\u0435\u0433\u0430\u043b\u044c\u043d\u043e.\n(EN)\nEnjoy your favorite movies, TV series, programs, and cartoons right on your device's screen. The ivi.ru online cinema app for Windows 8.1 gives you access to the largest collection of licensed video content on the Russian web. You can watch movies, TV series, programs, and cartoons in high quality\u2014legally and for free.\n\n(you can't play video, if you try it will show this error \n\u0412\u043d\u0438\u043c\u0430\u043d\u0438\u0435\n\n\u041f\u0440\u043e\u0441\u043c\u043e\u0442\u0440 \u0434\u0430\u043d\u043d\u043e\u0433\u043e \u0432\u0438\u0434\u0435\u043e \u0432\u0440\u0435\u043c\u0435\u043d\u043d\u043e \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d.\n\nAttention\n\nViewing this video is temporarily unavailable. )",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/appx/1c31571257646e28.appxbundle",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/logo/2bbab96fcc9f8470.png",
+        "featured": false,
+        "type": "App",
+        "category": "Video + Entertainment",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/screenshot/ba9b3d540ad8e1e7.jpg"
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/wideLogo/3aa08991a64c1667.png",
+        "architecture": "x64",
+        "packageFamilyName": "ivi.ru.ivi.ru_17t6d7vatm0nm",
+        "size": "1,1 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Internet (Client & Server)"
+        ],
+        "publishedDate": "2012-05-22",
+        "eula": "",
+        "privacyPolicy": "http://www.ivi.ru/info/-/privacy/",
+        "supportedLanguages": [
+            "RU-RU"
+        ],
+        "copyright": "\u00a9 \u041e\u041e\u041e \"\u0418\u0432\u0438.\u0440\u0443\""
+    },
+    {
+        "id": "1335",
+        "name": "AOL Video",
+        "publisher": "AOL",
+        "version": "1.0.0.15",
+        "description": "AOL Video has been redesigned!\n\nWatch the latest videos in News, Weather, Finance, Entertainment and Lifestyle on AOL Video! AOL Video serves up the best video content from AOL and our premium partners, curating informative and entertaining videos, along with viral \u201cmust-see\u201d moments & much more.\n\nOur library includes video content from: NBC, ABC, Reuters, WSJ, TMZ, Entertainment Tonight, Engadget, TechCrunch, CNET, Buzzfeed, AOL Originals, Fox Sports, and Discovery, just to name a few.\n\nKey Features:\n\u2022 NEW look and app branding!\n\u2022 Universal Search AOL\u2019s extensive video catalog of nearly 2 Million videos\n\u2022 Watch videos, original shows, news clips, trending and viral, entertainment, tech, etc.\n\u2022 Dynamically updated content - always fresh and relevant\n\u2022 Video player supports 360\u00b0 videos\n\u2022 HD thumbnail and video resolution for your TV enjoyment\n\nWe welcome and appreciate feedback at: aolon.apps@teamaol.com",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/appx/1c95c92e2b55a683.appxbundle",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/logo/52328381e043f854.png",
+        "featured": false,
+        "type": "App",
+        "category": "",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/screenshot/970bce662fc4a9a4.png"
+        ],
+        "accentColor": "#8b0000",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/wideLogo/b7bdc975f32f0210.png",
+        "architecture": "",
+        "packageFamilyName": "Aol.AOLOn_95th8zv6cmbrc",
+        "size": "19,0 MB",
+        "permissions": [],
+        "publishedDate": "2026-09-17",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2015 AOL Inc."
+    },
+    {
+        "id": "1336",
+        "name": "NearMe",
+        "publisher": "Microsoft Corporation",
+        "version": "1.0.0.8",
+        "description": "Find places near you!",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/81cca6ac1862aa9a.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/dcf94821b34e3919.png",
+        "featured": true,
+        "type": "App",
+        "category": "Travel + Navigation",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/905ba92c37811914.png"
+        ],
+        "accentColor": "#210144",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/c349e192ea851dac.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "microsoft.NearMe_z6jwscrgwhj9m",
+        "size": "48.7 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Location"
+        ],
+        "publishedDate": "2011-08-30",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "en-US"
+        ],
+        "copyright": "2011 Microsoft Corporation"
+    },
+    {
+        "id": "1337",
+        "name": "MINE for Facebook",
+        "publisher": "Marvin Apps",
+        "version": "1.1.6.0",
+        "description": "MINE for Facebook is a Facebook client created with one mission in mind: your Facebook experience, the way you want it.  Of course you can see your Facebook timeline, see and respond to your private messages, post updates, comment & like, view albums, events, groups, pages, ..., but you can go one step further if you wish.   We've included a bunch of extra feeds, which allow you to see more than what is regularly shown in your news feed.  Ever wanted to see all the photo's your friends post?  What about all the links they shared?  Or what about everything they post through Instagram, Twitter, Foursquare, YouTube, ...?  Now you can.",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/appx/23e5c8e01d7ec240.appxbundle",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/logo/4dcb600b8e102434.png",
+        "featured": false,
+        "type": "App",
+        "category": "",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/screenshot/35a38f9e5753733b.jpg"
+        ],
+        "accentColor": "#8b0000",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/wideLogo/367392c9c4774257.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "38202MarvinApps.MINEforFacebook_z50x87z2t0w82",
+        "size": "6,1 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Internet (Client & Server)"
+        ],
+        "publishedDate": "2026-09-20",
+        "eula": "",
+        "privacyPolicy": "http://www.mineforfacebook.com/MINEForFacebookPrivacyPolicy.html",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "Copyright (c) Marvin Apps, ParanAnd"
+    },
+    {
+        "id": "1338",
+        "name": "Bitcasa",
+        "publisher": "Bitcasa Inc",
+        "version": "3.2.2.85",
+        "description": "Bitcasa upgrades your desktop computer, laptop, tablet, and mobile phone to infinite storage space.\n\nSimply move files to Bitcasa to free up space on all your devices, and \"mirror\" folders on your computer to Bitcasa for automatic and continuous backup.  ALL of your photos, music, movies, and documents can be accessed instantly on your computer, phone, and tablet.  Sharing your photo albums or videos with anyone you choose is simple.  There are no rules or limitations with Bitcasa so you will never run out of storage space again.  Everything is encrypted and always backed up so your data is safe and secure.",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/appx/3b7b53b978cc9638.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/logo/7a23c2021977d3d4.png",
+        "featured": false,
+        "type": "App",
+        "category": "Other",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/screenshot/2e05defda259e2f2.jpg"
+        ],
+        "accentColor": "#1fc22b",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/wideLogo/f50dfdbc2f284fa8.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Bitcasa.Bitcasa_t064hbck1pfne",
+        "size": "0,5 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Internet (Client & Server)",
+            "Private Networks (Client & Server)"
+        ],
+        "publishedDate": "2026-09-20",
+        "eula": "",
+        "privacyPolicy": "http://www.bitcasa.com/legal/#privacyPolicy",
+        "supportedLanguages": [
+            "EN",
+            "DE",
+            "ES",
+            "FR",
+            "IT",
+            "JA",
+            "KO",
+            "PL",
+            "PT",
+            "RU",
+            "ZH-CN",
+            "ZH-TW"
+        ],
+        "copyright": "\u00a9 2013 Bitcasa."
+    },
+    {
+        "id": "1339",
+        "name": "Fishdom 3: Special Edition",
+        "publisher": "Microsoft Studios",
+        "version": "1.0.0.14",
+        "description": "Enjoy the ultimate Fishdom experience - it's better than ever! \n\nNow all your fish are in 3D and have their own personalities. Feed them, play with them, and watch them interact with each other. \n\nEngage in challenging and fun match-3 gameplay with new unique twists.  \n\n- Earn dozens of awards and achievements. \n- Choose from over 150 underwater decor items and accessories.\n- 8 unique themes. \n- Design as many tanks as you like. \n\nHey, your finned friends are waiting for you - dive in!",
+        "downloadUrl": "https://github.com/kitty93341-commits/Windows8Appx/releases/download/BigLoad/Microsoft.Fishdom3SpecialEdition_1.0.0.14_x86__8wekyb3d8bbwe.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/b01aa00a1225bcd0.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Puzzle",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/c33d59e5858527d3.jpeg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/05b9ec551e2092ce.jpeg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/b5641684b68d4d29.jpeg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/4e52815ced298955.jpeg"
+        ],
+        "accentColor": "#017b3e",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/2d662e83f23088b9.jpeg",
+        "architecture": "x86",
+        "packageFamilyName": "Microsoft.Fishdom3SpecialEdition_8wekyb3d8bbwe",
+        "size": "210 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2013-08-22",
+        "eula": "https://www.microsoft.com/en-us/servicesagreement",
+        "privacyPolicy": "https://www.microsoft.com/en-us/privacy/privacystatement",
+        "supportedLanguages": [],
+        "copyright": "2013 Microsoft Studios"
+    },
+    {
+        "id": "1340",
+        "name": "Radiant Defense",
+        "publisher": "David Peroutka",
+        "version": "2.2.1.77",
+        "description": "MILLIONS OF ALIENS WILL DIE\n\nRadiant Defense is a tower defense game set in a vibrant universe invaded by countless alien hordes.\n\nBuild your space fortress any way you wish, set up wide variety of weapons and traps and let the invasions begin!",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/appx/971efcad4661325d.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/logo/fb1d711353c7c30d.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Arcade",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/screenshot/63acd49ced4af20d.jpg"
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/wideLogo/4dbe3e47c13eeb8f.png",
+        "architecture": "x86",
+        "packageFamilyName": "Hexage.RadiantDefense_zwg7cyx1ds0cc",
+        "size": "11,7 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-09-21",
+        "eula": "",
+        "privacyPolicy": "http://www.hexage.net/legal/privacy.html",
+        "supportedLanguages": [
+            "EN"
+        ],
+        "copyright": "\u00a9 2011-2013 Hexage Ltd"
+    },
+    {
+        "id": "1341",
+        "name": "Radiant Defense for Windows RT",
+        "publisher": "David Peroutka",
+        "version": "2.2.1.77",
+        "description": "MILLIONS OF ALIENS WILL DIE\n\nRadiant Defense is a tower defense game set in a vibrant universe invaded by countless alien hordes.\n\nBuild your space fortress any way you wish, set up wide variety of weapons and traps and let the invasions begin!",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/appx/0b62fe4dc41440b0.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/logo/b3ee98165b511e37.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Arcade",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/screenshot/d243197fdd43d171.jpg"
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/wideLogo/7b2d2a01a985faf6.png",
+        "architecture": "ARM",
+        "packageFamilyName": "Hexage.RadiantDefense_zwg7cyx1ds0cc",
+        "size": "11,8 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-09-21",
+        "eula": "",
+        "privacyPolicy": "http://www.hexage.net/legal/privacy.html",
+        "supportedLanguages": [
+            "EN"
+        ],
+        "copyright": "\u00a9 2011-2013 Hexage Ltd"
+    },
+    {
+        "id": "1342",
+        "name": "Touchdown Run",
+        "publisher": "DoubleTap Software",
+        "version": "1.0.0.10",
+        "description": "Your job is to take the football and dash between defenders until you score a touchdown. Make sure you read where the holes in the defense are and keep the pedal to the metal! \n\nReviews:\n\n\"great game simple fun easy. Its a great app\" - raven100403 \n\n\"Lots of fun. my high score is 84 so far. Really fun. Great idea for a game.\" - Zman2596 \n\n\"The game is incredibly simple, but it's oddly addicting. I love the how when you lose your player is on the ground. Somehow good to play before a real game. It makes you think you can make it all the way in the real world too\" - James Thornock\n\nONLY IN PAID VERSION:\n- AD FREE!\n- PRACTICE FAILED LEVELS!\n- TOUCHDOWNS WORTH 8 POINTS!",
+        "downloadUrl": "https://github.com/kitty93341-commits/Windows8Appx/raw/refs/heads/main/APPs/DoubleTapSoftware.TouchdownRun_1.0.0.10_neutral__rqmv4mnr5v08r.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/52cbc48a7789fc15.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Sports",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/e2b9ae6bbf0fa3b0.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/9ac40b0c0993279c.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/008d34dcf1cc85b2.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/f60cbeaf72f51d48.jpg"
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/53aed5053a351a3f.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "DoubleTapSoftware.TouchdownRun_rqmv4mnr5v08r",
+        "size": "1.58 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2012-11-15",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": "2012 DoubleTap Software"
+    },
+    {
+        "id": "1343",
+        "name": "Lenovo Forest Adventure",
+        "publisher": "LENOVO INC",
+        "version": "1.0.1.69",
+        "description": "This is an interactive audiobook, which records the experiences of a young boy named LeLe when he was invited to participate in the jungle club construction. There are also a lot of intelligence tests available.",
+        "downloadUrl": "https://github.com/kitty93341-commits/Windows8Appx/releases/download/Windows8/E0469640.JungleMobilization_1.0.1.69_x64__5grkq8ppsgwt4.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/4b912c12a6158dd5.png",
+        "featured": false,
+        "type": "App",
+        "category": "Education",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/ac52300286faac74.jpeg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/1f590257a3dd4d94.jpeg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/94ec5a6231fe7acd.jpeg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/59988f502dbdc6ad.jpeg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/faccba9f9aaf8b4e.jpeg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/f1d91feff6273a81.jpeg"
+        ],
+        "accentColor": "#2cbbbd",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/28b7e44f12e7ba05.png",
+        "architecture": "x64",
+        "packageFamilyName": "E0469640.JungleMobilization_5grkq8ppsgwt4",
+        "size": "286 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2012-07-30",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": "\u00ae 2012 Lenovo Incorporated"
+    },
+    {
+        "id": "1344",
+        "name": "moPod",
+        "publisher": "Microsoft Corporation",
+        "version": "1.0.0.14",
+        "description": "Listen to podcasts from url feeds, Beta 8102 app",
+        "downloadUrl": "https://appxboxdl.dankassassin368.com/Windows%208.0%20APPX%20Files/8102%20Beta%20Apps/mopod_test5.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/2b21aca6ab1520a1.png",
+        "featured": false,
+        "type": "App",
+        "category": "Music + Audio",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/73d78ba037cfe97c.jpeg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/aaa2cd89c542ea69.jpeg"
+        ],
+        "accentColor": "#bee009",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/6efd4faf0f1137e9.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Microsoft.mopod_z6jwscrgwhj9m",
+        "size": "483 KB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2011-09-30",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": "\u00ae 2011 Microsoft Corporation"
+    },
+    {
+        "id": "1345",
+        "name": "Rayman Fiesta Run Preload Edition",
+        "publisher": "Ubisoft Entertainment",
+        "version": "1.0.0.19",
+        "description": "***Pocket Gamer - 9/10 - \u201cA spunky, joyous, addictive gem [...] Another giddy and breathless mix of memory and reflexes\u201d \r\n\r\nJoin legendary platforming hero Rayman for a new adventure on your favorite mobile device! \r\n\r\nIf you enjoyed Rayman Jungle Run, winner of the App Store\u2019s BEST of 2012, you will love Rayman Fiesta Run and its new wacky Fiesta world! Lunge for cocktail umbrellas, leap on limes and punch those pi\u00f1atas\u2026the sky\u2019s the limit! \r\n\r\nPARTY ALL NIGHT LONG \r\n* More than 75 levels welcome you for the Fiesta! \r\n* Bounce on sausages and make your way through 4 new festive worlds \r\n* Beat all 3 new epic bosses to reach the dreaded Land of the Livid Dead Island! \r\n* Collect Lums to get awesome rewards and power-ups \r\n\r\nDISCOVER RAYMAN'S AMAZING NEW POWERS \r\n* Rayman could jump, fly, punch and run up the walls\u2026 \r\n* \u2026he can now slide, swim or shrink on the fly into a tiny hero \r\n* Unleash the power of the Super Punch! \r\n\r\nBEWARE OF THE INVASION! \r\n* Play all the levels you thought you knew in a totally different way \r\n* Avoid new traps and defeat even fiercer enemies \r\n* Get ready for more great challenges! \r\n\r\nENJOY GORGEOUS GRAPHICS \r\n* Rayman Jungle Run was pretty\u2026 Rayman Fiesta Run looks absolutely delicious! \r\n* Immerse yourself into the Fiesta thanks to the increased depth of field \r\n* And if you like great lightings, Rayman has put a brand new disco ball up for you! \r\n\r\nCHALLENGE YOUR FRIENDS \r\nShare your activities, post your achievements on Facebook, and follow your friends on the world map. \r\n\r\nThis game can be downloaded over the air, no Wi-Fi needed to play! \r\n\r\nGame available in: English, French, Italian, German, Dutch, Spanish, Brazilian Portuguese, Chinese, Japanese, Korean and Russian.",
+        "downloadUrl": "https://appxboxdl.dankassassin368.com/Windows%208.1%20APPX%20Files/Games/Rayman%20Fiesta%20Run%20%28Preload%20Edition%29/UbisoftEntertainment.RaymanFiestaRunPreloadEdition_2014.408.1427.21_neutral_~_dbgk1hhpxymar.appxbundle",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/209a289add7c764f.png",
+        "featured": true,
+        "type": "Game",
+        "category": "Action",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/22e6f80b34084272.jpeg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/6265e2ea52890754.jpeg"
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/60988e0229b73130.png",
+        "architecture": "x86",
+        "packageFamilyName": "UbisoftEntertainment.RaymanFiestaRunPreloadEdition_dbgk1hhpxymar",
+        "size": "196 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2014-06-04",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": "\u00a9 2014 Ubisoft Entertainment"
+    },
+    {
+        "id": "1346",
+        "name": "Air Craft",
+        "publisher": "Microsoft Corporation",
+        "version": "1.0.0.23",
+        "description": "Air Craft is a paper airplane plane designer.",
+        "downloadUrl": "https://raw.githubusercontent.com/kitty93341-commits/Windows8Appx/refs/heads/main/APPs/myplanet_test7.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/ede75d2dd98d25cc.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Games",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/3ef1fdd62a4f6cca.png",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/bf3e999b573ee40d.png",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/f390ab4498eb9ecd.png"
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/04fa00c53b0c2a3f.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Microsoft.MyPlane_z6jwscrgwhj9m",
+        "size": "1 MB",
+        "permissions": [
+            "Webcam",
+            "Microphone"
+        ],
+        "publishedDate": "2012-09-13",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": "\u00a9 2012 Microsoft Corporation"
+    },
+    {
+        "id": "1347",
+        "name": "Explorer for Instagram Beta",
+        "publisher": "bogascorp",
+        "version": "2.2.0.1",
+        "description": "Connect to the people you care about on Instagram.\n\nPin the people you love to your Start screen\nBy pinning people to your start screen, you\u2019ll be able to see their latest post at a glance. This also makes your start screen more unique.\n\nFeatures\nLive Tiles with user's latest post\nSearch tagged photos or users\nSee photos taken near you\n(credit: https://apps.hienob.ir/app?pfn=31530bogascorp.ExplorerforInstagramBeta_41m97bp7w711p)",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1529774247189151744/appx/2ba29758fe15a7b3.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1529774247189151744/logo/c0cfd6d1eaed2922.png",
+        "featured": false,
+        "type": "App",
+        "category": "Social",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1529774247189151744/screenshot/14399da488a020b4.png"
+        ],
+        "accentColor": "#375989",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1529774247189151744/wideLogo/437acf65fab3a1e4.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "31530bogascorp.ExplorerforInstagramBeta_41m97bp7w711p",
+        "size": "1,5 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Internet (Client & Server)",
+            "Pictures Library",
+            "Videos Library",
+            "Removable Storage",
+            "Location",
+            "Webcam",
+            "Microphone"
+        ],
+        "publishedDate": "2026-09-30",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": ""
+    },
+    {
+        "id": "1348",
+        "name": "Microsoft Museum",
+        "publisher": "Microsoft Corporation",
+        "version": "1.1.0.0",
+        "description": "(APP DOESNT WORK)      \nExplore Microsoft history, dust-free! The Microsoft Museum allows you to experience moments and artifacts back to 1975, curated by the Microsoft Archives. Install the app once, and you\u2019ll get continual updates throughout the year as the Archives staff adds new exhibits, stories, and never-before-seen artifacts. Remember the Windows 95 launch? Curious about the Microsoft Campus in Redmond?\u00a0 Then install our virtual museum.",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/537a95daf3244d37.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/ae22e77884cd7a97.png",
+        "featured": false,
+        "type": "App",
+        "category": "Education",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/42f7006546648184.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/b30d18d68d9ce357.jpg"
+        ],
+        "accentColor": "#FFffff",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/5e68ee7390e564c6.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Microsoft.MicrosoftMuseum_8wekyb3d8bbwe",
+        "size": "3.5 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2014-12-15",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "2014 Microsoft Corporation"
+    },
+    {
+        "id": "1349",
+        "name": "Eevee leap!",
+        "publisher": "eescueta",
+        "version": "1.0.0.1",
+        "description": "Play as Eevee and see how long you can last by jumping!",
+        "downloadUrl": "https://github.com/kitty93341-commits/Windows8Appx/releases/download/Windows8/20465eescueta.Eeveeleap_1.0.0.1_neutral__des1bhb1sy5cp.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/16938ada92ee4c11.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Action",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/463cc6065570adba.jpg"
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/734c1df80667fdce.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "20465eescueta.Eeveeleap_des1bhb1sy5cp",
+        "size": "438.79 KB",
+        "permissions": [],
+        "publishedDate": "2013-12-04",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": "eescueta"
+    },
+    {
+        "id": "1350",
+        "name": "Office Depot",
+        "publisher": "Office Depot",
+        "version": "1.0.0.30",
+        "description": "Find a store near you and check out the weekly deals offered at that store, or scroll through a list of stores in your area and view weekly deal offers for each.",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/7e961c454ea5e9d5.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/853115700a851c03.png",
+        "featured": false,
+        "type": "App",
+        "category": "Shopping",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/9c951dce5402dab9.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/9ca9038106d295df.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/81fa5d0b0bbf008b.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/9bfda58cffb8375c.jpg"
+        ],
+        "accentColor": "#cc0000",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/82469d4d4639ee1c.png",
+        "architecture": "x86",
+        "packageFamilyName": "OfficeDepot.OfficeDepot_0qm5rdqm8ynw6",
+        "size": "8.5 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Location"
+        ],
+        "publishedDate": "2012-11-06",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "2012 Office Depot"
+    },
+    {
+        "id": "1351",
+        "name": "YouCam Mobile",
+        "publisher": "CyberLink Corp.",
+        "version": "2.0.2306.28016",
+        "description": "YouCam Mobile is a fun, touch-optimized video and photo software for Windows\u00ae 8 PCs. Capture videos and photos on tablets and choose from a wide selection of amazing and cool effects to spice them up.\n\nYouCam Mobile features various camera shooting modes, including panorama, smile shot and timer, to best capture your precious moments. Its intuitive, finger gesture functionality allows you to easily edit your photos \u2013 from rotating, cropping and even adding color presets! With one-click auto adjustment, you can enhance photos and personalize them with stylized frames, emotion stamps or your hand drawings.\n\nBrowsing and sharing your videos and photos is a breeze with YouCam Mobile. Your media library can be organized by specific dates using the calendar view. It also uses CyberLink\u2019s FaceMe\u2122 face recognition technology to instantly locate photos using facial features. Once your amazing creations are done, you can share them instantly to Facebook and Flickr.",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/ca1088a1a8e06c2a.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/7e01dbdb76abd89e.png",
+        "featured": false,
+        "type": "App",
+        "category": "Photo + Design",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/ca9c9fde05ba1baa.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/62f362502594152e.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/61ec3832047e64ae.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/6912de279e442013.jpg"
+        ],
+        "accentColor": "#000407",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/5d12e6d1e9e5a157.png",
+        "architecture": "x86",
+        "packageFamilyName": "F508037F.YouCamMobile_7j1xgptdajq4j",
+        "size": "40.8 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Pictures Library",
+            "Videos Library",
+            "Location",
+            "Webcam",
+            "Microphone"
+        ],
+        "publishedDate": "2012-10-15",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US",
+            "DE",
+            "ES",
+            "FR",
+            "IT",
+            "JA",
+            "KO",
+            "ZH-HANS",
+            "ZH-HANT"
+        ],
+        "copyright": "2012 CyberLink Corp."
+    },
+    {
+        "id": "1352",
+        "name": "Retiled.xyz",
+        "publisher": "Thinh",
+        "version": "1.0.0.1",
+        "description": "Welcome to retiled.xyz!\n(retiled.xyz website by migbrunluz)\n\n\n(Note: This is app webview so app will auto update by that website)",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/appx/6f674580f1bbac62.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/logo/cdba7fc80cbbafe7.png",
+        "featured": false,
+        "type": "App",
+        "category": "Other",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/screenshot/6372be0e181bc647.png"
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/931926702442049556/wideLogo/d4960d7043266ced.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "4c639122-e72e-4861-b307-071b950e2ba2_wfkw69fhap34c",
+        "size": "0,3 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Internet (Client & Server)",
+            "Removable Storage"
+        ],
+        "publishedDate": "2026-10-04",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": ""
+    },
+    {
+        "id": "1353",
+        "name": "News",
+        "publisher": "Microsoft Corporation",
+        "version": "1.0.0.16",
+        "description": "News application from 8102 beta.",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/bba3ac4cbf6636c1.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/61f4a3f3e3beae30.png",
+        "featured": false,
+        "type": "App",
+        "category": "News + Weather",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/595835a7ae329af3.png",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/2745af57fbceae70.png"
+        ],
+        "accentColor": "#DA8515",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/9d25de95c1d9874b.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Microsoft.Hermes_z6jwscrgwhj9m",
+        "size": "0.5 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2011-09-13",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "en-US"
+        ],
+        "copyright": "\u00a9 2011 Microsoft Corporation"
+    },
+    {
+        "id": "1354",
+        "name": "Tweet@rama",
+        "publisher": "Microsoft Corporation",
+        "version": "1.0.0.8",
+        "description": "The Most Recent Trending Topics, 8102 beta app",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/16706ff955eaaf73.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/256eb9e08915835a.png",
+        "featured": false,
+        "type": "App",
+        "category": "Social",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/6a2f832a145ca04b.png",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/d929ddd551f02f2b.png"
+        ],
+        "accentColor": "#034079",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/f76228dcedab9f17.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Microsoft.Tweetrama_z6jwscrgwhj9m",
+        "size": "0.3 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2011-09-13",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "en-us"
+        ],
+        "copyright": "\u00a9 2011 Microsoft Corporation"
+    },
+    {
+        "id": "1355",
+        "name": "Stocks",
+        "publisher": "Microsoft Corporation",
+        "version": "1.0.0.26",
+        "description": "Stocks app from windows 8 beta 8102",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/1b3d4e9b247cd331.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/25c79b4a938cab1c.png",
+        "featured": false,
+        "type": "App",
+        "category": "Utilities",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/3625236f3ee251b4.png",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/a34a7e739a1dc6ee.png"
+        ],
+        "accentColor": "#54af0e",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/ab7a6e290267256f.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Microsoft.Stocks_z6jwscrgwhj9m",
+        "size": "0.4 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2011-09-13",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "en-us"
+        ],
+        "copyright": "\u00a9 2011 Microsoft Corporation"
+    },
+    {
+        "id": "1356",
+        "name": "Socialite",
+        "publisher": "Microsoft Corporation",
+        "version": "1.0.0.31",
+        "description": "Socialite, Windows 8 beta 8102 messaging app",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/c61aba5d15e3d428.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/7f2991095eba9a4d.png",
+        "featured": false,
+        "type": "App",
+        "category": "Social",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/438d4dd3e0508d4b.png"
+        ],
+        "accentColor": "#B01E39",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/1c13b86ebecaa42b.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Microsoft.Socialite_z6jwscrgwhj9m",
+        "size": "1.4 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Location"
+        ],
+        "publishedDate": "2011-09-13",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "en-us"
+        ],
+        "copyright": "\u00a9 2011 Microsoft Corporation"
+    },
+    {
+        "id": "1357",
+        "name": "Weather",
+        "publisher": "Microsoft Corporation",
+        "version": "1.0.0.26",
+        "description": "Weather app from windows 8 8102 beta",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/15935f27870d3b74.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/9776b1e9a140069d.png",
+        "featured": false,
+        "type": "App",
+        "category": "News + Weather",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/a90ad972ffba133e.png"
+        ],
+        "accentColor": "#00abdc",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/31a60ca45b9186bd.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Microsoft.Weather_z6jwscrgwhj9m",
+        "size": "44.1 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Location"
+        ],
+        "publishedDate": "2011-09-13",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "en-US"
+        ],
+        "copyright": "\u00a9 2011 Microsoft Corporation"
+    },
+    {
+        "id": "1358",
+        "name": "Alarms (Release Preview)",
+        "publisher": "Microsoft Corporation",
+        "version": "1.0.0.40",
+        "description": "Alarms app from windows 8 beta 8102",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/a6aec098ead7994b.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/490e3a2e3ef04ddf.png",
+        "featured": false,
+        "type": "App",
+        "category": "Photo + Design",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/5e0f08226f0fbf55.png"
+        ],
+        "accentColor": "#c3213f",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/7c1d25cdfdbe7917.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "microsoft.alarms4_z6jwscrgwhj9m",
+        "size": "639 KB",
+        "permissions": [],
+        "publishedDate": "2011-09-13",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2011 Microsoft Corporation"
+    },
+    {
+        "id": "1359",
+        "name": "4chan Imageboards FREE",
+        "publisher": "League of Coders",
+        "version": "1.0.0.10",
+        "description": "(doesn't work to connect to 4chan servers) 4chan Imageboards pulls in RSS feed info from the infamous image sharing site. The chosen feeds are clean (mostly).",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/appx/d2e56decfc669723.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/logo/141eec5d4e59f482.png",
+        "featured": false,
+        "type": "App",
+        "category": "Social",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/screenshot/622d5ed8da263603.jpg"
+        ],
+        "accentColor": "#FED6AF",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/wideLogo/f19c5f9d7f7b7eb9.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "3063ConnectCloudSolutions.4chanImageboardsFREE_yc6h64w6bzcn4",
+        "size": "0,2 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2012-10-15",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2012 League of Coders"
+    },
+    {
+        "id": "1360",
+        "name": "Twitter (Chirp)",
+        "publisher": "Twitter Inc.",
+        "version": "1.1.13.8",
+        "description": "With Twitter, you can watch the world unfold like never before.\n\n** Get real-time stories, pictures, videos, conversations, ideas, and inspiration all in your timeline.\n** Follow people and your interests to get unfiltered access and unique behind-the-scenes perspectives.\n** Express yourself with photos, videos and comments.\n\nTwitter for Windows 8 brings you all the design, features and functionality of Twitter combined with the fast and fluid technology of Windows 8.\n\nWe\u2019ve updated and improved the app. Here\u2019s how:\n\n- Support for multiple Twitter accounts\n- New \u201cLists\u201d feature allows you to organize accounts you follow by type for a more customized timeline view.\n- Native sign-up\n- Improved speed\n\nPatched with Chirp, credit to migbrunluz.",
+        "downloadUrl": "https://dl.retiled.xyz/Apptravaganza%21/Twitter%20clients%20patched%20with%20Chirp%21/Twitter%20for%20Windows%208/x86/9E2F88E3.Twitter_1.1.13.8_x86__wgeqdkkx372wm.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1441544481454297152/logo/64cdca18d754aaf6.png",
+        "featured": false,
+        "type": "App",
+        "category": "Social",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1441544481454297152/screenshot/7103d4a24f8c59de.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1441544481454297152/screenshot/70c19c7f7b2a72ff.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1441544481454297152/screenshot/94fc14de5af88ba6.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1441544481454297152/screenshot/1fcc3878c639dd24.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1441544481454297152/screenshot/42acc08a22fa30fa.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1441544481454297152/screenshot/1285d1c32496e13e.jpg"
+        ],
+        "accentColor": "#00ACEE",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1441544481454297152/wideLogo/f5f9575958d5ac42.png",
+        "architecture": "x86",
+        "packageFamilyName": "9E2F88E3.Twitter_wgeqdkkx372wm",
+        "size": "",
+        "permissions": [
+            "Internet (Client)",
+            "Pictures Library",
+            "Location",
+            "Webcam"
+        ],
+        "publishedDate": "2026-10-04",
+        "eula": "http://twitter.com/privacy",
+        "privacyPolicy": "http://twitter.com/privacy",
+        "supportedLanguages": [],
+        "copyright": "\u00a9 2013 Twitter"
+    },
+    {
+        "id": "1361",
+        "name": "Everything Wii U",
+        "publisher": "Seashell Interactive",
+        "version": "1.1.0.3",
+        "description": "(APP DOES NOT WORK)\nEverything Wii U has a wide variety of products for just what you need!\n\nEverything Wii U makes shopping easy with large product images, product reviews, and the ability to purchase straight from the app! With Everything Wii U, you will always find what you're looking for!",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/appx/5b721420abcd4e20.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/logo/292c89b331d07c8e.png",
+        "featured": false,
+        "type": "App",
+        "category": "Shopping",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/aa4fa7ed8eba9edf.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/c64582a2ff871e63.png",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/d3c34807c1a268cc.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/screenshot/b968ff4d08900c6c.jpg"
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1352463463326289992/wideLogo/f13b5b5ac9430e6d.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "58738SeashellInteractive.EverythingWiiU_g07ny0269c8bj",
+        "size": "0.5 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2013-12-18",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "Seashell Interactive"
+    },
+    {
+        "id": "1362",
+        "name": "Stack Monument",
+        "publisher": "KiwiGames",
+        "version": "1.1.0.1",
+        "description": "Stack up the blocks as high as you can!",
+        "downloadUrl": "https://tetify.dankassassin368.com/appx/stackmonument.appxbundle",
+        "iconUrl": "https://store-images.s-microsoft.com/image/apps.14962.13510798887612111.44d4581c-7456-4369-a7ac-2796cbc83764.9c6932c7-33e5-463c-8b13-c3ac9c132d0e",
+        "featured": false,
+        "type": "Game",
+        "category": "Action",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/9d0d3d65bf34ff20.jpg"
+        ],
+        "accentColor": "#1c174d",
+        "wideLogoUrl": "https://store-images.s-microsoft.com/image/apps.26642.13510798887612111.e1714896-45e9-4e0a-a747-a60a2b29ffa5.febb408b-2786-448e-8c25-70b2782c465e",
+        "architecture": "Neutral",
+        "packageFamilyName": "20028KiwiGames.StackMonument_3ypqe52a07agj",
+        "size": "7,41 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-10-11",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": ""
+    },
+    {
+        "id": "1363",
+        "name": "DrayAI - Best AI Client for Windows 8.1!",
+        "publisher": "DraydenYT",
+        "version": "2.1.0.0",
+        "description": "DrayAI - Best AI Client on Windows 8.1!",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/appx/3126043f06071583.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/logo/b19b0522c495c109.png",
+        "featured": false,
+        "type": "App",
+        "category": "Utilities",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/screenshot/e1588df7e664f2a0.png"
+        ],
+        "accentColor": "#640000",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/wideLogo/c91246a17f7c1d23.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "dray.ai.metro_bg2x1jh63hx2y",
+        "size": "1,3 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-03-17",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-GB"
+        ],
+        "copyright": "\u00a9 2026 DraydenYT"
+    },
+    {
+        "id": "1364",
+        "name": "DrayAI - \u00a1El mejor cliente de IA para Windows 8.1!",
+        "publisher": "DraydenYT",
+        "version": "2.1.0.0",
+        "description": "DrayAI - \u00a1El mejor cliente de IA para Windows 8.1!",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/appx/3b155faad7ad2820.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/logo/e38e7420293825a1.png",
+        "featured": false,
+        "type": "App",
+        "category": "Utilities",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/screenshot/65c60ed881e9cb22.png"
+        ],
+        "accentColor": "#640000",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/wideLogo/161fc7ad9a36a5c5.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "dray.ai.metro.es_bg2x1jh63hx2y",
+        "size": "1,3 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-03-17",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "ES-ES"
+        ],
+        "copyright": "\u00a9 2026 DraydenYT"
+    },
+    {
+        "id": "1365",
+        "name": "DraydenYT Projects",
+        "publisher": "DraydenYT & The ReOpen",
+        "version": "1.0.0.0",
+        "description": "DraydenYT Projects",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/appx/722f3cbbb82c2695.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/logo/a4a74fa3b4f0109d.png",
+        "featured": false,
+        "type": "App",
+        "category": "Other",
+        "screenshots": [],
+        "accentColor": "#8b0000",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/wideLogo/01e681f7baceddac.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "a0904428-9e20-4f3b-9ac6-f4bf007c48b6_6ekdg42zp5p5j",
+        "size": "0,0 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-05-16",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2026 DraydenYT & The ReOpen"
+    },
+    {
+        "id": "1366",
+        "name": "OREO, Your No1 OREO app - Now on 8Store!.",
+        "publisher": "DraydenYT",
+        "version": "1.0.0.0",
+        "description": "OREO",
+        "downloadUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/appx/669d71ef5101c922.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/logo/ca026d4245e39d3e.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Games",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/screenshot/ec3619af14fe0264.png"
+        ],
+        "accentColor": "#800080",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1351551703006187571/wideLogo/995e61a9e3fed693.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "oreo.8store.draydenyt_bg2x1jh63hx2y",
+        "size": "7,9 MB",
+        "permissions": [],
+        "publishedDate": "2026-06-16",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-GB"
+        ],
+        "copyright": "\u00a9 2026 DraydenYT"
+    },
+    {
+        "id": "1367",
+        "name": "MyTwitch",
+        "publisher": "AngryCat",
+        "version": "2017.526.0.0",
+        "description": "APP IS BROKEN\r\n++Unofficial++ Best Twitch experience for Windows Phone! You can watch live broadcast of all your favorites games : Hearthstone, League of legend, Starcraft, Dota2...",
+        "downloadUrl": "https://tetify.dankassassin368.com/appx/mytwitch.appxbundle",
+        "iconUrl": "https://store-images.microsoft.com/image/apps.28884.9007199266305211.301207a2-bf05-4988-908d-60c3547636d7.dcea6759-b8f8-4f82-a4b9-69022671f379",
+        "featured": false,
+        "type": "App",
+        "category": "Video + Entertainment",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/dbc38ad7764f2b15.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/51bd708a32d1062a.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/60de5fccf66198ba.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/c3c43fc99dadfbd1.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/e7fb3c3cb184b6b1.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/bc11e49efe31afb5.png"
+        ],
+        "accentColor": "#6441a5",
+        "wideLogoUrl": "https://store-images.microsoft.com/image/apps.25036.9007199266305211.f3cec68a-9c34-48a1-8ce9-da2ed65f5835.7c99d627-dca3-48bc-ba5a-489d10fda4d3",
+        "architecture": "Neutral",
+        "packageFamilyName": "8325AngryCat.Twitch8_25808jjevv374",
+        "size": "2,03 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-10-14",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": ""
+    },
+    {
+        "id": "1368",
+        "name": "Snapper",
+        "publisher": "Bubble Kartel",
+        "version": "1.4.0.2",
+        "description": "APP DOESN'T WORK\r\nSnapper is the first full featured Snapchat app for Windows 8.1",
+        "downloadUrl": "https://tetify.dankassassin368.com/appx/snapper.appxbundle",
+        "iconUrl": "https://store-images.s-microsoft.com/image/apps.14376.9007199266576530.e2f87ef3-4cf3-47b6-a308-1e5011193e0a.1df87214-155f-42f4-96d9-48b49fa405ae?background=%23FFCC00",
+        "featured": false,
+        "type": "App",
+        "category": "Social",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/013415fe717be408.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/a2fb28faed18b059.png",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/8c95bab503908319.png",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/3ef2b324e7517f78.png",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/37a5b4d29130e740.jpg"
+        ],
+        "accentColor": "#FFCC00",
+        "wideLogoUrl": "https://store-images.s-microsoft.com/image/apps.10181.9007199266576530.969c0647-4c39-43bb-8aee-4fc11e5c0ff9.9da03208-3330-4df4-bc82-c6beaa2df5cb?background=%23FFCC00",
+        "architecture": "Neutral",
+        "packageFamilyName": "42721BubbleKartel.Snapper_f7de3ptpzj46y",
+        "size": "1,63 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Webcam",
+            "Microphone"
+        ],
+        "publishedDate": "2026-10-14",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": ""
+    },
+    {
+        "id": "1369",
+        "name": "Alarm Clock Pro - free nightstand with facebook weather music radio news currency converter and world clock",
+        "publisher": "Alarm Clock Co",
+        "version": "1.3.0.1",
+        "description": "#1 multimedia alarm clock app for Windows! Try it and you will love it. Roaming alarms, world clocks, weather, currency exchange rates, music player, radio player, Facebook and RSS feeds, picture themes and more \u2013 all this in one FREE app. Alarms in this app are capable of waking up your device from sleep (if supported by your device).\r\n\r\nRoaming alarms | Toast Notifications | Wake-up from Sleep | Weather | World Clocks | Music Player | Radio Player | Facebook | RSS News | Alarm Sounds - Built-In, Custom or Radio | Sleep Music & Timer | Picture Themes \u2013 Built-In or Your Own | Live Tile Clock | Room Light Sensor | Functional Snapped View | Highly Customizable",
+        "downloadUrl": "https://tetify.dankassassin368.com/appx/alarmclockpro.appxbundle",
+        "iconUrl": "https://store-images.microsoft.com/image/apps.17745.9007199266251291.b2f2a04b-958d-4705-be3e-14594b54b46d.69a8f691-df31-4f77-995a-d7871828a6ae",
+        "featured": false,
+        "type": "App",
+        "category": "Utilities",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/d342914e5bf7fe30.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/c432879499dfded4.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/b1532244b7d25169.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/e8bfd1f641d27fe6.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/62acf4b266d862ed.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/b1420f67491a7c73.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/d9f744ba3a7bb1d1.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/e331025e9292af66.jpg"
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://store-images.microsoft.com/image/apps.54239.9007199266251291.23bd486e-5123-440f-b39d-b08faef40d19.021e5185-9e5d-4c5d-b98c-e300131c7aae",
+        "architecture": "Neutral",
+        "packageFamilyName": "48385AppMagic.AlarmClockPro-freenightstandwithface_w8sh846b15w3c",
+        "size": "26,32 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Pictures Library",
+            "Music Library",
+            "Location"
+        ],
+        "publishedDate": "2026-10-14",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": ""
+    },
+    {
+        "id": "1370",
+        "name": "Veen Twitter (Chirp)",
+        "publisher": "Veen Apps",
+        "version": "1.1.0.0",
+        "description": "Veen Twitter  is a new generation twitter client. It\u2019s a beautifully and uniquely designed windows 8 metro app. It\u2019s sleek and easy to use. It aims to provide its users with a distraction free reading experience. It comes with multiple features, including view trend, view twitter saved searches,local tweets  search, multiple themes, an offline mode that allows users to access content even when there is no internet connection, enhanced filtering options and bookmarking to services like Instapaper, Readabolity, Pocket and Facebook. A complete list of features can be found below. \r\n\r\nVeen Apps team is dedicated to providing a seamless reading experience. The team is working relentlessly (and without even stopping for a game of ping-pong) to add cool new features. It is focused on vigilantly resolving any issues as they are reported. If you find anything, please let us know, we will send you a smile. \r\n\r\nVeen Twitter  is a great app and you will love it. We promise.\r\n\r\n------Facebook page-----------\r\nfacebook.com/veenapps",
+        "downloadUrl": "https://dl.retiled.xyz/Apptravaganza%21/Twitter%20clients%20patched%20with%20Chirp%21/Veen%20Twitter/3099praveenprasad.VeenTwitter_1.1.0.0_neutral__6f0e0zkgz97qc.appx",
+        "iconUrl": "https://store-images.s-microsoft.com/image/apps.53085.9007199266357121.468d8cd3-38e5-43db-b95f-e59c0f2c4597.4430465b-b93b-4fe1-90a7-639fb414f5e7?background=%239b5486",
+        "featured": false,
+        "type": "App",
+        "category": "Social",
+        "screenshots": [
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/831c98911c8046f6.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/bd320da863d82af2.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/25c681b63ed33110.png",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/0f79d62377dd1791.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/b1982cc0c65c86ae.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/eb255af6d8aaa930.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/188a8d131b94e9eb.jpg",
+            "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/screenshot/d8fcbae4ab4c22ba.jpg"
+        ],
+        "accentColor": "#9b5486",
+        "wideLogoUrl": "https://store-images.s-microsoft.com/image/apps.15085.9007199266357121.3ff124c3-01e2-413e-af14-e7d79e65fe80.e5ef3d40-bdcb-4aa9-9430-3173e438374f?background=%239b5486",
+        "architecture": "Neutral",
+        "packageFamilyName": "3099praveenprasad.VeenTwitter_6f0e0zkgz97qc",
+        "size": "1,33 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-10-14",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": ""
+    },
+    {
+        "id": "1371",
+        "name": "Windows Alarms (Beta)",
+        "publisher": "Microsoft Corporation",
+        "version": "6.4.9.0",
+        "description": "This app was extracted from a Windows 10 build 9901, works fine on Windows 8.1. Credit to @xexe111 on Discord for dumping this app!\r\nA simple yet beautiful and multi-functional timing app that comes with alarms, countdown timers, and a stopwatch. Use it to set wake up alarms and reminders, to time sporting events, and to keep track of time whenever you need to.",
+        "downloadUrl": "https://tetify.dankassassin368.com/appx/alarms-beta.appx",
+        "iconUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/logo/4158d6f0db225229.png",
+        "featured": false,
+        "type": "App",
+        "category": "Utilities",
+        "screenshots": [
+            "https://i.ibb.co/39gfdj2c/alarms1.png",
+            "https://i.ibb.co/sdcf7Qf2/alarms3.png",
+            "https://i.ibb.co/nNXwcnR1/alarms4.png"
+        ],
+        "accentColor": "#0078D7",
+        "wideLogoUrl": "https://pub-5767282c622c44f8815bd9c7527016f7.r2.dev/submissions/1524795006232170761/wideLogo/355f45e34f97d6f3.png",
+        "architecture": "x64",
+        "packageFamilyName": "Microsoft.WindowsAlarms_8wekyb3d8bbwee",
+        "size": "2,25 MB",
+        "permissions": [],
+        "publishedDate": "2026-10-14",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": ""
+    },
+    {
+        "id": "1373",
+        "name": "VCLibs 110 for Windows RT",
+        "publisher": "Microsoft Corporation",
+        "version": "11.0.51106.1",
+        "description": "VCLibs is a dependency used for apps that contain C++ compiled code. Required mostly for games and C++ apps.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1792249277_3c19cb0b_Microsoft.VCLibs.110.00_11.0.51106.1_arm__8wekyb3d8bbwe.Appx",
+        "iconUrl": "https://i.ibb.co/rjWZw3L/vclibs.png",
+        "featured": false,
+        "type": "App",
+        "category": "Dependency",
+        "screenshots": [],
+        "accentColor": "#662d91",
+        "wideLogoUrl": "https://raw.githubusercontent.com/msnsports-31000/stuff/refs/heads/main/wide%20images/vclibswide.png",
+        "architecture": "arm",
+        "packageFamilyName": "Microsoft.VCLibs.110.00_8wekyb3d8bbwe",
+        "size": "794,9 KB",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": "2012 Microsoft Corporation"
+    },
+    {
+        "id": "1374",
+        "name": "Castle of Illusion Starring Mickey Mouse",
+        "publisher": "Disney",
+        "version": "1.0.1.7",
+        "description": "PLAY AS MICKEY IN THIS MAGICAL DISNEY ADVENTURE! ALL-NEW HD GRAPHICS AND GAMEPLAY! Mickey Mouse returns to star in Castle of Illusion, a fantastical reimagining of the Sega Genesis classic. When the evil witch Mizrabel kidnaps Minnie, it\u2019s up to Mickey to brave the dangers of the Castle of Illusions to rescue Minnie. Gather your courage and traverse enchanted forests, take on hordes of rebellious toys and navigate mazes of living books. Play as Mickey and save Minnie from Mizrabel\u2019s evil clutches! GAME FEATURES \u2013 - Play as Mickey Mouse in this reimagining of the classic Sega Genesis/Mega Drive game! - Experience a world of wonder, brought to life with all-new graphics and magical adventures! - Journey across five magical worlds filled with Mizrabel\u2019s powerful minions! - Complete hidden challenges to customize Mickey with classic costumes! - Best played with a Controller Terms of Use: http://disneytermsofuse.com/ For additional information about our practices in the United States and Latin America regarding children\u2019s personal information, please read our Children\u2019s Privacy Policy at https://disneyprivacycenter.com/kids-privacy-policy/english/",
+        "downloadUrl": "https://appxbox.dankassassin368.com/download/1abilwBoIa0MyJL3mY5H4oW1i-AQYpwc9/Disney.CastleofIllusionStarringMickeyMouse_1.0.1.7_x86__6rarf9sa4v8jt.Appx",
+        "iconUrl": "https://i.ibb.co/RVNQfwZ/505d9d701d09.png",
+        "featured": false,
+        "type": "",
+        "category": "Action",
+        "screenshots": [
+            "https://store-images.microsoft.com/image/apps.29890.9007199266367830.2428d3b0-3ca2-4b4d-ae56-10ab5e21451c.0744d495-352c-4094-a7d6-7e259c1f6142",
+            "https://store-images.microsoft.com/image/apps.6988.9007199266367830.7370351b-8e36-4a21-86e9-a5282742e06e.b54d7efe-6ec1-42b5-8d25-476e21919956",
+            "https://store-images.microsoft.com/image/apps.5914.9007199266367830.14c48751-6bba-41b3-8efd-bf1db8ae6047.8a6deed0-e8fa-4a30-bef2-bba99353f09e",
+            "https://store-images.microsoft.com/image/apps.16382.9007199266367830.fbb2bce0-97b4-498a-9a4d-eb1621133083.6533512b-22ea-4b5a-a532-19490881050e"
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://i.ibb.co/bj6fhHJc/5b6b37ccc2b0.png",
+        "architecture": "x86",
+        "packageFamilyName": "Disney.CastleofIllusionStarringMickeyMouse",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "https://disneyprivacycenter.com/kids-privacy-policy/english/",
+        "supportedLanguages": [
+            "EN-US",
+            "FR-FR",
+            "ES-ES",
+            "DE-DE",
+            "IT-IT",
+            "JA-JP"
+        ],
+        "copyright": "\u00a92014 Disney"
+    },
+    {
+        "id": "1375",
+        "name": "HP DataPass",
+        "publisher": "Foggmobile",
+        "version": "2.1.1.14",
+        "description": "HP DataPass - A 3G+ data plan with no contract, credit card or overage fees.",
+        "downloadUrl": "https://raw.githubusercontent.com/kitty93341-commits/Windows8Appx/refs/heads/main/APPs/0B6A684D.HPDataPass_2.1.1.14_neutral_%7E_kc2z6zd6vw880.appxbundle",
+        "iconUrl": "https://i.ibb.co/7JcrtVkY/b7c9de214367.png",
+        "featured": false,
+        "type": "App",
+        "category": "Utilities",
+        "screenshots": [
+            "https://i.ibb.co/Pv1t5DHh/83d658ef3f88.jpg"
+        ],
+        "accentColor": "#0A94DB",
+        "wideLogoUrl": "https://i.ibb.co/nNr42qLC/4c6008f4de6c.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "0B6A684D.HPDataPass",
+        "size": "3,26 MB",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN",
+            "EN-US"
+        ],
+        "copyright": "2013 Foggmobile"
+    },
+    {
+        "id": "1376",
+        "name": "Jewellust HD",
+        "publisher": "Smartpix Games",
+        "version": "3.4.0.0",
+        "description": "Welcome to the Ancient Egypt! Swap and burst jewels to travel through pyramids! Get famous match-3 game! Jewellust is a gem-swapping puzzler with original features, magnificent colorful graphics and vivid animation. This jewel puzzle reminds Bejeweled but has many interesting features and exciting gameplay. One of the first smartphone top-seller games, Jewellust now supports all existing screen resolutions and 5 languages (English, French, Spanish, Russian and Japanese). ***Rules*** Burst the gems by grouping them to three or more in a row (or a column) before time runs out. You must take all mosaic tiles to the lowest row. If you've burst four or more gems in a row, a bonus gem will appear (if available). In campaign mode new bonuses become available as your journey goes.",
+        "downloadUrl": "https://github.com/kitty93341-commits/Windows8Appx/releases/download/BigLoad/17631SmartpixGames.JewellustHD_3.4.0.0_neutral__rrjwnaqaqmgwm.appx",
+        "iconUrl": "https://i.ibb.co/Y78G7dzB/0c4255d0b2e2.png",
+        "featured": false,
+        "type": "",
+        "category": "Puzzle",
+        "screenshots": [
+            "https://store-images.microsoft.com/image/apps.40671.9007199266379591.bcbf43ba-2a5f-4f05-8201-63c4bc081dc9.c354ef54-43c6-4401-979a-30b674c9ae11",
+            "https://store-images.microsoft.com/image/apps.48032.9007199266379591.15db0357-f5ab-49b4-9698-2bdbab5ed4c5.64a24700-29e1-415e-91b8-4d023109cd50",
+            "https://store-images.microsoft.com/image/apps.29484.9007199266379591.279ca366-791c-47ef-b48b-61f18887d677.2272bbb9-96fe-4168-8e60-bfca08c88c3a",
+            "https://store-images.microsoft.com/image/apps.4336.9007199266379591.89f49076-7f49-4f0d-89c9-7dfdb897499f.d0a41d06-666e-4e4c-9921-769ffbd3433f",
+            "https://store-images.microsoft.com/image/apps.16582.9007199266379591.4c71e753-e454-48c6-a33b-27073654ba92.f6601aef-8f92-4249-829b-0c053158ce54",
+            "https://store-images.microsoft.com/image/apps.6446.9007199266379591.8ae469e6-8ab5-49f9-bee4-a0dc20087d58.29b47241-2f1d-437f-8b62-a63dd81dfabd",
+            "https://store-images.microsoft.com/image/apps.58769.9007199266379591.4298b275-d5d7-4c29-a745-ef6c45e3b07b.ed68ef53-7908-4c0a-bca2-8f500f052e49"
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://i.ibb.co/G43gy81d/b2039785aac9.jpg",
+        "architecture": "Neutral",
+        "packageFamilyName": "17631SmartpixGames.JewellustHD",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN",
+            "JA",
+            "RU",
+            "ES",
+            "FR"
+        ],
+        "copyright": "\u00a9 2014 Smartpix Games"
+    },
+    {
+        "id": "1377",
+        "name": "Jewellust Endless Match 3",
+        "publisher": "Smartpix Games",
+        "version": "5.8.2.0",
+        "description": "The brilliant \"match 3\" puzzle game for everybody who loves a magic atmosphere, ancient mysteries and a crystal chime of jewels. Immerse yourself into a fascinating journey through deserts, oases of Ancient Egypt, jungle, pirate seas and dungeons! You will explore treasuries, magic spells and unique artifacts that make the game even more interesting. - enjoy 1730+ game missions (more and more with game updates) - create powerful Bonuses by making different combinations of 4 or 5 gems - mix Bonuses and get Super Bonuses - use marvelous Magic Spells - get reusable Boosters that are charged during the game - each mission has its own Leaderboard, replay missions and compete with other travelers - pass first 25 missions and unlock daily Pharaoh\u2019s Roulette - earn valuable prizes in Treasure Troves The game works on various screen sizes and can speak English, Japanese, Spanish, French, Korean, Russian and German. No social network connection needed! Saving your gaming profile in the cloud allows you to keep the progress, even if you have changed your device. If you have several devices, each has its own profile. Jewellust was one of the first \"match 3\" puzzles for Android, it stayed in the Top 10 for a long time and gathered a lot of positive feedback from players. Its modern version - Jewellust Endless - is a totally redesigned and improved game with a lot of content and new missions coming soon! We've kept the spirit of the original \"Jewellust\" puzzle but also greatly enlarged the game world and added much more abilities: treasures, puzzler-levels and unique objects on the game field. A unique combination of features sets Jewellust Endless apart from other games in the genre of \"match 3\". The game will bring you a lot of fun and you\u2019ll definitely love it! Visit our site: http://smartpixgames.com/journey Any questions? Feel free to ask: http://smartpixgames.com/support_w",
+        "downloadUrl": "https://github.com/kitty93341-commits/Windows8Appx/releases/download/BigLoad/17631SmartpixGames.JewellustJourney_5.8.2.0_neutral__rrjwnaqaqmgwm.appx",
+        "iconUrl": "https://i.ibb.co/M5ZqWHp2/000c008eba66.jpg",
+        "featured": false,
+        "type": "",
+        "category": "Puzzle",
+        "screenshots": [
+            "https://store-images.s-microsoft.com/image/apps.42548.13510798887511161.79294083-8e35-480e-bf99-c2df7ba4c440.835e8482-18ff-45cb-874e-4887a25e5660",
+            "https://store-images.s-microsoft.com/image/apps.38694.13510798887511161.79294083-8e35-480e-bf99-c2df7ba4c440.a8feb7b0-6d62-4a6f-9c92-82fbabb0625f",
+            "https://store-images.s-microsoft.com/image/apps.59828.13510798887511161.79294083-8e35-480e-bf99-c2df7ba4c440.802bb8c3-b9a5-4e04-b9a5-d5fddd61668c",
+            "https://store-images.s-microsoft.com/image/apps.50192.13510798887511161.79294083-8e35-480e-bf99-c2df7ba4c440.5dcc8698-3552-4ab1-abcf-7e0861109546",
+            "https://store-images.s-microsoft.com/image/apps.3574.13510798887511161.79294083-8e35-480e-bf99-c2df7ba4c440.243c7b7d-4893-49de-b23f-c159b242f479",
+            "https://store-images.s-microsoft.com/image/apps.39353.13510798887511161.79294083-8e35-480e-bf99-c2df7ba4c440.3a9d88f7-3993-4fe7-a463-45cc561a4e2b"
+        ],
+        "accentColor": "#8b0000",
+        "wideLogoUrl": "https://i.ibb.co/5Xp86yry/699e9606e7a3.jpg",
+        "architecture": "Neutral",
+        "packageFamilyName": "17631SmartpixGames.JewellustJourney",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2017 Smartpix Games"
+    },
+    {
+        "id": "1378",
+        "name": "A Tarde FM",
+        "publisher": "Tetify",
+        "version": "1.0.0.0",
+        "description": "Quem Ouve Gosta, Em 103,9",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1792261849_916472d9_TetProjects.Radiofication.ATardeFMW8_b6kkk05ae6j0p.appx",
+        "iconUrl": "https://i.ibb.co/3yDZnMZn/205c76217de4.png",
+        "featured": false,
+        "type": "",
+        "category": "Music + Audio",
+        "screenshots": [
+            "https://i.ibb.co/rf776kXS/7b523d42eb1c.png"
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://i.ibb.co/cSJSY21k/99f6da07cde8.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "TetProjects.Radiofication.ATardeFMW8",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "https://tetify.dankassassin368.com/eula",
+        "privacyPolicy": "https://tetify.dankassassin368.com/privacypolicy.txt",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2026 Tetify"
+    },
+    {
+        "id": "1379",
+        "name": "Windows 8 Showcase (patched)",
+        "publisher": "Microsoft Demo",
+        "version": "1.1.0.55",
+        "description": "patched by x83owen!\r\nThis is the main kiosk app that showcase the possibilities for Design Agencies in Windows 8.",
+        "downloadUrl": "http://lumaprojects.dankassassin368.com/files/Windows%208%20Showcase%20(patched).appx",
+        "iconUrl": "https://lumaprojects.dankassassin368.com/files/win8showcase.png",
+        "featured": false,
+        "type": "",
+        "category": "Other",
+        "screenshots": [
+            "https://lumaprojects.dankassassin368.com/files/firstrun%20(win8showcase).png",
+            "https://lumaprojects.dankassassin368.com/files/afterclouddownload%20(win8showcase).png",
+            "https://lumaprojects.dankassassin368.com/files/aftervideoclick%20(proto)%20(win8showcase).png"
+        ],
+        "accentColor": "#ff8c00",
+        "wideLogoUrl": "https://lumaprojects.dankassassin368.com/files/win8showcasewide.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Microsoft.Demo.Microsoft.Kiosk.MainDemo_8wekyb3d8bbwe",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English"
+        ],
+        "copyright": ""
+    },
+    {
+        "id": "1380",
+        "name": "Cabo Branco FM",
+        "publisher": "Tetify",
+        "version": "1.0.0.0",
+        "description": "A trilha sonora da cidade",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1792262531_abc0b27d_TetProjects.Radiofication.CaboBrancoFMW8_b6kkk05ae6j0p.appx",
+        "iconUrl": "https://i.ibb.co/DPnMj1qc/6f60646c9960.png",
+        "featured": false,
+        "type": "",
+        "category": "Music + Audio",
+        "screenshots": [
+            "https://i.ibb.co/6JwszDFS/6d8a690e2833.png"
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://i.ibb.co/jZrCRdXh/5e1b133e6b82.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "TetProjects.Radiofication.CaboBrancoFMW8",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "https://tetify.dankassassin368.com/eula",
+        "privacyPolicy": "https://tetify.dankassassin368.com/privacypolicy.txt",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2026 Tetify"
+    },
+    {
+        "id": "1381",
+        "name": "Radio Rock On",
+        "publisher": "Tetify",
+        "version": "1.0.0.0",
+        "description": "40 years of rock music",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1792262899_a10ef8a3_TetProjects.Radiofication.RadioRockOnW8_b6kkk05ae6j0p.appx",
+        "iconUrl": "https://i.ibb.co/pBjR4zzm/03dd70d73faf.png",
+        "featured": false,
+        "type": "",
+        "category": "Music + Audio",
+        "screenshots": [
+            "https://i.ibb.co/pvb57zJf/fb2830b131fa.png"
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://i.ibb.co/3YMtWJF7/54afdcf12abf.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "TetProjects.Radiofication.RadioRockOnW8",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "https://tetify.dankassassin368.com/eula",
+        "privacyPolicy": "https://tetify.dankassassin368.com/privacypolicy.txt",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2026 Tetify"
+    },
+    {
+        "id": "1382",
+        "name": "Radio S",
+        "publisher": "Tetify",
+        "version": "1.0.0.0",
+        "description": "essa \u00e9 a radio s",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1792263490_0535b52d_TetProjects.Radiofication.RadioSW8_b6kkk05ae6j0p.appx",
+        "iconUrl": "https://i.ibb.co/0pPgZpZw/24acec74c7ea.png",
+        "featured": false,
+        "type": "",
+        "category": "Music + Audio",
+        "screenshots": [
+            "https://i.ibb.co/fGMRnv2V/6535c7cc033d.png"
+        ],
+        "accentColor": "#edece8",
+        "wideLogoUrl": "https://i.ibb.co/zhbdnQPT/713fe06964f5.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "TetProjects.Radiofication.RadioSW8",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "https://tetify.dankassassin368.com/eula",
+        "privacyPolicy": "https://tetify.dankassassin368.com/privacypolicy.txt",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2026 Tetify"
+    },
+    {
+        "id": "1383",
+        "name": "tilderadio",
+        "publisher": "Tetify",
+        "version": "1.0.0.0",
+        "description": "internet radio streamed by / for users of the tildeverse",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1792265075_4dc10d1b_TetProjects.Radiofication.tilderadioW8_b6kkk05ae6j0p.appx",
+        "iconUrl": "https://i.ibb.co/Qv1SXKdK/91f14e7a28ae.png",
+        "featured": false,
+        "type": "",
+        "category": "Music + Audio",
+        "screenshots": [
+            "https://i.ibb.co/QLGs4TY/54d5e11c948f.png"
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://i.ibb.co/jZjFB01H/1940453bfee8.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "TetProjects.Radiofication.tilderadioW8",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "https://tetify.dankassassin368.com/eula",
+        "privacyPolicy": "https://tetify.dankassassin368.com/privacypolicy.txt",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2026 Tetify"
+    },
+    {
+        "id": "1384",
+        "name": "Slap",
+        "publisher": "fourshells",
+        "version": "1.0.0.2",
+        "description": "It says \"do not click\". If you click it, a robot slaps you. Run this app and show it to a friend, they won't be able to resist!",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1792272304_9f62c8df_37452fourshells.Slap_1.0.0.2_x86__wkm7nr7wrwk56.appx",
+        "iconUrl": "https://i.ibb.co/XPLSPjc/78617c73a6c9.png",
+        "featured": false,
+        "type": "",
+        "category": "Other",
+        "screenshots": [
+            "https://i.ibb.co/hJL69Mnp/dd35fc157a86.png",
+            "https://i.ibb.co/2Y5FDfvy/4dcdae4ff328.jpg"
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://i.ibb.co/mVWn6v2X/4fec6ebdc4cf.png",
+        "architecture": "x86",
+        "packageFamilyName": "37452fourshells.Slap",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": ""
+    },
+    {
+        "id": "1385",
+        "name": "Tails Jump Carnival",
+        "publisher": "lmnz",
+        "version": "1.0.0.0",
+        "description": "It's Carnival Night Zone! Help guide Tails catch up to Sonic!",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1792272718_a951cacd_35642lmnz.TailsJumpCarnival_1.0.0.0_neutral__8nzgekrt06n36.appx",
+        "iconUrl": "https://i.ibb.co/2LG8RXN/dcb3ff3605c0.png",
+        "featured": false,
+        "type": "Game",
+        "category": "Family + Kids",
+        "screenshots": [
+            "https://store-images.s-microsoft.com/image/apps.10409.9007199266365813.813cce3f-75a1-4ee7-9ba0-bd0272b07aa6.df7012bb-5d20-4cc5-8543-1c1d88ba39a1",
+            "https://store-images.s-microsoft.com/image/apps.4141.9007199266365813.5858bc5b-f815-4d3f-80a0-3e2aba2a82fe.01a1b83c-f858-4df3-a2ff-6bf74fd5aefc",
+            "https://store-images.s-microsoft.com/image/apps.52944.9007199266365813.b2223a04-968b-4258-8c2a-03a7da713792.8e6c8101-2630-40da-99ca-4108800ac779"
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://i.ibb.co/zWdFjxWs/0ec300ba2725.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "35642lmnz.TailsJumpCarnival",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "2013 lmnz"
+    },
+    {
+        "id": "1386",
+        "name": "IE '2015",
+        "publisher": "IE '15",
+        "version": "12.5.1.4",
+        "description": "Internet Explorer",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1792367703_9cf5de80_ProjectAthens-12.5.appx",
+        "iconUrl": "https://i.ibb.co/gZWP4tNW/4a4e2153d2bd.png",
+        "featured": false,
+        "type": "",
+        "category": "Other",
+        "screenshots": [
+            "https://i.ibb.co/ycrZpQvP/e56f0b01b8d3.png"
+        ],
+        "accentColor": "#0078D7",
+        "wideLogoUrl": "https://i.ibb.co/wNmLv8F1/3b16b4602e5d.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Microsoft.ProjectAthens.12",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-GB",
+            "RU",
+            "ES"
+        ],
+        "copyright": ""
+    },
+    {
+        "id": "1387",
+        "name": "T-Notes",
+        "publisher": "TRC Software",
+        "version": "7.19.9600",
+        "description": "Meet T-Notes! One of the apps in the TRC-X suite of apps!\r\nMake simple notes, pin whats important, and even doodle some notes if you have a pen/stylus.\r\nYou can even sync notes across your Windows computer and Windows Phone with T-Cloud (temporarily unavailable)\r\n\r\nThe app is very customizable, with 10 different backgrounds and 2 animated background effects (rain and byte), you can make it look however you want!",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1792370975_be496d62_T-Notes_RT.Windows_7.19.9600.0_AnyCPU_Debug.appx",
+        "iconUrl": "https://i.ibb.co/mV9KCmMV/ab7dfd4eb98e.png",
+        "featured": false,
+        "type": "",
+        "category": "Utilities",
+        "screenshots": [
+            "https://i.ibb.co/B5sfLwsp/3c7cc25b2da5.png",
+            "https://i.ibb.co/9mc2cT6W/25342dc2915b.png",
+            "https://i.ibb.co/Dg73Jq8H/53b650de4f4c.png",
+            "https://i.ibb.co/c086BsG/74cade3aa79e.png",
+            "https://i.ibb.co/qMbLb4VP/2516d044dc77.png",
+            "https://i.ibb.co/MkvGnPDS/84da7d59347c.png"
+        ],
+        "accentColor": "#177AC8",
+        "wideLogoUrl": "https://i.ibb.co/ZRqGn6xM/11c0fc36308d.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "T-Notes_w7w8m3jwepv3y",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [],
+        "copyright": "2026 TRC Software"
+    },
+    {
+        "id": "1389",
+        "name": "Windows 8 store \uc571 \ub4f1\ub85d",
+        "publisher": "hsangyul",
+        "version": "1.0.0.4",
+        "description": "Windows 8 store \uc571 \ub4f1\ub85d\uc740 Windows 8 store\uc5d0 \uc571\uc744 \uc62c\ub9b4 \uc218 \uc788\ub3c4\ub85d \uac00\uc774\ub4dc \ud558\uace0 \uc788\ub294 \uac00\uc774\ub4dc\ubd81\uc785\ub2c8\ub2e4.",
+        "downloadUrl": "https://github.com/kitty93341-commits/Windows8Appx/raw/refs/heads/main/APPs/56358hsangyul.Windows8store_1.0.0.4_x86__7sgebq64hemkt.appx",
+        "iconUrl": "https://i.ibb.co/G4VQZdtJ/9da694288a40.png",
+        "featured": false,
+        "type": "",
+        "category": "Other",
+        "screenshots": [
+            "https://store-images.s-microsoft.com/image/apps.38004.9007199266370486.d004a446-11fb-411d-af2f-ffaaebbf001d.ce016f12-934e-473c-9523-09ba7864e70f",
+            "https://store-images.s-microsoft.com/image/apps.11374.9007199266370486.6720e1ae-5113-4f9d-9bd5-5ef1046169ca.47f66e5d-6a26-45c3-865a-592b89e88a56"
+        ],
+        "accentColor": "#ffffff",
+        "wideLogoUrl": "https://i.ibb.co/5htxr6Pk/93d74788c615.png",
+        "architecture": "x86",
+        "packageFamilyName": "56358hsangyul.Windows8store",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "KO-KR"
+        ],
+        "copyright": "2013 hsangyul"
+    },
+    {
+        "id": "1390",
+        "name": "RSSNews",
+        "publisher": "GitDanyaUser",
+        "version": "1.0.0.0",
+        "description": "A simple RSS feed reader",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1792605706_e9564e8e_RSSNews.appx",
+        "iconUrl": "https://i.ibb.co/qY4JpZc9/11c404daecd0.png",
+        "featured": false,
+        "type": "",
+        "category": "News + Weather",
+        "screenshots": [
+            "https://i.ibb.co/p9JZFqy/d57e43aad5c2.png"
+        ],
+        "accentColor": "#F26522",
+        "wideLogoUrl": "https://i.ibb.co/0VjqZ5Rk/82ed0b5d0b0b.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "RSSNews",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "en-US"
+        ],
+        "copyright": "\u00a9 2026 GitDanyaUser"
+    },
+    {
+        "id": "1391",
+        "name": "RSSNews",
+        "publisher": "GitDanyaUser",
+        "version": "1.0.0.0",
+        "description": "A simple RSS feed reader",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1792612889_f1f829b1_RSSNews.appx",
+        "iconUrl": "https://i.ibb.co/qY4JpZc9/11c404daecd0.png",
+        "featured": false,
+        "type": "",
+        "category": "News + Weather",
+        "screenshots": [
+            "https://i.ibb.co/p9JZFqy/d57e43aad5c2.png"
+        ],
+        "accentColor": "#F26522",
+        "wideLogoUrl": "https://i.ibb.co/0VjqZ5Rk/82ed0b5d0b0b.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "RSSNews_3cbs9e3qx8rbr",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "en-US"
+        ],
+        "copyright": "\u00a9 2026 GitDanyaUser"
+    },
+    {
+        "id": "1393",
+        "name": "YouTube Go",
+        "publisher": "AppLove",
+        "version": "1.0.3.0",
+        "description": "Get the unofficial YouTube Go app optimized specifically for low-performance Windows 8.1 devices. See what the world is watching -- from the hottest music videos to what\u2019s popular in gaming, fashion, beauty, news, learning and more. Subscribe to channels you love, create content of your own, share with friends, and watch on any Windows 8.1 device. (Recommended for Windows RT devices)",
+        "downloadUrl": "https://github.com/MadeByAppLove/Windows-8.1-Appx-Archive/releases/download/Windows8/YouTube_Go_1.0.3.0.appx",
+        "iconUrl": "https://i.ibb.co/5Wk76yhg/fce27e983c14.png",
+        "featured": false,
+        "type": "App",
+        "category": "Video + Entertainment",
+        "screenshots": [
+            "https://play-lh.googleusercontent.com/XHp3B3m9k1agnkvypfWIVS_BLmG5-XInqtIx1iagRN_G2i58W3uc1nhiTuKFngrDYv5BhOBFSUYljWkKlEL2Rp8=w1052-h592-rw",
+            "https://play-lh.googleusercontent.com/dwBUJFPj8Dw5oo-AFzADBWNgZm-tNiaViN63Egt59eCMDMSJKc0S3HgNjX3QcDpw_TUwsqwAs5LDgkOZLENxtQ=w1052-h592-rw",
+            "https://play-lh.googleusercontent.com/4xFPdeGc8SK-j3JpgClwGjZhGVpUw46clv3sUB_Nzwu3f-d87po-K1L6nh-RF5pY53QutuE0wik3OWLkFIbSSw=w1052-h592-rw",
+            "https://play-lh.googleusercontent.com/QuQ4v3lffK7n3CWRSYgkJfc9JmsB-D7vDbWtnQBueVYYFmSxMi11AV-rULxxuH710t30rlnjl6hy6U5uWYcy=w1052-h592-rw",
+            "https://play-lh.googleusercontent.com/tqDK7MVfHTVmVBPhL-0FmKpdidE4DF6GwYjBZljKD2JkOv7jImtVb29xAEzJO9bgxDsCJp3W5_2BwKcPLxL1=w1052-h592-rw",
+            "https://play-lh.googleusercontent.com/FmnhUF2gooDMWFXzw9dMQKbBJrhCVwfWltZWdIyah_b2MWWTFIsw8k9QbCi_Vqdo3NtYeN0E0uBXS9AknXwz6w=w1052-h592-rw"
+        ],
+        "accentColor": "#FFFFFF",
+        "wideLogoUrl": "https://i.ibb.co/chpMwsqv/d5698452be12.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "AppLove.YouTubeforWindowsRT",
+        "size": "209 KB",
+        "permissions": [],
+        "publishedDate": "2026-08-20",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "Google LLC"
+    },
+    {
+        "id": "1394",
+        "name": "MetroScreenshot",
+        "publisher": "AppLove",
+        "version": "1.1.0.0",
+        "description": "Easily capture screenshots of your favorite Metro apps, games, and the Start screen with MetroScreenshot!",
+        "downloadUrl": "https://github.com/MadeByAppLove/MetroScreenshot/releases/download/Release/MetroScreenshot_1.1.0.0.appx",
+        "iconUrl": "https://i.ibb.co/5xKmkMcv/b3adf2b4cc42.png",
+        "featured": false,
+        "type": "",
+        "category": "Utilities",
+        "screenshots": [
+            "https://private-user-images.githubusercontent.com/291809711/693910717-c46f0a6d-4c85-41cb-bbbe-faf433ccda13.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTM3MzQyNTYsIm5iZiI6MTc5MzczMzk1NiwicGF0aCI6Ii8yOTE4MDk3MTEvNjkzOTEwNzE3LWM0NmYwYTZkLTRjODUtNDFjYi1iYmJlLWZhZjQzM2NjZGExMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTAzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwM1QxOTI1NTZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yYmVlY2U5NmE3MGFiZDdiNDc3MjFhYjE0YjU3NjAyNjgxNDMyZTQ1MTA5ZTc4NGY2M2IyMGIzMTA5YjU1MjlhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.6H35c05nwNCIMCrp3tB2x-WMceISuJ8PI6UkjZ9pvKY",
+            "https://private-user-images.githubusercontent.com/291809711/693910376-96b53f51-fdcc-4815-a8eb-a1bdbf1bee16.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTM3MzQyNTYsIm5iZiI6MTc5MzczMzk1NiwicGF0aCI6Ii8yOTE4MDk3MTEvNjkzOTEwMzc2LTk2YjUzZjUxLWZkY2MtNDgxNS1hOGViLWExYmRiZjFiZWUxNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTAzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwM1QxOTI1NTZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02ZmQ4M2U4NWI0MTdhOTBlNjc4MTBlMmUwMDg3YTAwNWY4OWViNGU5ZTY1OWM2ZmQ5MjIyYjA0MTZmMGQ2ZDQwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.wYki3V8P4mscmotT03pFp_ZDjf3wR6PgFtM946EqW8A",
+            "https://private-user-images.githubusercontent.com/291809711/693910446-f43c1235-872e-421e-a39f-e7d4a065181b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTM3MzQyNTYsIm5iZiI6MTc5MzczMzk1NiwicGF0aCI6Ii8yOTE4MDk3MTEvNjkzOTEwNDQ2LWY0M2MxMjM1LTg3MmUtNDIxZS1hMzlmLWU3ZDRhMDY1MTgxYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTAzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwM1QxOTI1NTZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zYzE0ODRkMTg4ZTM4N2ZjNDdjMDk4MThkMjdhZThlYWZlNzI1MGEzMzQ0NThhMjk4ZTM1NDkzYmYyYjVjMjk0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.d2vWQSvlZZ0sRzpXWjCqyQbgULwOLFD4PktIZ0CVt4k",
+            "https://private-user-images.githubusercontent.com/291809711/693910472-f1902351-2ff8-4a5d-a850-b8be82ed323e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTM3MzQyNTYsIm5iZiI6MTc5MzczMzk1NiwicGF0aCI6Ii8yOTE4MDk3MTEvNjkzOTEwNDcyLWYxOTAyMzUxLTJmZjgtNGE1ZC1hODUwLWI4YmU4MmVkMzIzZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTAzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEwM1QxOTI1NTZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jZjAzMTcyZjJkMDkwZThjMTM1OTFjMGU3MTg2ODY0MDQ5MWFkNDZjZjcyMThlZmNjZmEwOWZiMjVmMGU1ZTQ3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.bqOVG8O0k3bzFBE_wvzkdFdO3ic7sgPX944tgFQ38wI"
+        ],
+        "accentColor": "#B41B43",
+        "wideLogoUrl": "https://i.ibb.co/nsmZVhMW/29b1758b805d.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "AppLove.MetroScreenshot",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "AppLove 2026"
+    },
+    {
+        "id": "1395",
+        "name": "Rowi",
+        "publisher": "Hidden Pineapple, LLC",
+        "version": "0.8.0.0",
+        "description": "Twitter app for Windows 8",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793734957_eddd409f_rowi.appxbundle",
+        "iconUrl": "https://i.ibb.co/Q79LjQqf/eb5ebd12be26.png",
+        "featured": false,
+        "type": "",
+        "category": "Social",
+        "screenshots": [
+            "https://i.ibb.co/PvfzymHq/8f2e1d2433c2.png",
+            "https://i.ibb.co/6RC53NH2/acda05f06751.png"
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://i.ibb.co/84S87Y2m/a084caa6699a.png",
+        "architecture": "x64",
+        "packageFamilyName": "HiddenPineappleLLC.Rowi",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "Hidden Pineapple, LLC 2026"
+    },
+    {
+        "id": "1396",
+        "name": "Asphalt 8: Airborne",
+        "publisher": "GAMELOFT  SA",
+        "version": "2.1.2.1",
+        "description": "THIS VERSION HAS BEEN PATCHED WITH FILES FROM RETRO ASPHALT\r\nThis game allows multiplayer play and is not subject to Xbox Live Family Settings. Microsoft shares User IDs and gamertags. LEAVE GRAVITY IN THE DUST The best arcade racing game series reaches a new turning point! Perform dynamic, high-speed aerial stunts in an intense driving experience powered by a brand-new physics engine! LUXURY DREAM CARS \u2022 More than 95 high-performance cars (80% NEW!) \u2022 Top licensed manufacturers and models like the Lamborghini Veneno, Bugatti Veyron, Ferrari FXX, Lamborghini Aventador and Pagani Zonda R \u2022 Newly recorded high-fidelity car motor sounds for realistic audio immersion GET AIRBORNE \u2022 Hit the ramps and take the race above \u2022 Perform barrel rolls and wild 360\u00ba jumps \u2022 Maneuver through the air, pulling stunts while racing NEW EXOTIC LOCATIONS \u2022 Race in 13 different settings like Venice, French Guiana, Iceland, the Nevada Desert, Dubai and other exciting locations! \u2022 All tracks available in original and mirror variations in Career mode \u2022 Discover plenty of hidden shortcuts NEW FEATURES FOR SPEED FREAKS \u2022 9 seasons & more than 300 events in Career mode \u2022 Stunning visuals thanks to next-gen shaders, real-time geometry reflection & other amazing effects for a new simulation of speed! \u2022 A detailed damage system like nothing you\u2019ve seen before \u2022 Check out the new Infected and Drift Gate game modes SIMULTANEOUS MULTIPLAYER & GHOST CHALLENGES \u2022 Simultaneous multiplayer action for up to 12 real opponents! \u2022 Dare friends to asynchronous races in your favorite cars \u2022 Compare scores on the new leaderboards with friends and drivers around the world \u2022 Share your racing achievements and prove that you\u2019re the ultimate speed machine MUSIC TO REV YOUR SOUL \u2022 A heart-thumping mix of amazing licensed music for your game \u2022 Featuring real tracks from Bloc Party, Mutemath & The Crystal Method! A game for fans of extreme arcade racing, with real dream cars and phenomenal graphics that will also please racing simulation enthusiasts. _____________________________________________ Visit our official site at http://www.gameloft.com Follow us on Twitter at http://glft.co/GameloftonTwitter or Like us on Facebook at http://facebook.com/Gameloft to get more info about all our upcoming titles. Check out our videos and game trailers on http://www.youtube.com/Gameloft Discover our blog at http://glft.co/Gameloft_Official_Blog for the inside scoop on everything Gameloft. _____________________________________________ This app allows you to purchase virtual items within the app and may contain third-party advertisements that may redirect you to a third-party site. Terms of use: http://www.gameloft.com/conditions/ If you install this game, you understand and agree that Microsoft may share your User ID and gamertag with the game publisher to enable game features. This game includes multiplayer features with online interactions that are not subject to Xbox Live Family Settings. These features may include the following interactions with other players online: \u2022 Send and receive game invites; \u2022 Play cooperatively or head-to-head; \u2022 Send and receive in-game text messages; \u2022 Communicate via in-game voice chat. Please see the publisher\u2019s site http://www.gameloft.com/privacy-notice/windows8/ for information on settings it may enable.",
+        "downloadUrl": "https://github.com/Bl4z3Real/dumpster/releases/download/IPTV/A8_2.1.2.1.Appx",
+        "iconUrl": "https://i.ibb.co/GQwP8xkH/84db314cf5aa.png",
+        "featured": false,
+        "type": "",
+        "category": "Racing + Flying",
+        "screenshots": [
+            "https://i.ibb.co/JWTWq45H/277fa69cd37b.jpg",
+            "https://i.ibb.co/Pz0xW9RM/cc197144c1b9.png",
+            "https://i.ibb.co/mVFP4BkX/0bf4386a98dc.png",
+            "https://i.ibb.co/Lhv2VYM4/376a1ff9f04b.png",
+            "https://i.ibb.co/sd58cVM7/47bc67290d51.png"
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://i.ibb.co/MyScBT1Z/0a2f76c1eca9.png",
+        "architecture": "x86",
+        "packageFamilyName": "GAMELOFTSA.Asphalt8Airborne",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "https://www.gameloft.com/en/eula",
+        "privacyPolicy": "https://www.gameloft.com/en/privacy-notice",
+        "supportedLanguages": [
+            "EN-US",
+            "AR-SA",
+            "DE-DE",
+            "ES-ES",
+            "FR-FR",
+            "ID-ID",
+            "IT-IT",
+            "JA-JP",
+            "KO-KR",
+            "PT-BR",
+            "RU-RU",
+            "TH-TH",
+            "TR-TR",
+            "ZH-CN",
+            "ZH-TW"
+        ],
+        "copyright": "\u00a9 2013 Gameloft. All cars and brands are properties of their respective owners."
+    },
+    {
+        "id": "1397",
+        "name": "Facebook",
+        "publisher": "Facebook, Inc.",
+        "version": "1.4.0.9",
+        "description": "(App doesnt work ^^)\r\n\r\nKeeping up with your friends is easier than ever\r\nwith the official Facebook app.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793737037_e7182f43_Facebook.appxbundle",
+        "iconUrl": "https://i.ibb.co/d4M3JJ3x/d5b24d3209bd.png",
+        "featured": false,
+        "type": "",
+        "category": "Social",
+        "screenshots": [
+            "https://raw.githubusercontent.com/msnsports-31000/metro-app-screenshots/refs/heads/main/facebook1.png",
+            "https://raw.githubusercontent.com/msnsports-31000/metro-app-screenshots/refs/heads/main/facebook2.png",
+            "https://raw.githubusercontent.com/msnsports-31000/metro-app-screenshots/refs/heads/main/facebook3.png",
+            "https://raw.githubusercontent.com/msnsports-31000/metro-app-screenshots/refs/heads/main/facebook4.png",
+            "https://raw.githubusercontent.com/msnsports-31000/metro-app-screenshots/refs/heads/main/facebook5.png"
+        ],
+        "accentColor": "#3B5998",
+        "wideLogoUrl": "https://i.ibb.co/hRLbyGty/34868d2e4ef2.png",
+        "architecture": "x86",
+        "packageFamilyName": "Facebook.Facebook",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": ""
+    },
+    {
+        "id": "1398",
+        "name": "UC Broswer HD",
+        "publisher": "\u5e7f\u5dde\u5e02\u52a8\u666f\u8ba1\u7b97\u673a\u79d1\u6280",
+        "version": "1.4.0.1",
+        "description": "UC Browser HD is a web browser developed by UCWeb Inc. for Windows 8 users to enjoy the ultimate web surfing experience in Modern UI. Speedy and stable browsing, a convenient Speed Dial, various search engines... \r\nThere are so many great features for you to discover.\r\nDownload UC Browser today and enjoy a faster, safer, and more private online experience.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793736934_767cb5d7_uc-browserhd.appxbundle",
+        "iconUrl": "https://i.ibb.co/zV5ZVQNm/5eafb9ac7f0e.png",
+        "featured": false,
+        "type": "",
+        "category": "Other",
+        "screenshots": [
+            "https://i.ibb.co/Y4pLD2n2/85d5ff9060be.png",
+            "https://i.ibb.co/0jC1tNBp/48a1f9b62dc5.png",
+            "https://i.ibb.co/XZT5cjHt/26fc5b1fdf99.png",
+            "https://i.ibb.co/KpT49NJQ/1e33c25fb506.png"
+        ],
+        "accentColor": "#1d61ae",
+        "wideLogoUrl": "https://i.ibb.co/CDWcGz0/de7f39f2f937.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "UCMobileLimited.UC",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN",
+            "ZH-CN"
+        ],
+        "copyright": ""
+    },
+    {
+        "id": "1399",
+        "name": "Reddit with Redditting",
+        "publisher": "SmeegBits",
+        "version": "4.2.0.0",
+        "description": "A full featured reddit client",
+        "downloadUrl": "https://dl.retiled.xyz/Apptravaganza!/Fixed%20Reddit%20Clients!%20(LOG%20IN%20FIRST%20TO%20HAVE%20EVERYTHING%20LOAD)/Redditting%20for%20Reddit%20(only%208.0)/26712SmeegBits.Redditting_4.2.0.0_neutral__kjm99v2ptjrqa.appx",
+        "iconUrl": "https://i.ibb.co/XZwCR19r/114c616b3471.png",
+        "featured": false,
+        "type": "",
+        "category": "Social",
+        "screenshots": [],
+        "accentColor": "#9494FF",
+        "wideLogoUrl": "https://i.ibb.co/XZwCR19r/114c616b3471.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "26712SmeegBits.Redditting",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": ""
+    },
+    {
+        "id": "1401",
+        "name": "InstaTV Pro",
+        "publisher": "KeYi Tech Inc.",
+        "version": "1.1.0.11",
+        "description": "Watch live HDTV on Windows 8.1 with HDHomeRun Plus.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793815112_1c963e5b_247A0886.InstaTVPro_1.1.0.11_neutral___3xakccsd97ax6.appxbundle",
+        "iconUrl": "https://i.ibb.co/CpqdHstY/c42310a64d47.png",
+        "featured": false,
+        "type": "",
+        "category": "Video + Entertainment",
+        "screenshots": [
+            "https://i.ibb.co/Xk3xg6Gw/39e1d0630f20.jpg",
+            "https://i.ibb.co/zTZQxDcY/391e9e145cd9.jpg",
+            "https://i.ibb.co/7tfb8Dds/04e7b2bb36fa.png",
+            "https://i.ibb.co/27dfts8L/a6597b2f33c9.png",
+            "https://i.ibb.co/d4RWcCXd/e98c246ebb1d.png",
+            "https://i.ibb.co/cc0dNCLd/86ea70c19083.jpg"
+        ],
+        "accentColor": "#303030",
+        "wideLogoUrl": "https://i.ibb.co/DPDZgY59/ac841cb9a74d.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "247A0886.InstaTVPro",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "http://instatv.org/privacy.html",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2014 KeYi Tech Inc."
+    },
+    {
+        "id": "1402",
+        "name": "TV Tweaker",
+        "publisher": "Brendan Grant",
+        "version": "1.1.12.0",
+        "description": "Did you know you can control some TV's without the remote? Many modern TVs and other home electronics devices expose services to the local network via UPnP (Universal Plug and Play) to allow for basic management of things such as brightness, contrast and volume. So long as your TV supports certain UPnP services and is on your home network, with this app... you can control these values from your phone! While useful for basic tweaking on your own set... it's also useful for having fun with friends. Why not excuse yourself to the bathroom for a moment and while gone, slowly lower the volume of the TV... or swing by that same friend's house and reduce the brightness of the TV? \"What the heck? Did I sit on the remote? Is my TV breaking down? What gives!?!?\" your friend will puzzle. Only to have things return to normal shortly afterwards. If you are quiet about what you've done, you can keep doing this for weeks or months! So as to help make things right, the option also exists to backup & and restore the settings, giving you the option to drive your friend mad... then return things to back to how you found them.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793815679_c60878cb_48861BrendanGrant.TVTweaker_1.1.12.0_neutral___9dz0c3wn4mg6e.appxbundle",
+        "iconUrl": "https://i.ibb.co/fYQPyHCy/9b8906106798.png",
+        "featured": false,
+        "type": "",
+        "category": "Utilities",
+        "screenshots": [
+            "https://i.ibb.co/m54B899j/56240bc14eb1.png",
+            "https://i.ibb.co/Rpc6wvsf/b33ef6070800.png"
+        ],
+        "accentColor": "#22700B",
+        "wideLogoUrl": "https://i.ibb.co/1tHgMthH/22d7282eea3b.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "48861BrendanGrant.TVTweaker",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US",
+            "EN"
+        ],
+        "copyright": "\u00a9 2014 Brendan Grant"
+    },
+    {
+        "id": "1403",
+        "name": "World'o'Clock",
+        "publisher": "Romain Ehret",
+        "version": "2.3.6.20",
+        "description": "With Worl'O'Clock, you put all your clocks in one place. You can very simply add a new clock of any place on Earth. And now you can pin the clocks on the Start Screen. Worl'O'Clock is totally free, without any advertising and doesn't collect any data for the greatest respect for your personal privacy.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793816085_1ccfa40c_54753RomainEhret.WorldoClock_2.3.6.20_neutral___tepjb7rqjh09c.appxbundle",
+        "iconUrl": "https://i.ibb.co/v6NkBVfN/8841a8facd46.png",
+        "featured": false,
+        "type": "",
+        "category": "Utilities",
+        "screenshots": [
+            "https://i.ibb.co/7xZ9DvbV/ddba40f3a735.png",
+            "https://i.ibb.co/fVr5bxFP/1eb563eeb88e.png",
+            "https://i.ibb.co/5xWKGR4B/d2bc0f802bb6.png",
+            "https://i.ibb.co/4nqrnsQ6/86f9aa71ac81.png",
+            "https://i.ibb.co/8gs07n2S/f735645f4dcb.jpg",
+            "https://i.ibb.co/r2Yq4Zyz/bd691a8b501d.png",
+            "https://i.ibb.co/spJfWQFV/e618311902ee.jpg"
+        ],
+        "accentColor": "#380DD3",
+        "wideLogoUrl": "https://i.ibb.co/bM5KgQ7w/36e3df9cba24.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "54753RomainEhret.WorldoClock",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "FR-FR",
+            "FR-LU",
+            "FR-CH",
+            "FR-CA",
+            "FR-BE",
+            "FR",
+            "EN",
+            "EN-US",
+            "en-us",
+            "en-in",
+            "en-gb",
+            "en-ca",
+            "en",
+            "fr-fr"
+        ],
+        "copyright": "\u00a9 2017 Romain Ehret"
+    },
+    {
+        "id": "1404",
+        "name": "Devi8t for DeviantART",
+        "publisher": "Geoffrey Morgan",
+        "version": "1.1.0.0",
+        "description": "Browse DeviantART the largest social network for artists! View thousands of works of art from hundreds of artists across a wide range of media. This is the first release with more features coming soon!",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793816964_b747f572_7754GeoffreyMorgan.Devi8tforDeviantART_1.1.0.0_neutral___mw2ka66s3aga0.appxbundle",
+        "iconUrl": "https://i.ibb.co/1gchSqS/e6c880dbde7d.png",
+        "featured": false,
+        "type": "",
+        "category": "Photo + Design",
+        "screenshots": [
+            "https://i.ibb.co/dNjTs86/162c25e99f5a.jpg",
+            "https://i.ibb.co/mVVdJRmZ/583d88e95662.jpg"
+        ],
+        "accentColor": "#586B5E",
+        "wideLogoUrl": "https://i.ibb.co/0phNLMQ0/df625f1d97e5.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "7754GeoffreyMorgan.Devi8tforDeviantART",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2014 Geoffrey Morgan"
+    },
+    {
+        "id": "1405",
+        "name": "Media Player",
+        "publisher": "Digital Cloud Technologies LLC",
+        "version": "1.1.1.291",
+        "description": "Media Player is the best app to enjoy your favorite media content! If you are a lover of music and video, you can be sure that Media Player is the right choice for you. With Media Player you definitely will get only positive emotions from watching and listening to any multimedia! You get a lot of useful and exciting features like playing media files in different formats; the super search for the music on SoundCloud and videos on YouTube; adding files found to playlists; creating and editing new playlists; hotkeys when watching videos; Last.fm; Off timer and much more! Media Player supports all standard Windows codecs. If that's not enough you can easily expand significantly the list of supported codecs by purchasing additional ones that you need. And that is not all! \u265b You can make Media Player functionality almost unlimited with in-App Purchase. We offer you such paid features as: equalizer, playing the content from DVD discs (But pay attention to limitations for playing license DVDs in Windows Store Apps. Due to these limitations it is possible that some discs will not play through the app.), the ability to play the most popular video formats which are not supported by Windows (FLV, MKV, VOB, QuickTime). Do not hesitate to get super features Media Player and immerse into the world of music and video!",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793822514_ef3becfb_9FD20106.MediaPlayerQueen_1.1.1.291_neutral___nwhm06f2kfry2.appxbundle",
+        "iconUrl": "https://i.ibb.co/DgMvV6Rd/080b7f7fd1c5.png",
+        "featured": false,
+        "type": "",
+        "category": "Video + Entertainment",
+        "screenshots": [
+            "https://i.ibb.co/tTbM2P7t/465e8d739d80.jpg",
+            "https://i.ibb.co/9HyhnNTJ/b2f2de2f9596.jpg",
+            "https://i.ibb.co/DDHmVWxM/aedab4d716f9.jpg",
+            "https://i.ibb.co/HpnGZ1hD/aeb1bb1d18dd.jpg",
+            "https://i.ibb.co/VcXbvFgQ/5343a624e6d8.jpg",
+            "https://i.ibb.co/zTWWcr6k/c57e1516ad43.jpg",
+            "https://i.ibb.co/GQ86p8LH/e2c11e1ebf33.jpg",
+            "https://i.ibb.co/67sy4wns/a11910925c2f.jpg",
+            "https://i.ibb.co/75Wd2Ks/7e693af6e64d.jpg"
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://i.ibb.co/qFnxnLpN/f3e10c588da3.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "9FD20106.MediaPlayerQueen",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "http://tidalmediainc.com/privacy-policy/",
+        "supportedLanguages": [
+            "EN-US",
+            "RU-RU",
+            "FR-FR",
+            "DE-DE",
+            "IT-IT",
+            "JA-JP",
+            "UK-UA",
+            "PT-PT",
+            "ES-ES",
+            "ZH-CN",
+            "KO-KR"
+        ],
+        "copyright": "\u00a9 2016 Digital Cloud Technologies LLC"
+    },
+    {
+        "id": "1406",
+        "name": "PDF +\u2063",
+        "publisher": "PDF +",
+        "version": "1.1.0.1",
+        "description": "PDF + allows you to quickly view Adobe PDF documents.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793837183_4b1da4d2_58753PDF.PDF_1.1.0.1_neutral__yfkbcsfvtyq22.appx",
+        "iconUrl": "https://i.ibb.co/hRrqVYBg/c1d383be8687.png",
+        "featured": false,
+        "type": "",
+        "category": "Other",
+        "screenshots": [
+            "https://i.ibb.co/20PTJm5s/97be09d18ab6.png",
+            "https://i.ibb.co/f7HBRFH/fb0b4525dd6f.jpg",
+            "https://i.ibb.co/WvdZJVp9/6c487637ae7c.jpg",
+            "https://i.ibb.co/B2ZrZX1R/521d2a2cf9a7.png",
+            "https://i.ibb.co/gLmBycyk/201aa9b1db06.png",
+            "https://i.ibb.co/G4Mv06cb/6c18672952f7.jpg",
+            "https://i.ibb.co/6phKmVx/aa1128ca0a00.jpg"
+        ],
+        "accentColor": "#CD269B",
+        "wideLogoUrl": "https://i.ibb.co/6JPqy15h/c472fd246f4c.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "58753PDF.PDF",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2017 PDF +"
+    },
+    {
+        "id": "1407",
+        "name": "Open 7-Zip 2.0",
+        "publisher": "Ostensive",
+        "version": "1.2.0.0",
+        "description": "View and create 7z, rar, zip archives.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793837583_f945fa63_9611Ostensive.Open7-Zip2.0_1.2.0.0_neutral__c8k7n6ghmkqh0.appx",
+        "iconUrl": "https://i.ibb.co/8gW4k0XD/caac33e50a2c.png",
+        "featured": false,
+        "type": "",
+        "category": "Utilities",
+        "screenshots": [
+            "https://i.ibb.co/KcMdjmsy/c2c0fa3de33d.jpg"
+        ],
+        "accentColor": "#808080",
+        "wideLogoUrl": "https://i.ibb.co/jZ8qqKSv/d84bd8cdeecb.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "9611Ostensive.Open7-Zip2.0",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2017 Ostensive"
+    },
+    {
+        "id": "1408",
+        "name": "Adobe Flash Player App Guide",
+        "publisher": "Black rock studioz",
+        "version": "1.0.1.0",
+        "description": "This app is an User Guide For Adobe Flash Player.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793838025_54a9478f_CN22336217-7D78-4F26-9CC3.AdobeFlashPlayerAppGuide_1.0.1.0_neutral__n27r1yem8s73m.appx",
+        "iconUrl": "https://i.ibb.co/GQrF0brw/494b28af6bdf.png",
+        "featured": false,
+        "type": "",
+        "category": "Books + Reference",
+        "screenshots": [
+            "https://i.ibb.co/tMrqWW6J/0880862620f3.jpg",
+            "https://i.ibb.co/p61Gd2vr/d567fb11cff2.jpg"
+        ],
+        "accentColor": "#000000",
+        "wideLogoUrl": "https://i.ibb.co/6J0qd0mP/5a93a98b1b10.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "CN22336217-7D78-4F26-9CC3.AdobeFlashPlayerAppGuide",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "https://appstudio.windows.com/home/appprivacyterms",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2017 Black rock studioz"
+    },
+    {
+        "id": "1409",
+        "name": "YouTube MP3 - Converter",
+        "publisher": "Clipconverter Video and Music Studio",
+        "version": "1.1.0.4",
+        "description": "YouTube MP3 is a free converter for Windows Phone and windows PC. UTube Mp3 Converter let you convert all videos from YouTube to MP3 audio format or MP4 Video. Application is very easy in use. Just type song name or artist, choose video you love, and then just download it for offline listening. Geners you will find: Alternative, Waptrick MP3, Blues, Christian, Gospel, Jazz, Latin, SoundCloud, Classical Comedy, Country/Folk, Dance/D.J., Electronica, Entertainment, Games, Hard Rock/Metal, Tubidy MP3, Hip Hop, Bollywood, Ares MP3, Children, Rock, Sound Effects, Pagalworld, Holiday, New Age, Downloadming, Pets & Animals, Pop, Rap, R&B/Soul, Reggae, TV & Movies Themes, SoundTracks, MP3XD If you want to have your favorite music inside your phone this app is for you. Get your favorite music easily by typing music name artist name or by classical, Jazz, Reggae, Hardcore, Pop etc. Features: - No ADS! - YouTube Converter - Download from many servers: SoundCloud, flvto, vidtomp3, video2mp3, \u044e\u0442\u0443\u0431, flvto, clipconverter, 2conv, savefrom, mp3xd, ytmp3, Offliberty, freemake, Skull MP3, \u3088\u3046\u3064\u3079, \u30c0\u30a6\u30f3\u30ed\u30fc\u30c9, \u30e6\u30fc\u30c1\u30e5\u30fc\u30d6, mp3 skull, dirpy - Millions of music tracks - One tap download - Free download - Best quality of downloaded music - YouTube MP3 Video Converter - Free MP3 Music Download - Downloading at the background (many files at the same time) - Convert any video to choosen format you want Hundreds of genres availability, like jazz rock pop rap funk ska blues minimal reggae and more! Download it Now. Keywords: KeepVid, SoundCloud, theyoump3, Vimeo, SnapTube, flvto, Tubemate HD, vidtomp3, Peggo, flv2mp3, Vidmate, video2mp3, \u044e\u0442\u0443\u0431, flvto, clipconverter, 2conv, savefrom, mp3xd, ytmp3, Offliberty, freemake, Skull MP3, force download, UTube, convert2mp3, Tubidy, Offliberty, Waptrick, \u064a\u0648\u062a\u064a\u0648\u0628, \u3088\u3046\u3064\u3079, \u30c0\u30a6\u30f3\u30ed\u30fc\u30c9, \u30e6\u30fc\u30c1\u30e5\u30fc\u30d6, dirpy, mp3skull",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793838539_143a097d_19273ClipconverterVideoan.YouTubeMP3_1.1.0.4_neutral___2xt80chqaxcke.appxbundle",
+        "iconUrl": "https://i.ibb.co/NdLpX6p1/feba8833bb63.png",
+        "featured": false,
+        "type": "",
+        "category": "Music + Audio",
+        "screenshots": [
+            "https://i.ibb.co/0yvgkwrm/b2769de6cd58.jpg",
+            "https://i.ibb.co/x8D8xS5z/6d3563531f97.jpg",
+            "https://i.ibb.co/7xQkv3Jh/ebeed80fc03d.jpg",
+            "https://i.ibb.co/gL27nv3G/be0bea4900f3.jpg"
+        ],
+        "accentColor": "#0d0d0d",
+        "wideLogoUrl": "https://i.ibb.co/2YypNCVn/df4d43da67f0.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "19273ClipconverterVideoan.YouTubeMP3",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2018 Clipconverter Video and Music Studio"
+    },
+    {
+        "id": "1410",
+        "name": "Barato Coletivo",
+        "publisher": "Convertte",
+        "version": "1.0.0.1",
+        "description": "Sempre as melhores ofertas da cidade para voc\u00ea. S\u00e3o diversas op\u00e7\u00f5es em Gastronomia, Hotelaria, Beleza, Entretenimento, Sa\u00fade e Servi\u00e7os. Ent\u00e3o, j\u00e1 conferiu as ofertas que est\u00e3o dispon\u00edveis em nosso aplicativo hoje? S\u00e3o diversas op\u00e7\u00f5es para voc\u00ea aproveitar o melhor da sua cidade.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793838860_efa103c7_Convertte.BaratoColetivo_1.0.0.1_neutral__vcjwezmt40gtg.appx",
+        "iconUrl": "https://i.ibb.co/DPXJ0Nk7/e90ab782918f.png",
+        "featured": false,
+        "type": "",
+        "category": "Shopping",
+        "screenshots": [
+            "https://i.ibb.co/d0m9VySh/4823c2a9bbad.png"
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://i.ibb.co/YByn1T20/4821cd89f15a.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Convertte.BaratoColetivo",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2017 Convertte"
+    },
+    {
+        "id": "1411",
+        "name": "Basic C++",
+        "publisher": "S. R. Koladiya",
+        "version": "1.1.0.7",
+        "description": "Now a days people want to learn without wasting so much time on books also it is difficult to carry a material to every place. This app will use to clear your basic fundamental for the C++ (OOP) Language. This app contains that what is the C++ and the features of the C++. By this you can easily clear your understanding about C++ (OOP) language.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793839146_90d2ceb9_60665S.R.Koladiya.BasicC_1.1.0.7_neutral___xs017q6zh78p2.appxbundle",
+        "iconUrl": "https://i.ibb.co/mrhRtmgw/a2361964acbb.png",
+        "featured": false,
+        "type": "",
+        "category": "Education",
+        "screenshots": [
+            "https://i.ibb.co/4RWvbsMn/86a9b647afbc.png",
+            "https://i.ibb.co/M0mfDkS/931b8a4022cc.jpg",
+            "https://i.ibb.co/3Y7tyncx/09fb06c5305a.jpg",
+            "https://i.ibb.co/nsgPgb5T/48869663ff2a.jpg"
+        ],
+        "accentColor": "#234311",
+        "wideLogoUrl": "https://i.ibb.co/pvFpH0z1/a3aa30290503.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "60665S.R.Koladiya.BasicC",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "\u00a9 2017 S. R. Koladiya"
+    },
+    {
+        "id": "1412",
+        "name": "Urbanias",
+        "publisher": "Urbanias",
+        "version": "1.0.0.49",
+        "description": "Quer ajudar a melhorar a cidade mas n\u00e3o sabe como? O aplicativo do Urbanias \u00e9 a ferramenta mais pr\u00e1tica e eficiente para isso. Fotografe problemas urbanos que o incomodam na cidade, como buracos ou excesso de lixo, classifique o problema e descreva detalhes para facilitar sua resolu\u00e7\u00e3o. Com estes simples passos sua demanda ser\u00e1 encaminhada aos \u00f3rg\u00e3os p\u00fablicos respons\u00e1veis e acompanhada pela equipe do Urbanias at\u00e9 que haja uma resposta com a solu\u00e7\u00e3o para o problema. Al\u00e9m disso, voc\u00ea pode fazer check-ins de lugares interessantes para compartilhar com seus amigos.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1793839724_f5a1e067_50080Urbanias.Urbanias_1.0.0.49_neutral__yxb4akvynpdvg.appx",
+        "iconUrl": "https://i.ibb.co/Qx93MpP/40d0ed5cfc04.png",
+        "featured": false,
+        "type": "",
+        "category": "Social",
+        "screenshots": [
+            "https://i.ibb.co/qMwC9qnQ/2b5d9ed32a53.jpg",
+            "https://i.ibb.co/7xBnMTqV/7de44add0cc9.jpg",
+            "https://i.ibb.co/wq8c63b/17ccc51a940c.jpg",
+            "https://i.ibb.co/gMWBbmVk/d102a4cf7ffc.jpg",
+            "https://i.ibb.co/Z6c9LW9n/e3045fe6ef58.jpg"
+        ],
+        "accentColor": "#5aace4",
+        "wideLogoUrl": "https://i.ibb.co/Kchcdbtj/937326565e30.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "50080Urbanias.Urbanias",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "PT-BR"
+        ],
+        "copyright": "\u00a9 2013 Urbanias"
+    },
+    {
+        "id": "1413",
+        "name": "Tesco Potraviny online",
+        "publisher": "Tesco Stores \u010cR a.s.",
+        "version": "2015.513.938.4533",
+        "description": "\u201cTesco Potraviny online\u201d gives you the unique opportunity to make your shopping from your windows device! Buy anywhere! Forget about queues, Tesco deliver it to your door! Simple select the products from our wide range, put them in your card, choose a delivery time and you are ready to go. - You can add individual items to your favorites. - Browse the products on sales. - Organize products in shopping list depending on how often you buy them. Stay tuned for more exiting features coming soon. Tesco delivery is only available in certain locations. Please check whether your area is available by using this link: http://www.itesco.cz/grocery-postcode-checker.html New locations will be added gradually. Thank you for your support and understanding, Your Tesco Team",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1794085841_0b22f842_tesco-potraviny-online.appxbundle",
+        "iconUrl": "https://i.ibb.co/Nnbkjwps/c15d8ea26a40.png",
+        "featured": false,
+        "type": "App",
+        "category": "Other",
+        "screenshots": [
+            "https://store-images.s-microsoft.com/image/apps.43028.9007199266338528.cf9a7d4e-8096-4238-b694-161a8c01fa54.64463a7f-10fc-4193-ae70-0c3b4babd84c",
+            "https://store-images.s-microsoft.com/image/apps.2366.9007199266338528.350e99a6-c404-4645-9371-cc14e46e53fd.f0ce4ee3-6405-4569-b72f-52ef9fb182fe",
+            "https://store-images.s-microsoft.com/image/apps.30332.9007199266338528.bc2be3d1-814a-479d-aaac-c5dd0a2402f7.7ecb8206-b29d-47d6-802b-f6e9abbd9059",
+            "https://store-images.s-microsoft.com/image/apps.12259.9007199266338528.63fe1d82-78b9-4b89-8545-bd72f09c01aa.334c7be0-1627-43e5-af6a-339f5f5e1c6c",
+            "https://store-images.s-microsoft.com/image/apps.47769.9007199266338528.b746586d-1a8f-488c-863e-55e4367a4c43.3042852e-b23b-4fec-a28d-31470bdd9e7a",
+            "https://store-images.s-microsoft.com/image/apps.64336.9007199266338528.ef822f23-1596-4238-a25f-09d530e77ca0.f4bac0e9-b29c-4e58-8791-80682e40ef67",
+            "https://store-images.s-microsoft.com/image/apps.12900.9007199266338528.dcb3a91c-9a87-40a4-ad72-eb118c8e1202.5a5e0797-14ff-4bf8-a7e8-6ca0e25b5798",
+            "https://store-images.s-microsoft.com/image/apps.47505.9007199266338528.14952cf2-8871-4da6-a66c-90c2c8c0f583.76852b3d-f2c4-4b70-ae3c-5cad5d12b334",
+            "https://store-images.s-microsoft.com/image/apps.41898.9007199266338528.701ac65d-42ab-4e27-b5bc-498771c1bda2.036ebdce-96e5-4c66-990c-e6508b7829b2"
+        ],
+        "accentColor": "#00539F",
+        "wideLogoUrl": "https://i.ibb.co/rKxRCPWg/df2f26b99ae2.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "4D3040FD.TescoPotravinyonline",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "http://www2.itesco.cz/grocery-privacy-policy.html?rel=help",
+        "privacyPolicy": "http://www2.itesco.cz/grocery-privacy-policy.html?rel=help",
+        "supportedLanguages": [
+            "en",
+            "cs-cz",
+            "pl-pl",
+            "sk-sk"
+        ],
+        "copyright": "Copyright \u00a9 2014, Tesco Stores \u010cR a.s."
+    },
+    {
+        "id": "1414",
+        "name": "DanywkaGames Hub",
+        "publisher": "DanywkaGames",
+        "version": "1.0.0.0",
+        "description": "Exclusive for Windows 8.1 Official game hub by DanywkaGames! Here you can check out all games from DanywkaGames and learn MORE about them!",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1794081477_4aa30457_DanywkaGames_Hub_1.0.0.0_AnyCPU.appx",
+        "iconUrl": "https://i.ibb.co/mV0gs6HS/ce4505aa0bf6.png",
+        "featured": false,
+        "type": "",
+        "category": "Books + Reference",
+        "screenshots": [
+            "https://i.ibb.co/hx8wDnHD/04fa7ce5bbbb.png"
+        ],
+        "accentColor": "#2a574b",
+        "wideLogoUrl": "https://i.ibb.co/ymFMNsRG/ea64fed402ed.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "761f2dc8-feb6-46fd-97bd-5bbe32b9b5e5",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "https://danywka.github.io/Catch-The-Coins-Privacy-Policy/",
+        "supportedLanguages": [],
+        "copyright": "Copyright 2026 DanywkaGames"
+    },
+    {
+        "id": "1415",
+        "name": "Asphalt 7: Heat",
+        "publisher": "GAMELOFT SA",
+        "version": "1.0.2.2",
+        "description": "(FULL VERSION)\r\nThis game allows multiplayer play and is not subject to Xbox LIVE parental settings. Microsoft shares User IDs and gamertags.\r\n\r\nHit the speed of heat in the newest, fastest, most visually stunning edition of the famed Asphalt series.\r\n\r\nA FIRST-CLASS LINEUP\r\nDrive 60 different cars from the world\u2019s most prestigious manufacturers, like Ferrari, Lamborghini and Aston Martin, including the legendary DeLorean.\r\n\r\nRACE ACROSS THE GLOBE\r\nGear up to race on 15 tracks set in real cities around the world, including brand new tracks in Hawaii, Paris, London, Miami and Rio.\r\n\r\nCHALLENGE THE WORLD\r\nThe completely revamped multiplayer lets you take on up to 5 of your friends locally or online. Keep track of who\u2019s the best with the new Asphalt Tracker that lets you compare stats, show off achievements and challenge rivals. You can also find new online opponents with the matchmaking system. Practice hard, because there are special events that will pit you against the best in the world!\r\n\r\nYOUR WAY OR THE HIGHWAY\r\nPlay however you please with 6 different game modes packed with 15 leagues and 150 different races.\r\n\r\nCUTTING EDGE GRAPHICS\r\nEvery car and track is more beautiful than ever thanks to graphics that push the limits of your device.\r\n\r\nA RECORD OF SUCCESS\r\nAcclaimed by both media and players, the Asphalt franchise has already attracted several million players worldwide... Come and join the ride!\r\n\r\n----\r\n\r\nVisit our official site at http://www.gameloft.com\r\nFollow us on Twitter at http://glft.co/GameloftonTwitter or like us on Facebook at http://facebook.com/Gameloft to get more info about all our upcoming titles.\r\nCheck out our videos and game trailers on http://www.youtube.com/Gameloft\r\nDiscover our blog at http://glft.co/Gameloft_Official_Blog for the inside scoop on everything Gameloft.\r\n\r\nIf you install this game, you understand and agree that Microsoft may share your User ID and gamertag with the game publisher to enable game features. This game includes multiplayer features with online interactions that are not subject to Xbox LIVE parental settings. These features may include the following interactions with other players online:\r\n\r\n\u2022 Send and receive game invites;\r\n\u2022 Play cooperatively or head-to-head;\r\n\u2022 Send and receive in-game text messages;\r\n\u2022 Communicate via in-game voice chat.\r\n\r\nPlease see the publisher\u2019s site http://www.gameloft.com/privacy-notice/windows/ for information on settings it may enable.\r\n\r\n__________\r\n\r\nThis app allows you to purchase virtual items within the app and may contain third-party advertisements that may redirect you to a third-party site.\r\n\r\nTerms of use: http://www.gameloft.com/conditions/",
+        "downloadUrl": "https://github.com/ElGamerLeonardoYT/Win8.xMetroApps/releases/download/A7/GAMELOFTSA.Asphalt7Heat_1.0.2.2_x64__0pp20fcewvvtj.appx",
+        "iconUrl": "https://i.ibb.co/Wvb0kNgg/07b192879cd3.png",
+        "featured": false,
+        "type": "",
+        "category": "Racing + Flying",
+        "screenshots": [
+            "https://i.ibb.co/M5BWT9sT/9134dff1eefa.jpg",
+            "https://i.ibb.co/kZM3XSP/b5dbb7d7e3da.jpg",
+            "https://i.ibb.co/JwWkdMqN/66099ee07b98.jpg",
+            "https://i.ibb.co/PsK5W2YX/21518a6b732d.jpg",
+            "https://i.ibb.co/WNNjyCsP/7deeed86aa1b.jpg"
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://i.ibb.co/mVT38N8N/ffd3973fb1bf.png",
+        "architecture": "x64",
+        "packageFamilyName": "GAMELOFTSA.Asphalt7Heat_0pp20fcewvvtj",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "http://www.gameloft.com/privacy-notice/windows8/",
+        "privacyPolicy": "http://www.gameloft.com/privacy-notice/windows8/",
+        "supportedLanguages": [
+            "EN-US",
+            "DE",
+            "ES",
+            "FR",
+            "IT",
+            "JA",
+            "KO",
+            "PT",
+            "RU",
+            "ZH-HANS"
+        ],
+        "copyright": "\u00a9 2012 Gameloft. All Rights Reserved. All cars featured in the Asphalt 7 mobile game are trademarks and/or copyrighted materials of their respective owners."
+    },
+    {
+        "id": "1416",
+        "name": "Cookie Clicker",
+        "publisher": "Aerobit",
+        "version": "0.1.2.5.1",
+        "description": "This is a unofficial port of the 2013 Cookie Clicker Classic. Cookie Clicker is a simple game where you click a giant cookie to bake more cookies and you can unlock thing in this game the game that can help you make more cookies. This game does not support snap resizing so it's highly recommended to play in full screen. For anyone who wants to play the original web version, go to https://orteil.dashnet.org/experiments/cookie/ to play the original one.\r\n\r\n\r\nThis game also works offline so it's not webview based and it should work on the Surface RT.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1794002905_8be91781_Cookie_Clicker_0.1.2.5_AnyCPU_Debug.appx",
+        "iconUrl": "https://i.ibb.co/nqTmWN1M/ff85f6cb562e.png",
+        "featured": false,
+        "type": "",
+        "category": "Simulation",
+        "screenshots": [
+            "https://i.ibb.co/tPQ4vc0q/cbda631c1cbf.png"
+        ],
+        "accentColor": "#885335",
+        "wideLogoUrl": "https://i.ibb.co/rRxwzq74/ba4d93d1eef4.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "CookieClicker.app",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "copyright": "Aerobit 2026"
+    },
+    {
+        "id": "1417",
+        "name": "Moje mal\u00e9 Tesco (CZ)",
+        "publisher": "Tesco Global \u00c1ruh\u00e1zak Zrt.",
+        "version": "2019.417.1542.0",
+        "description": "Od t\u00e9to chv\u00edle m\u016f\u017eete ve h\u0159e sb\u00edrat Clubcard body!\\r\\n\\r\\nAplikace Moje mal\u00e9 Tesco ti nab\u00edz\u00ed jedine\u010dnou mo\u017enost m\u00edt cel\u00fd hypermarket v kapse. Vytvo\u0159 si a roz\u0161i\u0159uj svoji prodejnu, obchoduj s p\u0159\u00e1teli a postav se tv\u00e1\u0159\u00ed v tv\u00e1\u0159 ka\u017edodenn\u00edm v\u00fdzv\u00e1m.\\r\\n\\r\\nTesco Eva t\u011b provede sv\u011btem Tesca a uk\u00e1\u017ee ti, jak spr\u00e1vn\u011b \u0159\u00eddit obchod. Postav si svoje Tesco, objedn\u00e1vej zbo\u017e\u00ed, ulo\u017e ho do reg\u00e1l\u016f a vyzdob si obchod.\\r\\n\\r\\nFunkce multiplayer ti umo\u017en\u00ed obchodovat s ostatn\u00edmi hr\u00e1\u010di a sout\u011b\u017eit s kamar\u00e1dy i rodinou o nej\u00fasp\u011b\u0161n\u011bj\u0161\u00ed obchod.\\r\\n\\r\\nHru Moje mal\u00e9 Tesco m\u016f\u017ee\u0161 hr\u00e1t kdykoli na mobilu nebo tabletu a zaru\u010den\u011b si s n\u00ed u\u017eije\u0161 hodn\u011b z\u00e1bavy.\\r\\n\\r\\nUdr\u017euj krok se skute\u010dn\u00fdm Tescem. Pod\u00edvej se na na\u0161e limitovan\u00e9 nab\u00eddky, kter\u00e9 najde\u0161 i ve sv\u00e9m virtu\u00e1ln\u00edm obchod\u011b. Do reg\u00e1l\u016f si m\u016f\u017ee\u0161 p\u0159idat i sez\u00f3nn\u00ed produkty.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1794085409_3402c052_moje-mal-tesco-cz.appxbundle",
+        "iconUrl": "https://i.ibb.co/QvcPv1ZY/96b7678e152c.jpg",
+        "featured": false,
+        "type": "",
+        "category": "Strategy",
+        "screenshots": [
+            "https://store-images.s-microsoft.com/image/apps.24922.13510798887029142.36a30f1f-d218-43a3-b012-67cb02463248.20cbc235-a65c-4f23-9f23-e5dcfdc34bc0",
+            "https://store-images.s-microsoft.com/image/apps.58426.13510798887029142.59d57b3a-34da-4c54-b83e-0dbbd01a5ab6.60a2063d-5464-47df-aedd-06ead283ffce",
+            "https://store-images.s-microsoft.com/image/apps.2156.13510798887029142.504f20c0-8098-4893-8f70-287a61aa9f18.02bbe2d3-f30a-47d4-a287-c67630f51a44",
+            "https://store-images.s-microsoft.com/image/apps.59711.13510798887029142.a3577034-24ef-4f55-be24-a05f48fb149a.d9fa9cb2-f411-435f-9ccf-b0a07819cbbd",
+            "https://store-images.s-microsoft.com/image/apps.21464.13510798887029142.410135b2-55cc-43d8-a998-8979bc55ab76.da5102e3-270a-40b0-9a42-b7dd8281a305",
+            "https://store-images.s-microsoft.com/image/apps.8548.13510798887029142.9ea07dae-42f0-4c11-8676-4054b47c508e.f6461f8c-de29-4648-9c58-16bdcfb29be6"
+        ],
+        "accentColor": "#ffffff",
+        "wideLogoUrl": "https://i.ibb.co/9HmXr2K0/b090b4e5a904.jpg",
+        "architecture": "x86",
+        "packageFamilyName": "F0DA05CE.MojemalTescoCZ",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "https://itesco.cz/ochrana-osobnich-udaju/",
+        "privacyPolicy": "https://itesco.cz/ochrana-osobnich-udaju/",
+        "supportedLanguages": [
+            "CS-CZ"
+        ],
+        "copyright": "2014-2016 TESCO-GLOBAL Aruhazak  \u00a9 2014-2016 POSSIBLEGAMES"
+    },
+    {
+        "id": "1418",
+        "name": "Guillermo Taylor Blog",
+        "publisher": "Nerio Indriago",
+        "version": "1.0.0.3",
+        "description": "Este es un Blog destinado a comunicar aspectos de tecnolog\u00eda Microsoft para la regi\u00f3n Andina, en general.  Usualmente compartir\u00e9 con ustedes temas relacionados con tecnolog\u00eda, algunos temas de car\u00e1cter humor\u00edstico y noticias relacionadas con comunidades de IT Pros en nuestra regi\u00f3n.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1794089586_40664f51_guillermo-taylor-blog.appx",
+        "iconUrl": "https://i.ibb.co/dRWCb0H/271e3a904ae1.png",
+        "featured": false,
+        "type": "",
+        "category": "Other",
+        "screenshots": [
+            "https://store-images.s-microsoft.com/image/apps.48674.9007199266683040.74c84e26-8b2d-4e6d-9296-7736fb4b519f.5c6e01be-190c-41f9-b25c-b59f63a55f2f",
+            "https://store-images.s-microsoft.com/image/apps.46583.9007199266683040.26d9dee4-0294-4842-852f-79062fb9a190.fa503a13-3855-48d4-a90a-c9a6b408deaa",
+            "https://store-images.s-microsoft.com/image/apps.18421.9007199266683040.c74b10b2-e62d-4745-b28c-16cc0f64c947.a382d6fd-c6ac-4a26-b3ca-07b8bf8dca52",
+            "https://store-images.s-microsoft.com/image/apps.52743.9007199266683040.e93fd1f3-71eb-4fbd-a38f-fb9976fd3b6e.26dbb58e-f184-43df-8888-a263e275c64a"
+        ],
+        "accentColor": "#464646",
+        "wideLogoUrl": "https://i.ibb.co/1Jrgmdrq/61b8fe2983bc.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "19702NerioIndriago.GuillermoTaylorBlog",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "http://sdrv.ms/1agah1E",
+        "privacyPolicy": "http://sdrv.ms/1agah1E",
+        "supportedLanguages": [
+            "ES-VE"
+        ],
+        "copyright": "Todos los Derechos Reservados 2.013"
+    },
+    {
+        "id": "1419",
+        "name": "Ambient Weather (Open-Meteo)",
+        "publisher": "Kurt Dowswell",
+        "version": "2015.628.2157.3449",
+        "description": "Patched to Open-Meteo by @chrisrlillo on Discord\r\nBeautiful and customizable weather app.",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1794571211_b8d9036c_ambientweather_openmeteo..appx",
+        "iconUrl": "https://i.ibb.co/LXTF0tZY/Logo310-Box-fw-scale-100.png",
+        "featured": true,
+        "type": "App",
+        "category": "News + Weather",
+        "screenshots": [
+            "https://placeholder.png"
+        ],
+        "accentColor": "#025CB4",
+        "wideLogoUrl": "https://i.ibb.co/8DW0KFzn/Logo310-fw-scale-100.png",
+        "architecture": "Neutral",
+        "packageFamilyName": "Publisher.AmbientWeather_8wekyb3d8bbwe",
+        "size": "",
+        "permissions": [],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
+    },
+    {
+        "name": "Chromium Embedded Framework",
+        "publisher": "HienoB",
+        "version": "109.1.18.0",
+        "architecture": "x86",
+        "packageFamilyName": "Chromium.Embedded.Framework",
+        "accentColor": "#ffffff",
+        "privacyPolicy": "",
+        "copyright": "No Copyright",
+        "eula": "",
+        "description": "Chromium Embedded Framework 109 for WIndows 8.1, can be used to develop webmetro apps",
+        "supportedLanguages": [
+            "en-US"
+        ],
+        "category": "Dependency",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1794851220_f3ba32ce_Chromium.Embedded.Framework_109.1.18.0_x86.appx",
+        "iconUrl": "https://i.ibb.co/KzyRz20H/f380d9e57daa.png",
+        "wideLogoUrl": "https://i.ibb.co/39gt24MS/da0ff99aa16c.png",
+        "screenshots": [
+            "https://i.ibb.co/39gt24MS/da0ff99aa16c.png"
+        ],
+        "id": "1420",
+        "submissionId": "pending_1794851615_1e5469",
+        "featured": false,
+        "type": "App",
+        "size": "102mb",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-12-07"
+    },
+    {
+        "name": "BFDIA 5b",
+        "publisher": "Aerobit",
+        "version": "1.0.0.0",
+        "architecture": "Neutral",
+        "packageFamilyName": "BFDIA5b.app",
+        "accentColor": "#c92b20",
+        "privacyPolicy": "",
+        "copyright": "Aerobit 2026",
+        "eula": "",
+        "description": "A unofficial Windows 8.1 port of the puzzle platformer game BFDIA 5b. Login does not work! If you click the Login button in Explore page, it will redirect you to a page saying account creation is not supported in this port. This ported version is still in beta! Expect bugs & glitches in the game. The game is supported on the Surface RT but you might have to use low quality which can be changed in New Game or Continue Game. You can play this game offline so no worries about requiring a internet connection.\r\n\r\nHuge credits to Cary Huang for creating the original game, huge thanks to coppersalts for porting the game from Flash to HTML5 which the HTML5 version was used to port the game to Windows 8.1.\r\n\r\nOriginal Flash version: https://bfdi.tv/5b/\r\nHTML5 version: https://coppersalts.github.io/HTML5b/\r\nBFDIA 5b Remastered trailer: https://www.youtube.com/watch?v=imLCInVZym0\r\n\r\nFeatures\r\n- Touch Support\r\n- Live Tiles Support",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "category": "Puzzle",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1794346974_229acfa2_BFDI_5b_1.0.0.0_AnyCPU_Debug.appx",
+        "iconUrl": "https://i.ibb.co/7tGkQ11h/5ca9e4a34f88.png",
+        "wideLogoUrl": "https://i.ibb.co/jvVbJH90/2edc94730eef.png",
+        "screenshots": [
+            "https://8store.nekoweb.org/BFDIA%205b/Capture.PNG",
+            "https://8store.nekoweb.org/BFDIA%205b/Capture1.PNG",
+            "https://8store.nekoweb.org/BFDIA%205b/Capture2.PNG",
+            "https://8store.nekoweb.org/BFDIA%205b/Capture3.PNG",
+            "https://8store.nekoweb.org/BFDIA%205b/Capture4.PNG"
+        ],
+        "id": "1421",
+        "submissionId": "pending_1794347150_d7ce3b",
+        "featured": false,
+        "type": "Game",
+        "size": "38.6 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-12-08"
+    },
+    {
+        "name": "Vocaloid Radio",
+        "publisher": "Deovandski",
+        "version": "4.2.1.9",
+        "architecture": "Neutral",
+        "packageFamilyName": "31332Deovandski.VocaloidRadio",
+        "accentColor": "#464646",
+        "privacyPolicy": "",
+        "copyright": "",
+        "eula": "",
+        "description": "With this free App you will enjoy Vocaloid music* for 24/7 anywhere, anytime! Radio Stream is provided by VocaloidRadio.com. Please uninstall any older versions of this App before updating. *Internet Required **This App will be update once in a while in order to keep up with the Stream provided by Vocaloid Radio For more information concerning the App including Legal Information, Privacy URL, Technical Information and Network Information please refer the to the links provided",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "category": "Music + Audio",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1794623325_cac9d3c1_31332Deovandski.VocaloidRadio_4.2.1.9_neutral__js1fv0bmvm0nt.appx",
+        "iconUrl": "https://i.ibb.co/V0hC8281/f78c47958a9c.png",
+        "wideLogoUrl": "https://i.ibb.co/21GmRLGz/39a1b97fa105.jpg",
+        "screenshots": [
+            "https://i.ibb.co/7Nj9m4Ys/9ef553211487.jpg",
+            "https://i.ibb.co/p6z58ks3/8d027dce286b.jpg",
+            "https://i.ibb.co/bMs6Kbvb/fdf3b1aa1b22.jpg"
+        ],
+        "id": "1422",
+        "submissionId": "pending_1794623520_9a15d3",
+        "featured": false,
+        "type": "App",
+        "size": "10.6 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-12-08"
+    },
+    {
+        "name": "LiveDrop",
+        "publisher": "retiredlake",
+        "version": "0.1.1.1",
+        "architecture": "x86",
+        "packageFamilyName": "7f0604a7-2b78-4161-9222-86cfa3290ae1",
+        "accentColor": "#000000",
+        "privacyPolicy": "https://retiredlake.com/privacy.html",
+        "copyright": "\u00a9 RetiredLake 2026",
+        "eula": "",
+        "description": "LiveDrop is a Windows 8.1 Google Quick Share client. It runs on Windows 8.1+\r\n\r\nSend and receive any file to and from other LiveDrop clients, Android Phones, Chromebooks, and Windows PCs running the official Quick Share app.\r\n\r\nGoogle Quick Share and Microsoft Nearby Sharing are names belonging to their respective owners. This project is unofficial and is not affiliated with Apple, Google, or Microsoft",
+        "supportedLanguages": [
+            "EN-US",
+            "AR",
+            "CS-CZ",
+            "DE-DE",
+            "ES",
+            "FR-FR",
+            "HI-IN",
+            "HU-HU",
+            "ID-ID",
+            "IT-IT",
+            "JA-JP",
+            "PL-PL",
+            "PT-BR",
+            "RU-RU",
+            "UK-UA",
+            "UR-PK",
+            "VI-VN",
+            "ZH-HANS"
+        ],
+        "category": "Utilities",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1794893188_7e3d9417_LiveDrop8.Windows_0.1.1.1_x86.appx",
+        "iconUrl": "https://icons.iconarchive.com/icons/dakirby309/windows-8-metro/256/Folders-OS-Windows-8-Metro-icon.png",
+        "wideLogoUrl": "",
+        "screenshots": [],
+        "id": "1423",
+        "submissionId": "pending_1794893289_c8a190",
+        "featured": false,
+        "type": "App",
+        "size": "200KB",
+        "permissions": [
+            "Internet (Client & Server)",
+            "Private Networks (Client & Server)",
+            "Pictures Library"
+        ],
+        "publishedDate": "2026-12-08"
+    },
+    {
+        "name": "iTunes Music",
+        "publisher": "O\u011fuzhan Kiyar",
+        "version": "1.0.0.0",
+        "architecture": "Neutral",
+        "packageFamilyName": "33328OuzhanKiyar.iTunesMusic",
+        "accentColor": "#464646",
+        "privacyPolicy": "",
+        "copyright": "O\u011fuzhan Kiyar",
+        "eula": "",
+        "description": "[APP IS BROKEN]\r\nWith iTunes Music application; - For the country you want, you can access a list of the top 100 songs and albums, - You can search in iTunes music library, - Details of all the artists, albums and songs can seen, - Albums' details, songs and albums can seen, - Songs' details and 30-second previews can seen,",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "category": "Music + Audio",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1794972433_144783f0_iTunes.Windows_1.0.0.0_AnyCPU.appx",
+        "iconUrl": "https://i.ibb.co/zT0vtgzy/86c8d43f4f56.png",
+        "wideLogoUrl": "https://i.ibb.co/4nmwBPkp/1ff42dfa37cf.png",
+        "screenshots": [
+            "https://store-images.s-microsoft.com/image/apps.26098.9007199266244711.470789b6-9113-4985-b1a3-c6f753662c08.1b8857aa-01b0-43d9-9d17-107f7fa9f86b",
+            "https://store-images.s-microsoft.com/image/apps.21392.9007199266244711.27b119e7-3b4b-42ba-9b2e-b478e11fe0ba.98c01dfd-ca0c-4731-92f1-7ba8182ef20a",
+            "https://store-images.s-microsoft.com/image/apps.25616.9007199266244711.863c6f8d-d141-44db-9fa7-0439f1ae6c56.8f088702-f7c7-4246-b543-77c0a7fc7fe6",
+            "https://store-images.s-microsoft.com/image/apps.35318.9007199266244711.f892e158-7ac4-4762-9beb-695960cdf0f9.6f6d87f1-267e-44f8-8542-16c158635ba5"
+        ],
+        "id": "1424",
+        "submissionId": "pending_1794972569_f73fb9",
+        "featured": false,
+        "type": "App",
+        "size": "337.04 KB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-12-08"
+    },
+    {
+        "name": "NeonStore",
+        "publisher": "GDC Productions",
+        "version": "1.1.26153.1",
+        "architecture": "Neutral",
+        "packageFamilyName": "3561e06f-2df6-4cef-bc80-74735f278fd2",
+        "accentColor": "#0F4C4C",
+        "privacyPolicy": "",
+        "copyright": "",
+        "eula": "",
+        "description": "NeonStore, GDCR's exclusive developer store. (Legacy version with updates)",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "category": "Other",
+        "downloadUrl": "https://github.com/RDCubing/NeonStore/releases/download/1.1.26153.1/NeonStore_1.1.26153.1_AnyCPU.appxbundle",
+        "iconUrl": "https://i.ibb.co/7td0tfGW/2ede8374c24f.png",
+        "wideLogoUrl": "https://i.ibb.co/xKFZpPBv/98179c1d6f93.png",
+        "screenshots": [
+            "https://i.ibb.co/4ZkYcMFt/8a5b354784f0.png",
+            "https://i.ibb.co/fdffn84N/24fa5198a52e.png",
+            "https://i.ibb.co/XGdj7Tk/9aaf4941940e.png",
+            "https://i.ibb.co/LzXFdkM8/f7985bf757be.png",
+            "https://i.ibb.co/mVY7hPkB/3c60fbf6dff4.png"
+        ],
+        "id": "1425",
+        "submissionId": "pending_1795056552_e65a40",
+        "featured": false,
+        "type": "App",
+        "size": "613 KB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-12-08"
+    },
+    {
+        "name": "AITO Browser with CEF patched",
+        "publisher": "Thinh",
+        "version": "2.0.0.3",
+        "architecture": "x86",
+        "packageFamilyName": "4b19d132-4a9f-4fd0-ab89-4906ab28a6c4",
+        "accentColor": "#006Ae8",
+        "privacyPolicy": "https://docs.google.com/document/d/1eXeKsVGVwq7jgKLcevgEgWrb9gCV2PNbJvA5ohoEVxo/edit?pli=1&tab=t.0",
+        "copyright": "Orignal by ChockingNetDude, Patched by Thinh",
+        "eula": "",
+        "description": "AITO Browser: Fast & Fluid Navigation for Windows 8.1\r\nAITO is a lightweight, modern web browser specifically optimized for the Windows 8.1 Modern UI. Designed to be fast, touch-friendly, and resource-efficient.\r\n\r\n(It need Chromium Embedded Framework 109)",
+        "supportedLanguages": [
+            "EN-US"
+        ],
+        "category": "Other",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1795103828_d1b2470a_AitoWebCEF_2.0.0.3_x86.appx",
+        "iconUrl": "https://i.ibb.co/8Lqs91Yk/0a23117c63c3.png",
+        "wideLogoUrl": "https://i.ibb.co/5xKYnpNG/b0177cc92c41.png",
+        "screenshots": [
+            "https://i.ibb.co/v4CS4GtW/34d6b9250477.png",
+            "https://i.ibb.co/j9PP8F21/f8b05b8f4915.png",
+            "https://i.ibb.co/cS77WMWm/c6c54f0486e2.png",
+            "https://i.ibb.co/gZf3RTtk/bab56999d24f.png"
+        ],
+        "id": "1426",
+        "submissionId": "pending_1795104187_22d84b",
+        "featured": false,
+        "type": "App",
+        "size": "6,45mb",
+        "permissions": [
+            "Internet (Client)",
+            "Videos Library",
+            "Music Library"
+        ],
+        "publishedDate": "2026-12-08"
+    },
+    {
+        "name": "T-Plan RT.Windows",
+        "publisher": "TRC Software",
+        "version": "2.1.9600.0",
+        "architecture": "Neutral",
+        "packageFamilyName": "T-Plan_23jjf08pf25vr",
+        "accentColor": "#290040",
+        "privacyPolicy": "https://tepartive.webador.com/privacy",
+        "copyright": "2026 TRC Software",
+        "eula": "",
+        "description": "Meet T-Plan! The simple and easy to use project manager/to-do list app for you! Simply have a list, or a more detailed horizontal or vertical table if you need it. With more project types to come in the future!\r\nCustomizable with 3 background colors and 2 background effects!\r\n\r\nPart of the TRC-X suite for Windows 8.1",
+        "supportedLanguages": [],
+        "category": "Utilities",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1795195315_4c15a29d_T-Plan_RT.Windows_2.1.9600.0_AnyCPU.appx",
+        "iconUrl": "https://i.ibb.co/N6fYRr53/7be4b434683f.png",
+        "wideLogoUrl": "https://i.ibb.co/gb7w95Qq/d7346f0a80e8.png",
+        "screenshots": [
+            "https://i.ibb.co/Z1MhTpYC/5c1d9eab2ed8.png",
+            "https://i.ibb.co/GfcTBCCJ/8a39b383712c.png",
+            "https://i.ibb.co/rGG63Zbd/047bbbdec8f8.png",
+            "https://i.ibb.co/zHsZj5k6/ecdc562eb91b.png",
+            "https://i.ibb.co/gLtstWfP/39540d271595.png"
+        ],
+        "id": "1427",
+        "submissionId": "pending_1795196192_37b6ad",
+        "featured": false,
+        "type": "App",
+        "size": "3.3 MB",
+        "permissions": [
+            "Internet (Client)"
+        ],
+        "publishedDate": "2026-12-08"
+    },
+    {
+        "name": "T-Video",
+        "publisher": "TRC Software",
+        "version": "3.13.9600",
+        "architecture": "Neutral",
+        "packageFamilyName": "T-Video_23jjf08pf25vr",
+        "accentColor": "#A05000",
+        "privacyPolicy": "https://tepartive.webador.com/privacy",
+        "copyright": "2026 TRC Software",
+        "eula": "",
+        "description": "Meet T-Video!\r\nSimply put your local video files into any folder of your choice and hit the Add Folder button! It has queue functionality, background effects for ambiance, and is super simple to use!",
+        "supportedLanguages": [],
+        "category": "Video + Entertainment",
+        "downloadUrl": "https://pub-76483bffc908adfd099508bcb3306e84.r2.dev/1795198698_907332a7_T-Video_RT.Windows_3.13.9600.0_AnyCPU_Debug.appxbundle",
+        "iconUrl": "https://i.ibb.co/ch0Gw64d/06f59fc7fcda.png",
+        "wideLogoUrl": "https://i.ibb.co/5hX21xmr/c1255b993d8e.png",
+        "screenshots": [
+            "https://i.ibb.co/hFQ6VHBk/5cc37c4ed908.png",
+            "https://i.ibb.co/HTCH299K/1a63323a5c20.png",
+            "https://i.ibb.co/F42zsKgN/b1fdac106974.png",
+            "https://i.ibb.co/67VmNYTN/a496f279d5c4.png"
+        ],
+        "id": "1428",
+        "submissionId": "pending_1795200441_273e31",
+        "featured": false,
+        "type": "App",
+        "size": "2.1 MB",
+        "permissions": [
+            "Internet (Client)",
+            "Pictures Library",
+            "Videos Library",
+            "Music Library",
+            "Removable Storage"
+        ],
+        "publishedDate": "2026-12-08"
     }
 ]
