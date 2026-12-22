@@ -8734,5 +8734,92 @@
             "English (United States)"
         ],
         "copyright": ""
+    },
+        {
+        "name": "Bing (PATCHED)",
+        "publisher": "",
+        "version": "",
+        "description": "Bing.",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/bing.patched.appxbundle",
+        "iconUrl": "https://1000logos.net/wp-content/uploads/2017/12/bing-logo-color.jpg",
+        "featured": false,
+        "type": "",
+        "category": "",
+        "screenshots": [
+            "https://blogs.bing.com/api/media/SearchBlog/2012/11/01_21593/6675.Bing-App-HP.jpg"
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "neutral",
+        "packageFamilyName": "",
+        "size": "",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
+    },
+        {
+        "name": "OneNote MX",
+        "publisher": "",
+        "version": "",
+        "description": "Microsoft OneNote is a note-taking software developed by Microsoft. It is available for free on all platforms since 2014 and is also bundled with the subscription Microsoft 365 and one-time purchase Microsoft Office suites.[12] OneNote is designed for free-form information gathering and multi-user collaboration. It gathers users' notes, drawings, screen clippings, and audio commentaries. Notes can be shared with other OneNote users over the Internet or a network. OneNote also includes the Sticky Notes feature that may be used on its own.",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/Microsoft.Office.OneNote_16.0.3327.1048_x86__8wekyb3d8bbwe.appx",
+        "iconUrl": "https://cdn.redmondpie.com/wp-content/uploads/2012/07/OneNote-MX-logo.png",
+        "featured": false,
+        "type": "",
+        "category": "",
+        "screenshots": [
+            "https://cdn.redmondpie.com/wp-content/uploads/2012/07/Screenshot.5639.1000000.png"
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "x86",
+        "packageFamilyName": "",
+        "size": "",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
+    },
+        {
+        "name": "8store revived",
+        "publisher": "",
+        "version": "",
+        "description": "Does anyone miss 8store, say no more! This is the patched 8store app!",
+        "downloadUrl": "https://github.com/lukaskovacic7915-byte/Casual-Store-Submition-Portal/releases/download/Apps/8store.revived.appx",
+        "iconUrl": "https://s1.unskeep.com/uploads/2b7ca53f-70fe-4123-afce-c9bd12f967ab.png",
+        "featured": false,
+        "type": "",
+        "category": "",
+        "screenshots": [
+            "https://i.redd.it/lje8g0at1wcg1.png"
+        ],
+        "accentColor": "#ac193d",
+        "wideLogoUrl": "",
+        "architecture": "neutral",
+        "packageFamilyName": "",
+        "size": "",
+        "permissions": [
+            "Access Your Internet Connection"
+        ],
+        "publishedDate": "",
+        "eula": "",
+        "privacyPolicy": "",
+        "supportedLanguages": [
+            "English (United States)"
+        ],
+        "copyright": ""
     }
 ]
